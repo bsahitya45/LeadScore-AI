@@ -1,0 +1,2001 @@
+enquiry_id,course,source,response_time_hours,followups,location,demo_attended,budget_fit,urgency,joined
+ENQ-0001,UPSC,Google Ads,3.93,3,Tier 3,0,Good,Low,0
+ENQ-0002,NEET,Referral,14.3,2,Tier 2,1,Good,Medium,1
+ENQ-0003,Banking,Education Fair,5.66,3,Tier 3,0,Good,Medium,0
+ENQ-0004,Foundation,Website,2.34,1,Metro,0,Moderate,Low,0
+ENQ-0005,JEE,Instagram,7.43,3,Tier 2,0,Good,Low,0
+ENQ-0006,Banking,Google Ads,29.25,3,Metro,0,Concern,Medium,0
+ENQ-0007,UPSC,Referral,14.04,3,Tier 2,0,Moderate,Medium,1
+ENQ-0008,UPSC,Instagram,52.73,1,Metro,1,Moderate,High,0
+ENQ-0009,JEE,Instagram,11.03,1,Metro,0,Moderate,Low,0
+ENQ-0010,NEET,Website,75.99,3,Tier 2,1,Good,Medium,1
+ENQ-0011,NEET,Instagram,11.03,0,Metro,0,Moderate,Medium,0
+ENQ-0012,Banking,Walk-in,9.67,1,Metro,0,Good,High,1
+ENQ-0013,Foundation,Instagram,3.2,2,Rural,1,Moderate,Medium,0
+ENQ-0014,UPSC,Referral,24.39,1,Metro,1,Moderate,Medium,1
+ENQ-0015,NEET,Referral,6.19,3,Tier 2,1,Moderate,Medium,1
+ENQ-0016,JEE,Referral,5.47,2,Tier 2,0,Good,Medium,0
+ENQ-0017,Foundation,Walk-in,28.19,1,Metro,0,Concern,Low,0
+ENQ-0018,JEE,Instagram,25.39,3,Tier 2,1,Concern,Medium,0
+ENQ-0019,UPSC,Website,24.83,1,Metro,0,Moderate,Low,0
+ENQ-0020,Foundation,Referral,6.97,2,Tier 3,1,Concern,High,1
+ENQ-0021,UPSC,Website,9.09,3,Metro,0,Moderate,Medium,1
+ENQ-0022,NEET,Instagram,9.02,4,Metro,0,Good,High,1
+ENQ-0023,Banking,Instagram,18.45,3,Metro,1,Good,High,1
+ENQ-0024,Banking,Walk-in,35.54,5,Rural,1,Good,Low,1
+ENQ-0025,UPSC,Referral,12.97,1,Tier 3,1,Moderate,High,1
+ENQ-0026,JEE,Referral,50.84,1,Rural,1,Moderate,Low,1
+ENQ-0027,NEET,Google Ads,20.34,2,Tier 2,0,Good,Medium,1
+ENQ-0028,JEE,Referral,7.77,1,Tier 3,1,Good,Medium,1
+ENQ-0029,JEE,Referral,19.19,3,Tier 2,1,Moderate,High,1
+ENQ-0030,Foundation,Website,40.45,2,Rural,0,Moderate,Medium,0
+ENQ-0031,UPSC,Instagram,51.86,4,Tier 2,0,Concern,Low,1
+ENQ-0032,Banking,Referral,26.02,3,Tier 2,1,Good,Medium,1
+ENQ-0033,NEET,Walk-in,9.7,2,Tier 2,0,Concern,Medium,1
+ENQ-0034,NEET,Referral,7.89,1,Tier 2,1,Good,Low,1
+ENQ-0035,NEET,Instagram,15.48,4,Metro,0,Good,Medium,1
+ENQ-0036,JEE,Google Ads,39.37,4,Tier 2,1,Moderate,High,1
+ENQ-0037,JEE,Education Fair,13.72,0,Metro,1,Good,Medium,1
+ENQ-0038,NEET,Instagram,13.96,4,Tier 3,1,Moderate,Medium,1
+ENQ-0039,JEE,Website,9.91,2,Tier 2,1,Good,Low,1
+ENQ-0040,Foundation,Google Ads,7.18,0,Tier 3,0,Good,Medium,1
+ENQ-0041,NEET,Walk-in,8.27,3,Tier 2,1,Moderate,Medium,1
+ENQ-0042,UPSC,Google Ads,10.65,4,Tier 3,1,Good,Low,0
+ENQ-0043,Foundation,Website,40.87,4,Metro,1,Good,Medium,1
+ENQ-0044,NEET,Education Fair,7.74,1,Rural,1,Good,Medium,1
+ENQ-0045,UPSC,Education Fair,9.92,0,Tier 2,1,Good,Low,1
+ENQ-0046,UPSC,Instagram,4.55,3,Metro,1,Moderate,High,1
+ENQ-0047,NEET,Referral,17.45,2,Metro,0,Good,Medium,1
+ENQ-0048,NEET,Website,30.32,5,Metro,0,Moderate,Low,0
+ENQ-0049,Foundation,Instagram,37.74,1,Tier 2,0,Moderate,Medium,1
+ENQ-0050,JEE,Walk-in,11.28,4,Tier 3,0,Moderate,Low,1
+ENQ-0051,JEE,Education Fair,15.46,3,Rural,0,Moderate,Medium,1
+ENQ-0052,JEE,Instagram,8.33,1,Tier 3,0,Moderate,Medium,1
+ENQ-0053,UPSC,Referral,14.86,2,Tier 2,0,Concern,Medium,1
+ENQ-0054,Foundation,Google Ads,12.39,1,Tier 2,0,Good,High,1
+ENQ-0055,Foundation,Walk-in,9.97,3,Tier 3,0,Moderate,Low,0
+ENQ-0056,UPSC,Referral,10.67,4,Tier 3,1,Good,High,1
+ENQ-0057,NEET,Education Fair,13.93,4,Metro,1,Moderate,Medium,1
+ENQ-0058,Foundation,Referral,7.39,1,Rural,1,Moderate,Medium,1
+ENQ-0059,JEE,Instagram,7.72,1,Tier 2,1,Good,High,1
+ENQ-0060,JEE,Instagram,40.5,1,Tier 3,1,Good,High,0
+ENQ-0061,Foundation,Education Fair,95.01,3,Rural,0,Good,Medium,0
+ENQ-0062,NEET,Walk-in,3.41,3,Tier 3,0,Good,High,1
+ENQ-0063,Foundation,Referral,3.25,1,Metro,0,Moderate,Low,0
+ENQ-0064,UPSC,Instagram,4.21,5,Tier 2,0,Good,Low,1
+ENQ-0065,Foundation,Referral,8.69,3,Metro,0,Moderate,High,1
+ENQ-0066,Foundation,Education Fair,20.32,3,Tier 3,0,Concern,Low,0
+ENQ-0067,Foundation,Referral,15.68,3,Metro,1,Good,Medium,1
+ENQ-0068,NEET,Education Fair,10.98,2,Tier 3,0,Good,High,1
+ENQ-0069,JEE,Walk-in,14.87,1,Rural,0,Good,Medium,0
+ENQ-0070,NEET,Referral,5.27,1,Metro,1,Concern,Low,1
+ENQ-0071,JEE,Google Ads,7.71,2,Tier 2,1,Good,Medium,1
+ENQ-0072,NEET,Referral,9.33,3,Tier 2,1,Good,High,1
+ENQ-0073,Banking,Walk-in,2.47,3,Tier 2,1,Concern,Medium,0
+ENQ-0074,JEE,Google Ads,3.54,0,Metro,1,Moderate,Medium,0
+ENQ-0075,JEE,Referral,3.66,2,Metro,0,Good,Medium,1
+ENQ-0076,NEET,Referral,18.16,1,Tier 2,1,Concern,Medium,1
+ENQ-0077,NEET,Education Fair,11.69,1,Tier 2,0,Concern,Low,0
+ENQ-0078,Foundation,Instagram,15.95,5,Tier 2,0,Moderate,Medium,1
+ENQ-0079,Foundation,Walk-in,1.99,0,Metro,0,Good,High,1
+ENQ-0080,UPSC,Instagram,2.69,1,Tier 2,0,Moderate,Low,0
+ENQ-0081,Foundation,Referral,16.67,4,Tier 2,0,Good,Medium,1
+ENQ-0082,NEET,Instagram,0.89,0,Metro,0,Good,Medium,1
+ENQ-0083,UPSC,Website,26.87,1,Tier 3,0,Good,Medium,0
+ENQ-0084,JEE,Instagram,2.01,4,Metro,0,Moderate,Medium,1
+ENQ-0085,JEE,Website,19.43,2,Tier 2,0,Moderate,High,0
+ENQ-0086,JEE,Walk-in,4.46,1,Rural,1,Concern,Medium,1
+ENQ-0087,UPSC,Walk-in,23.14,2,Tier 2,0,Concern,Low,0
+ENQ-0088,NEET,Walk-in,96.0,1,Tier 2,1,Good,Low,0
+ENQ-0089,JEE,Website,1.37,2,Metro,0,Good,Medium,0
+ENQ-0090,NEET,Referral,17.13,4,Metro,1,Moderate,High,1
+ENQ-0091,JEE,Referral,2.04,1,Metro,0,Good,Medium,1
+ENQ-0092,Foundation,Google Ads,13.64,0,Tier 3,0,Good,Low,0
+ENQ-0093,NEET,Website,7.96,0,Tier 3,0,Moderate,Medium,1
+ENQ-0094,NEET,Instagram,10.59,4,Metro,1,Good,Medium,1
+ENQ-0095,NEET,Google Ads,4.37,2,Metro,1,Good,Medium,1
+ENQ-0096,Foundation,Walk-in,18.42,2,Tier 2,1,Moderate,High,1
+ENQ-0097,NEET,Instagram,2.77,3,Tier 2,1,Concern,Medium,1
+ENQ-0098,JEE,Referral,27.26,2,Tier 2,0,Moderate,Medium,0
+ENQ-0099,JEE,Instagram,6.7,1,Tier 3,1,Good,Medium,0
+ENQ-0100,Banking,Instagram,2.88,2,Rural,0,Moderate,High,1
+ENQ-0101,Banking,Google Ads,36.81,3,Metro,0,Concern,Low,0
+ENQ-0102,Foundation,Instagram,8.96,3,Tier 2,1,Good,Medium,1
+ENQ-0103,JEE,Google Ads,48.01,1,Tier 2,1,Moderate,Low,0
+ENQ-0104,Banking,Education Fair,26.79,1,Metro,0,Moderate,Medium,0
+ENQ-0105,UPSC,Website,4.81,3,Rural,0,Moderate,Medium,0
+ENQ-0106,UPSC,Website,8.83,3,Metro,0,Good,Medium,0
+ENQ-0107,NEET,Website,10.52,1,Tier 3,0,Concern,Medium,0
+ENQ-0108,JEE,Education Fair,34.72,5,Tier 3,0,Good,Medium,1
+ENQ-0109,JEE,Walk-in,13.76,1,Rural,1,Good,Medium,1
+ENQ-0110,Banking,Instagram,11.02,4,Tier 2,0,Good,High,1
+ENQ-0111,NEET,Referral,8.01,5,Tier 2,0,Good,Low,1
+ENQ-0112,JEE,Referral,9.09,0,Tier 3,0,Good,Medium,1
+ENQ-0113,NEET,Instagram,28.76,4,Tier 3,1,Moderate,High,1
+ENQ-0114,Foundation,Website,9.52,4,Tier 2,0,Concern,Low,0
+ENQ-0115,JEE,Instagram,6.78,2,Tier 3,0,Good,High,1
+ENQ-0116,Banking,Education Fair,5.87,2,Metro,1,Moderate,Low,1
+ENQ-0117,UPSC,Walk-in,5.93,0,Tier 2,1,Concern,Medium,1
+ENQ-0118,UPSC,Instagram,2.88,6,Tier 3,0,Good,High,1
+ENQ-0119,NEET,Instagram,5.01,2,Metro,1,Moderate,High,1
+ENQ-0120,Foundation,Walk-in,33.91,3,Tier 2,0,Concern,High,0
+ENQ-0121,Foundation,Walk-in,7.96,2,Rural,1,Moderate,High,1
+ENQ-0122,Foundation,Instagram,17.27,2,Tier 3,0,Moderate,High,1
+ENQ-0123,JEE,Walk-in,1.15,2,Tier 3,1,Concern,Medium,0
+ENQ-0124,NEET,Instagram,15.38,0,Tier 2,1,Moderate,Medium,1
+ENQ-0125,JEE,Referral,8.27,7,Rural,1,Good,Medium,1
+ENQ-0126,NEET,Referral,6.3,3,Metro,1,Good,High,1
+ENQ-0127,NEET,Walk-in,11.07,2,Tier 2,0,Moderate,High,1
+ENQ-0128,JEE,Walk-in,6.22,2,Tier 2,1,Good,High,1
+ENQ-0129,JEE,Instagram,1.56,1,Tier 3,0,Good,High,1
+ENQ-0130,Foundation,Instagram,20.78,2,Rural,0,Good,Medium,0
+ENQ-0131,JEE,Instagram,11.66,1,Tier 3,0,Concern,High,1
+ENQ-0132,Banking,Google Ads,7.27,2,Tier 2,1,Moderate,Medium,0
+ENQ-0133,Foundation,Education Fair,4.17,3,Tier 2,1,Good,Low,1
+ENQ-0134,NEET,Education Fair,2.72,3,Tier 2,1,Good,High,1
+ENQ-0135,Foundation,Referral,11.48,4,Tier 2,0,Good,High,1
+ENQ-0136,JEE,Referral,37.39,2,Metro,1,Good,Medium,1
+ENQ-0137,Banking,Walk-in,11.28,0,Tier 2,1,Moderate,Medium,0
+ENQ-0138,NEET,Google Ads,2.93,2,Tier 3,1,Good,High,1
+ENQ-0139,UPSC,Google Ads,11.49,2,Tier 3,0,Concern,Low,0
+ENQ-0140,JEE,Google Ads,9.07,3,Tier 3,0,Good,Medium,1
+ENQ-0141,NEET,Google Ads,19.78,3,Tier 2,1,Good,Low,1
+ENQ-0142,NEET,Referral,15.89,2,Tier 2,1,Concern,Low,1
+ENQ-0143,Banking,Google Ads,0.75,1,Metro,0,Good,Medium,1
+ENQ-0144,Foundation,Google Ads,15.08,3,Tier 2,0,Good,Medium,0
+ENQ-0145,NEET,Walk-in,4.04,2,Tier 2,0,Good,Medium,1
+ENQ-0146,JEE,Education Fair,2.83,3,Metro,0,Moderate,Low,1
+ENQ-0147,NEET,Instagram,8.08,0,Metro,1,Good,Medium,1
+ENQ-0148,NEET,Education Fair,13.45,3,Tier 3,0,Moderate,Medium,1
+ENQ-0149,NEET,Google Ads,2.35,1,Tier 2,0,Moderate,High,1
+ENQ-0150,JEE,Instagram,17.27,1,Tier 2,1,Concern,Medium,1
+ENQ-0151,UPSC,Website,18.15,1,Metro,0,Moderate,Medium,1
+ENQ-0152,Banking,Instagram,9.87,2,Tier 2,0,Moderate,Low,0
+ENQ-0153,JEE,Google Ads,4.54,4,Tier 2,0,Moderate,High,1
+ENQ-0154,Foundation,Google Ads,4.13,5,Tier 2,0,Good,Low,0
+ENQ-0155,JEE,Website,22.69,4,Tier 2,1,Moderate,High,1
+ENQ-0156,Foundation,Google Ads,2.63,2,Metro,1,Moderate,Medium,1
+ENQ-0157,NEET,Instagram,23.45,3,Rural,1,Good,Medium,1
+ENQ-0158,Foundation,Walk-in,8.24,5,Metro,0,Moderate,Medium,1
+ENQ-0159,UPSC,Referral,8.75,2,Tier 2,1,Good,Medium,1
+ENQ-0160,UPSC,Instagram,2.22,2,Metro,0,Moderate,High,1
+ENQ-0161,JEE,Referral,8.38,3,Tier 2,1,Good,High,1
+ENQ-0162,Banking,Walk-in,15.98,2,Metro,0,Good,Low,1
+ENQ-0163,JEE,Referral,3.05,3,Tier 3,0,Good,High,1
+ENQ-0164,JEE,Referral,14.5,0,Tier 2,0,Good,Medium,1
+ENQ-0165,Foundation,Google Ads,10.23,2,Tier 2,1,Good,Medium,1
+ENQ-0166,NEET,Walk-in,5.49,4,Metro,1,Good,High,1
+ENQ-0167,UPSC,Google Ads,19.62,1,Metro,0,Moderate,Low,0
+ENQ-0168,UPSC,Referral,1.46,3,Tier 2,1,Good,Low,1
+ENQ-0169,NEET,Walk-in,12.74,2,Tier 2,1,Concern,Low,0
+ENQ-0170,Banking,Referral,37.58,1,Tier 2,0,Moderate,Low,0
+ENQ-0171,NEET,Referral,32.26,2,Rural,0,Good,Medium,1
+ENQ-0172,NEET,Walk-in,13.21,1,Tier 3,1,Good,Low,1
+ENQ-0173,JEE,Referral,7.34,2,Rural,1,Good,High,1
+ENQ-0174,Banking,Instagram,5.53,3,Metro,1,Good,High,1
+ENQ-0175,JEE,Walk-in,7.33,2,Tier 3,1,Moderate,Medium,1
+ENQ-0176,JEE,Website,15.06,3,Tier 2,1,Moderate,High,1
+ENQ-0177,NEET,Referral,4.78,2,Tier 2,0,Moderate,Medium,0
+ENQ-0178,Banking,Google Ads,18.06,1,Rural,1,Good,Medium,1
+ENQ-0179,Banking,Walk-in,58.16,2,Tier 2,0,Moderate,Medium,1
+ENQ-0180,UPSC,Education Fair,9.0,1,Tier 3,1,Good,Low,1
+ENQ-0181,Banking,Google Ads,3.03,2,Tier 3,1,Concern,High,1
+ENQ-0182,Banking,Education Fair,3.03,1,Metro,1,Concern,High,0
+ENQ-0183,NEET,Google Ads,18.36,2,Tier 3,0,Good,Medium,0
+ENQ-0184,NEET,Instagram,9.02,2,Tier 2,0,Moderate,Low,0
+ENQ-0185,UPSC,Referral,19.99,3,Rural,0,Moderate,Low,1
+ENQ-0186,Foundation,Instagram,6.03,1,Tier 3,0,Moderate,High,1
+ENQ-0187,NEET,Google Ads,19.22,3,Metro,0,Good,Low,1
+ENQ-0188,JEE,Website,8.29,3,Metro,0,Moderate,Medium,1
+ENQ-0189,UPSC,Walk-in,5.09,4,Metro,1,Good,Low,1
+ENQ-0190,JEE,Education Fair,6.75,0,Tier 2,0,Good,High,1
+ENQ-0191,Banking,Instagram,3.43,2,Metro,0,Moderate,Medium,1
+ENQ-0192,JEE,Website,51.47,1,Tier 3,0,Good,Medium,0
+ENQ-0193,JEE,Google Ads,8.74,4,Tier 2,1,Good,Medium,1
+ENQ-0194,UPSC,Instagram,16.41,3,Tier 3,0,Concern,High,0
+ENQ-0195,JEE,Website,6.01,1,Metro,1,Good,Medium,1
+ENQ-0196,JEE,Google Ads,3.88,1,Tier 2,0,Moderate,Medium,1
+ENQ-0197,Foundation,Instagram,7.78,3,Metro,0,Moderate,Medium,0
+ENQ-0198,Banking,Referral,24.19,0,Tier 3,0,Good,Medium,0
+ENQ-0199,JEE,Walk-in,6.09,2,Metro,0,Moderate,High,1
+ENQ-0200,NEET,Website,4.53,1,Metro,1,Moderate,Low,1
+ENQ-0201,UPSC,Instagram,10.83,1,Metro,0,Moderate,Medium,0
+ENQ-0202,Banking,Education Fair,14.5,2,Tier 3,0,Moderate,Medium,0
+ENQ-0203,NEET,Google Ads,38.34,2,Metro,0,Concern,Low,1
+ENQ-0204,JEE,Instagram,12.82,0,Tier 2,0,Concern,Medium,0
+ENQ-0205,JEE,Walk-in,16.4,0,Tier 3,0,Good,High,1
+ENQ-0206,JEE,Website,17.49,2,Tier 3,0,Good,Medium,0
+ENQ-0207,JEE,Website,3.56,2,Metro,1,Moderate,Low,1
+ENQ-0208,Foundation,Referral,4.18,0,Metro,0,Concern,High,0
+ENQ-0209,JEE,Instagram,3.78,1,Tier 2,0,Moderate,Medium,0
+ENQ-0210,NEET,Instagram,3.06,1,Metro,1,Good,High,1
+ENQ-0211,Foundation,Education Fair,18.66,4,Tier 3,0,Concern,Low,0
+ENQ-0212,Foundation,Referral,12.14,3,Tier 2,1,Good,Medium,1
+ENQ-0213,JEE,Google Ads,10.15,1,Tier 2,1,Good,Low,1
+ENQ-0214,UPSC,Referral,1.05,2,Metro,1,Moderate,Medium,1
+ENQ-0215,UPSC,Education Fair,54.44,3,Tier 2,1,Good,High,1
+ENQ-0216,UPSC,Instagram,4.44,2,Metro,1,Moderate,Medium,0
+ENQ-0217,JEE,Instagram,54.27,2,Tier 3,0,Good,Low,0
+ENQ-0218,JEE,Education Fair,2.77,4,Metro,1,Moderate,High,1
+ENQ-0219,Banking,Education Fair,4.76,4,Rural,0,Concern,High,1
+ENQ-0220,NEET,Walk-in,1.46,1,Tier 3,0,Good,Medium,1
+ENQ-0221,NEET,Walk-in,12.91,1,Metro,1,Moderate,Medium,1
+ENQ-0222,NEET,Referral,3.72,1,Metro,1,Moderate,High,1
+ENQ-0223,Foundation,Referral,3.81,1,Tier 2,1,Good,High,1
+ENQ-0224,Banking,Instagram,2.95,2,Metro,0,Moderate,Medium,1
+ENQ-0225,NEET,Google Ads,18.37,4,Metro,1,Moderate,Medium,1
+ENQ-0226,Banking,Walk-in,17.37,0,Tier 3,0,Good,Medium,0
+ENQ-0227,JEE,Website,44.27,4,Tier 2,1,Concern,Medium,0
+ENQ-0228,Foundation,Instagram,5.3,3,Metro,1,Good,Low,1
+ENQ-0229,Foundation,Instagram,11.43,1,Tier 2,0,Good,High,1
+ENQ-0230,JEE,Website,3.17,3,Metro,1,Good,Medium,1
+ENQ-0231,JEE,Walk-in,7.14,3,Rural,0,Moderate,Medium,0
+ENQ-0232,NEET,Website,6.1,4,Metro,0,Concern,Medium,1
+ENQ-0233,Banking,Instagram,14.08,3,Tier 3,1,Good,Medium,1
+ENQ-0234,Foundation,Education Fair,22.52,1,Tier 3,1,Good,Medium,0
+ENQ-0235,Banking,Google Ads,22.03,1,Metro,0,Good,Low,0
+ENQ-0236,UPSC,Google Ads,4.63,2,Metro,0,Moderate,High,0
+ENQ-0237,NEET,Instagram,22.17,0,Tier 2,0,Good,High,0
+ENQ-0238,UPSC,Walk-in,9.14,8,Tier 3,0,Good,Medium,1
+ENQ-0239,JEE,Referral,7.2,5,Tier 2,0,Good,Medium,1
+ENQ-0240,JEE,Referral,5.2,6,Tier 2,0,Good,High,1
+ENQ-0241,UPSC,Walk-in,5.89,1,Tier 3,0,Moderate,Low,0
+ENQ-0242,UPSC,Instagram,41.72,1,Tier 3,1,Moderate,Low,1
+ENQ-0243,JEE,Referral,12.32,2,Tier 2,0,Good,Medium,1
+ENQ-0244,Foundation,Walk-in,11.01,2,Tier 2,0,Moderate,Medium,0
+ENQ-0245,Foundation,Referral,7.59,2,Tier 3,1,Good,High,1
+ENQ-0246,Banking,Instagram,75.87,1,Metro,0,Moderate,Medium,0
+ENQ-0247,Foundation,Walk-in,28.77,6,Tier 3,1,Good,Medium,1
+ENQ-0248,NEET,Website,5.14,1,Metro,0,Good,Low,1
+ENQ-0249,NEET,Referral,7.52,2,Metro,0,Moderate,Medium,1
+ENQ-0250,NEET,Walk-in,7.91,3,Tier 3,1,Good,High,1
+ENQ-0251,Foundation,Referral,10.74,1,Tier 2,0,Moderate,High,1
+ENQ-0252,Banking,Google Ads,5.23,2,Metro,0,Good,High,1
+ENQ-0253,NEET,Referral,13.78,1,Metro,1,Good,Low,0
+ENQ-0254,JEE,Website,32.6,2,Tier 2,0,Moderate,Low,1
+ENQ-0255,JEE,Education Fair,3.11,2,Tier 3,1,Good,Low,1
+ENQ-0256,UPSC,Referral,3.64,1,Metro,0,Good,Low,1
+ENQ-0257,UPSC,Google Ads,6.29,3,Metro,0,Moderate,High,0
+ENQ-0258,JEE,Google Ads,6.55,4,Tier 2,1,Good,Medium,1
+ENQ-0259,JEE,Instagram,51.87,1,Rural,0,Concern,Medium,1
+ENQ-0260,Foundation,Referral,22.23,0,Metro,0,Good,High,1
+ENQ-0261,JEE,Website,21.17,2,Rural,1,Concern,Medium,0
+ENQ-0262,UPSC,Education Fair,7.58,3,Tier 3,0,Moderate,Medium,1
+ENQ-0263,NEET,Referral,7.44,1,Metro,1,Good,Low,1
+ENQ-0264,JEE,Instagram,2.76,1,Tier 3,0,Moderate,High,1
+ENQ-0265,Banking,Website,18.44,1,Tier 3,0,Moderate,Low,0
+ENQ-0266,JEE,Instagram,14.4,3,Tier 2,1,Moderate,Low,1
+ENQ-0267,NEET,Google Ads,28.31,2,Tier 2,1,Good,Low,1
+ENQ-0268,JEE,Referral,7.93,2,Tier 3,0,Concern,High,1
+ENQ-0269,JEE,Google Ads,8.41,3,Tier 3,1,Moderate,High,1
+ENQ-0270,JEE,Google Ads,10.96,2,Tier 3,0,Concern,Medium,0
+ENQ-0271,JEE,Website,20.25,3,Rural,0,Concern,Medium,0
+ENQ-0272,JEE,Website,2.72,1,Tier 2,1,Moderate,High,1
+ENQ-0273,JEE,Google Ads,17.74,2,Tier 3,0,Moderate,Low,0
+ENQ-0274,Foundation,Google Ads,9.32,3,Tier 3,0,Moderate,High,0
+ENQ-0275,Foundation,Google Ads,3.86,2,Metro,1,Concern,Medium,1
+ENQ-0276,NEET,Instagram,1.61,4,Metro,0,Moderate,Low,1
+ENQ-0277,NEET,Website,8.45,2,Tier 2,1,Good,Medium,1
+ENQ-0278,NEET,Instagram,32.48,1,Tier 3,1,Moderate,Low,0
+ENQ-0279,Banking,Google Ads,39.39,3,Metro,0,Good,Medium,0
+ENQ-0280,Banking,Website,12.83,2,Tier 3,0,Concern,Medium,1
+ENQ-0281,JEE,Referral,50.28,2,Metro,1,Moderate,High,1
+ENQ-0282,JEE,Instagram,9.15,4,Tier 2,1,Moderate,Medium,1
+ENQ-0283,JEE,Walk-in,21.33,0,Tier 2,0,Good,Medium,0
+ENQ-0284,JEE,Website,6.47,2,Metro,0,Moderate,Low,0
+ENQ-0285,Foundation,Instagram,6.13,3,Tier 3,0,Good,Low,0
+ENQ-0286,NEET,Instagram,5.33,3,Metro,1,Moderate,High,1
+ENQ-0287,JEE,Google Ads,1.65,3,Rural,1,Moderate,High,1
+ENQ-0288,NEET,Google Ads,28.33,1,Metro,1,Moderate,Medium,0
+ENQ-0289,NEET,Instagram,5.5,0,Rural,0,Good,Medium,0
+ENQ-0290,JEE,Walk-in,4.8,5,Tier 2,1,Moderate,High,1
+ENQ-0291,UPSC,Education Fair,3.48,3,Metro,0,Good,High,1
+ENQ-0292,JEE,Website,7.97,1,Metro,0,Concern,High,1
+ENQ-0293,Banking,Website,42.48,2,Metro,0,Concern,Medium,0
+ENQ-0294,JEE,Walk-in,56.24,1,Tier 2,0,Moderate,High,0
+ENQ-0295,UPSC,Walk-in,2.31,5,Tier 3,0,Good,Medium,1
+ENQ-0296,Banking,Instagram,7.02,2,Tier 2,0,Good,Medium,1
+ENQ-0297,Banking,Google Ads,3.94,0,Tier 2,0,Concern,Medium,0
+ENQ-0298,UPSC,Instagram,21.98,0,Tier 2,1,Concern,Medium,1
+ENQ-0299,UPSC,Instagram,12.1,1,Tier 2,0,Good,High,0
+ENQ-0300,Foundation,Google Ads,5.52,2,Tier 3,0,Moderate,Low,0
+ENQ-0301,UPSC,Education Fair,10.09,3,Tier 2,0,Good,Medium,1
+ENQ-0302,JEE,Google Ads,6.32,6,Tier 3,0,Good,Low,0
+ENQ-0303,Foundation,Referral,37.42,6,Rural,0,Concern,Medium,0
+ENQ-0304,NEET,Referral,15.1,0,Tier 2,1,Concern,Medium,0
+ENQ-0305,Banking,Referral,16.77,0,Metro,0,Concern,High,0
+ENQ-0306,NEET,Walk-in,0.98,3,Metro,0,Good,Medium,0
+ENQ-0307,NEET,Referral,8.96,3,Tier 2,1,Moderate,Medium,1
+ENQ-0308,Foundation,Referral,55.74,1,Tier 2,0,Concern,Medium,0
+ENQ-0309,JEE,Website,29.29,1,Rural,1,Moderate,High,0
+ENQ-0310,JEE,Google Ads,1.97,2,Tier 2,0,Good,High,0
+ENQ-0311,NEET,Education Fair,7.27,0,Tier 2,1,Moderate,High,1
+ENQ-0312,NEET,Instagram,3.42,1,Tier 3,0,Good,Medium,1
+ENQ-0313,JEE,Referral,40.63,2,Metro,0,Moderate,Medium,1
+ENQ-0314,NEET,Instagram,11.68,7,Tier 3,1,Concern,Low,1
+ENQ-0315,NEET,Walk-in,4.94,5,Metro,0,Good,High,0
+ENQ-0316,NEET,Walk-in,9.77,3,Tier 2,1,Good,High,1
+ENQ-0317,NEET,Instagram,1.03,1,Rural,0,Moderate,High,1
+ENQ-0318,Foundation,Google Ads,3.77,3,Tier 3,0,Moderate,High,1
+ENQ-0319,NEET,Referral,9.79,1,Tier 3,1,Good,Medium,1
+ENQ-0320,Banking,Google Ads,19.47,1,Tier 2,1,Good,High,1
+ENQ-0321,Banking,Instagram,1.82,2,Tier 3,0,Moderate,Low,0
+ENQ-0322,NEET,Instagram,6.86,1,Tier 2,0,Good,Low,0
+ENQ-0323,NEET,Referral,22.38,0,Tier 2,1,Moderate,Medium,0
+ENQ-0324,Foundation,Instagram,2.76,0,Metro,1,Moderate,Low,0
+ENQ-0325,UPSC,Walk-in,11.53,3,Metro,1,Good,Medium,1
+ENQ-0326,Foundation,Education Fair,10.03,2,Tier 2,1,Moderate,Low,0
+ENQ-0327,UPSC,Instagram,40.74,1,Metro,0,Moderate,High,0
+ENQ-0328,Foundation,Instagram,7.8,2,Tier 3,1,Moderate,Low,1
+ENQ-0329,Foundation,Website,8.2,3,Tier 3,0,Moderate,High,1
+ENQ-0330,NEET,Referral,19.62,4,Rural,0,Good,Medium,1
+ENQ-0331,UPSC,Website,3.07,4,Metro,1,Good,Low,1
+ENQ-0332,JEE,Referral,7.86,2,Rural,0,Moderate,Medium,1
+ENQ-0333,Foundation,Google Ads,6.44,2,Metro,0,Good,High,0
+ENQ-0334,Banking,Instagram,8.43,5,Tier 2,1,Good,High,1
+ENQ-0335,JEE,Referral,19.51,4,Tier 3,0,Good,High,1
+ENQ-0336,Foundation,Website,15.2,1,Metro,0,Moderate,Medium,0
+ENQ-0337,JEE,Google Ads,5.02,3,Metro,0,Good,Medium,1
+ENQ-0338,UPSC,Referral,10.66,3,Metro,1,Concern,Medium,0
+ENQ-0339,JEE,Website,33.68,1,Tier 2,0,Moderate,Low,0
+ENQ-0340,Banking,Instagram,4.68,3,Tier 3,0,Good,High,0
+ENQ-0341,JEE,Instagram,10.73,2,Metro,0,Moderate,Low,0
+ENQ-0342,Banking,Instagram,8.05,1,Metro,0,Good,Medium,1
+ENQ-0343,UPSC,Google Ads,8.99,2,Tier 2,1,Concern,Low,0
+ENQ-0344,Foundation,Walk-in,2.37,4,Metro,0,Concern,Low,0
+ENQ-0345,UPSC,Google Ads,31.47,1,Tier 3,1,Concern,Low,0
+ENQ-0346,UPSC,Instagram,4.91,3,Rural,0,Moderate,High,0
+ENQ-0347,Banking,Google Ads,22.7,3,Tier 3,0,Concern,Medium,0
+ENQ-0348,JEE,Google Ads,5.59,1,Tier 3,0,Moderate,Low,0
+ENQ-0349,Foundation,Instagram,5.58,2,Tier 2,1,Concern,Medium,0
+ENQ-0350,JEE,Instagram,26.61,3,Tier 3,1,Good,High,1
+ENQ-0351,Foundation,Instagram,22.08,2,Metro,0,Concern,Medium,0
+ENQ-0352,JEE,Google Ads,11.33,1,Metro,0,Moderate,Low,1
+ENQ-0353,Foundation,Instagram,18.12,6,Tier 2,0,Good,High,0
+ENQ-0354,Foundation,Website,7.42,2,Metro,0,Concern,Medium,1
+ENQ-0355,NEET,Referral,9.42,2,Tier 3,0,Moderate,Low,1
+ENQ-0356,NEET,Google Ads,5.41,1,Tier 3,1,Concern,Medium,1
+ENQ-0357,UPSC,Referral,20.46,1,Rural,0,Good,High,1
+ENQ-0358,UPSC,Referral,5.26,1,Metro,1,Moderate,Medium,1
+ENQ-0359,NEET,Education Fair,33.53,3,Tier 2,1,Moderate,Medium,0
+ENQ-0360,Foundation,Instagram,7.25,3,Tier 3,0,Good,Medium,1
+ENQ-0361,Banking,Google Ads,9.65,3,Metro,0,Moderate,Medium,1
+ENQ-0362,JEE,Instagram,18.08,0,Tier 2,1,Moderate,Medium,1
+ENQ-0363,JEE,Referral,9.68,0,Tier 2,0,Good,Low,1
+ENQ-0364,JEE,Google Ads,7.37,4,Rural,0,Moderate,Low,1
+ENQ-0365,Foundation,Website,9.25,2,Tier 3,1,Good,Low,0
+ENQ-0366,NEET,Website,20.28,1,Metro,0,Moderate,Medium,0
+ENQ-0367,UPSC,Walk-in,5.4,5,Tier 2,1,Concern,High,0
+ENQ-0368,Foundation,Referral,8.52,3,Tier 2,0,Moderate,Medium,1
+ENQ-0369,NEET,Referral,9.57,1,Metro,0,Moderate,High,1
+ENQ-0370,Banking,Referral,19.78,4,Tier 2,0,Good,Medium,0
+ENQ-0371,UPSC,Referral,8.72,0,Metro,0,Good,High,1
+ENQ-0372,JEE,Walk-in,44.13,1,Metro,0,Concern,Medium,0
+ENQ-0373,NEET,Walk-in,8.31,2,Tier 2,0,Good,Medium,0
+ENQ-0374,NEET,Walk-in,7.75,3,Metro,0,Good,Medium,1
+ENQ-0375,JEE,Referral,8.2,3,Tier 2,0,Good,Medium,1
+ENQ-0376,JEE,Instagram,3.1,3,Metro,0,Moderate,High,1
+ENQ-0377,Banking,Google Ads,3.93,2,Tier 3,0,Moderate,Medium,1
+ENQ-0378,NEET,Website,6.04,2,Metro,0,Good,Medium,1
+ENQ-0379,NEET,Instagram,24.91,4,Tier 3,0,Good,Low,0
+ENQ-0380,UPSC,Website,9.22,4,Metro,0,Good,Low,0
+ENQ-0381,Foundation,Google Ads,6.28,1,Tier 2,0,Good,Low,1
+ENQ-0382,Banking,Instagram,26.91,5,Tier 2,0,Good,High,1
+ENQ-0383,UPSC,Instagram,35.46,1,Metro,0,Moderate,High,0
+ENQ-0384,NEET,Instagram,27.58,3,Tier 2,1,Moderate,Medium,0
+ENQ-0385,NEET,Instagram,4.59,3,Tier 3,1,Good,Medium,1
+ENQ-0386,Banking,Google Ads,6.23,1,Rural,0,Moderate,Medium,0
+ENQ-0387,UPSC,Education Fair,44.33,0,Metro,1,Moderate,Low,0
+ENQ-0388,Banking,Instagram,11.65,2,Metro,0,Good,Medium,0
+ENQ-0389,JEE,Google Ads,7.56,2,Tier 3,0,Good,Medium,1
+ENQ-0390,Banking,Instagram,17.47,1,Tier 2,0,Moderate,Low,0
+ENQ-0391,Foundation,Website,22.34,4,Metro,0,Good,High,1
+ENQ-0392,JEE,Google Ads,5.84,2,Tier 3,0,Moderate,Low,0
+ENQ-0393,Foundation,Walk-in,11.43,1,Tier 2,0,Moderate,Medium,0
+ENQ-0394,Foundation,Instagram,20.85,4,Tier 2,1,Concern,High,0
+ENQ-0395,JEE,Website,3.54,2,Tier 2,0,Good,Low,1
+ENQ-0396,NEET,Education Fair,9.59,3,Tier 2,0,Good,Low,0
+ENQ-0397,UPSC,Walk-in,3.68,0,Metro,0,Concern,Low,0
+ENQ-0398,NEET,Instagram,4.11,0,Tier 3,0,Good,High,1
+ENQ-0399,NEET,Instagram,5.88,2,Metro,0,Good,High,1
+ENQ-0400,NEET,Website,14.23,4,Tier 3,0,Moderate,Medium,1
+ENQ-0401,NEET,Website,7.22,2,Tier 3,0,Good,High,1
+ENQ-0402,Banking,Google Ads,5.47,0,Tier 3,0,Moderate,High,1
+ENQ-0403,UPSC,Google Ads,9.91,0,Metro,0,Concern,Medium,0
+ENQ-0404,JEE,Google Ads,3.58,2,Metro,1,Moderate,High,1
+ENQ-0405,Banking,Google Ads,13.66,4,Tier 2,1,Good,Medium,0
+ENQ-0406,Banking,Walk-in,24.82,3,Tier 2,0,Concern,Medium,0
+ENQ-0407,NEET,Website,8.87,4,Rural,0,Moderate,High,1
+ENQ-0408,UPSC,Walk-in,7.99,0,Tier 2,1,Good,Medium,1
+ENQ-0409,JEE,Walk-in,13.03,2,Tier 3,1,Moderate,High,1
+ENQ-0410,Banking,Education Fair,1.69,2,Metro,0,Good,High,1
+ENQ-0411,Foundation,Website,14.97,5,Tier 2,0,Good,Medium,1
+ENQ-0412,Foundation,Education Fair,96.0,3,Metro,1,Moderate,Medium,1
+ENQ-0413,JEE,Referral,8.55,2,Tier 3,0,Good,Medium,1
+ENQ-0414,Banking,Referral,8.57,1,Metro,1,Good,Medium,1
+ENQ-0415,JEE,Referral,17.85,3,Metro,0,Moderate,Medium,1
+ENQ-0416,JEE,Instagram,38.42,3,Tier 3,0,Good,Medium,1
+ENQ-0417,JEE,Instagram,21.73,0,Tier 2,1,Moderate,Medium,1
+ENQ-0418,UPSC,Referral,1.52,3,Metro,1,Good,Medium,1
+ENQ-0419,JEE,Instagram,15.32,6,Metro,0,Moderate,Medium,1
+ENQ-0420,Banking,Education Fair,84.45,4,Tier 2,1,Concern,High,0
+ENQ-0421,Foundation,Instagram,16.1,1,Metro,1,Good,Medium,1
+ENQ-0422,JEE,Instagram,3.56,3,Metro,0,Moderate,Low,0
+ENQ-0423,JEE,Google Ads,12.06,4,Tier 2,1,Good,High,1
+ENQ-0424,JEE,Instagram,3.19,3,Metro,0,Good,Medium,1
+ENQ-0425,Foundation,Google Ads,27.06,0,Tier 2,0,Good,Low,0
+ENQ-0426,UPSC,Google Ads,4.21,2,Tier 2,1,Good,High,1
+ENQ-0427,JEE,Instagram,10.11,1,Metro,0,Good,Low,1
+ENQ-0428,UPSC,Website,4.58,4,Metro,1,Moderate,Medium,1
+ENQ-0429,JEE,Website,5.96,4,Metro,0,Moderate,Medium,1
+ENQ-0430,UPSC,Google Ads,33.56,2,Metro,0,Concern,Low,0
+ENQ-0431,Banking,Google Ads,10.36,4,Metro,0,Concern,Low,0
+ENQ-0432,UPSC,Website,5.9,2,Rural,0,Good,Medium,1
+ENQ-0433,Foundation,Website,3.58,1,Tier 3,1,Good,Medium,1
+ENQ-0434,UPSC,Walk-in,1.93,4,Tier 2,0,Good,High,1
+ENQ-0435,JEE,Website,3.28,1,Tier 2,0,Moderate,High,1
+ENQ-0436,JEE,Education Fair,10.43,1,Tier 2,0,Concern,Low,0
+ENQ-0437,JEE,Website,21.83,2,Tier 3,0,Good,Medium,0
+ENQ-0438,NEET,Website,5.89,1,Metro,1,Good,Low,1
+ENQ-0439,UPSC,Referral,36.05,2,Metro,1,Good,High,1
+ENQ-0440,Foundation,Google Ads,5.16,2,Metro,0,Concern,High,1
+ENQ-0441,Banking,Education Fair,7.75,1,Metro,0,Good,High,0
+ENQ-0442,JEE,Instagram,3.79,0,Metro,1,Moderate,Medium,0
+ENQ-0443,UPSC,Instagram,22.02,0,Tier 3,0,Good,High,1
+ENQ-0444,JEE,Referral,56.42,4,Rural,0,Good,Medium,0
+ENQ-0445,JEE,Referral,2.12,6,Metro,0,Good,Low,1
+ENQ-0446,Foundation,Website,7.07,5,Tier 2,0,Moderate,Low,0
+ENQ-0447,Banking,Instagram,27.8,2,Tier 2,0,Moderate,Low,0
+ENQ-0448,Foundation,Referral,2.77,1,Tier 2,0,Good,High,1
+ENQ-0449,JEE,Website,15.36,0,Tier 2,1,Good,Medium,1
+ENQ-0450,Foundation,Website,26.8,3,Metro,0,Good,Medium,0
+ENQ-0451,JEE,Website,10.14,2,Tier 3,1,Good,High,1
+ENQ-0452,Banking,Google Ads,15.15,2,Rural,0,Good,Medium,1
+ENQ-0453,Foundation,Website,42.38,1,Tier 2,0,Good,Low,0
+ENQ-0454,JEE,Google Ads,49.71,2,Tier 3,1,Moderate,High,1
+ENQ-0455,JEE,Website,9.0,4,Tier 2,0,Moderate,Low,1
+ENQ-0456,JEE,Referral,6.03,1,Tier 2,0,Moderate,High,1
+ENQ-0457,Banking,Website,4.34,2,Metro,0,Moderate,High,1
+ENQ-0458,NEET,Instagram,21.77,1,Tier 2,1,Concern,High,0
+ENQ-0459,UPSC,Walk-in,2.96,2,Metro,0,Concern,Low,1
+ENQ-0460,Foundation,Referral,7.65,3,Tier 3,1,Good,Medium,1
+ENQ-0461,Foundation,Google Ads,10.35,5,Tier 2,0,Good,Low,1
+ENQ-0462,JEE,Website,6.19,1,Tier 2,0,Good,Medium,1
+ENQ-0463,Banking,Instagram,12.04,5,Tier 2,0,Concern,Low,0
+ENQ-0464,NEET,Website,83.92,3,Rural,0,Good,Medium,0
+ENQ-0465,Foundation,Instagram,8.56,1,Metro,1,Good,Medium,1
+ENQ-0466,Foundation,Google Ads,6.55,1,Metro,0,Moderate,Low,1
+ENQ-0467,Foundation,Google Ads,22.49,1,Metro,1,Moderate,Low,0
+ENQ-0468,Banking,Website,11.63,3,Tier 2,0,Moderate,Medium,0
+ENQ-0469,JEE,Website,32.25,1,Rural,0,Moderate,High,0
+ENQ-0470,NEET,Walk-in,10.91,0,Metro,0,Moderate,Low,0
+ENQ-0471,NEET,Referral,7.68,3,Rural,1,Concern,High,1
+ENQ-0472,NEET,Google Ads,2.08,1,Metro,0,Good,Low,1
+ENQ-0473,JEE,Google Ads,2.39,1,Tier 2,0,Concern,Medium,0
+ENQ-0474,JEE,Referral,1.99,3,Metro,1,Moderate,High,1
+ENQ-0475,JEE,Referral,13.1,1,Tier 2,1,Good,Medium,1
+ENQ-0476,NEET,Instagram,2.98,1,Tier 2,0,Concern,Medium,1
+ENQ-0477,NEET,Instagram,27.58,0,Tier 2,1,Concern,Medium,1
+ENQ-0478,Foundation,Instagram,9.73,1,Metro,0,Concern,Low,0
+ENQ-0479,Foundation,Referral,7.71,4,Tier 3,0,Concern,Medium,1
+ENQ-0480,NEET,Education Fair,4.63,2,Rural,0,Good,High,1
+ENQ-0481,NEET,Referral,16.1,1,Tier 2,1,Good,Medium,1
+ENQ-0482,JEE,Instagram,4.79,4,Tier 2,0,Good,Low,1
+ENQ-0483,Foundation,Instagram,4.11,3,Tier 3,1,Concern,Low,0
+ENQ-0484,NEET,Walk-in,26.05,2,Metro,1,Moderate,Medium,0
+ENQ-0485,JEE,Google Ads,12.83,2,Tier 3,0,Concern,Low,0
+ENQ-0486,NEET,Referral,7.77,5,Metro,0,Concern,High,1
+ENQ-0487,NEET,Google Ads,16.37,1,Tier 3,1,Moderate,Medium,1
+ENQ-0488,JEE,Google Ads,9.56,1,Metro,0,Good,Low,0
+ENQ-0489,Foundation,Instagram,13.14,0,Metro,0,Good,Medium,1
+ENQ-0490,Foundation,Website,4.74,2,Tier 2,0,Good,High,1
+ENQ-0491,Foundation,Education Fair,55.14,5,Tier 2,1,Moderate,Medium,0
+ENQ-0492,Foundation,Referral,5.8,5,Tier 3,0,Good,Medium,1
+ENQ-0493,Foundation,Instagram,35.61,2,Rural,0,Concern,High,0
+ENQ-0494,NEET,Education Fair,8.08,3,Metro,0,Moderate,High,1
+ENQ-0495,UPSC,Google Ads,18.84,1,Metro,0,Good,Low,0
+ENQ-0496,Foundation,Referral,17.71,1,Tier 2,1,Concern,High,1
+ENQ-0497,NEET,Website,25.15,3,Tier 2,0,Moderate,Medium,0
+ENQ-0498,Foundation,Instagram,4.64,1,Tier 2,1,Moderate,Low,1
+ENQ-0499,NEET,Google Ads,23.67,3,Tier 3,1,Good,Low,1
+ENQ-0500,NEET,Referral,45.58,3,Tier 3,0,Good,Medium,1
+ENQ-0501,UPSC,Instagram,7.61,3,Metro,1,Good,Medium,0
+ENQ-0502,Banking,Website,9.77,2,Tier 2,1,Moderate,High,1
+ENQ-0503,Banking,Education Fair,6.08,8,Tier 2,1,Moderate,Medium,1
+ENQ-0504,NEET,Google Ads,7.07,1,Tier 2,1,Concern,High,1
+ENQ-0505,NEET,Walk-in,40.64,3,Metro,0,Concern,High,1
+ENQ-0506,UPSC,Instagram,4.04,1,Tier 2,1,Good,High,1
+ENQ-0507,NEET,Education Fair,4.26,2,Tier 2,0,Concern,Medium,0
+ENQ-0508,UPSC,Education Fair,37.31,0,Metro,1,Good,High,1
+ENQ-0509,NEET,Referral,16.13,2,Tier 3,0,Good,High,1
+ENQ-0510,JEE,Website,57.53,1,Tier 2,0,Moderate,Low,0
+ENQ-0511,JEE,Referral,6.47,2,Tier 2,1,Concern,High,1
+ENQ-0512,UPSC,Referral,10.56,2,Tier 2,0,Concern,Medium,0
+ENQ-0513,JEE,Instagram,5.41,1,Tier 3,0,Moderate,Medium,0
+ENQ-0514,NEET,Instagram,10.72,1,Metro,1,Good,Medium,1
+ENQ-0515,NEET,Instagram,2.1,2,Metro,1,Good,High,1
+ENQ-0516,JEE,Google Ads,16.98,1,Metro,1,Good,High,1
+ENQ-0517,NEET,Instagram,12.49,6,Tier 2,1,Moderate,Low,1
+ENQ-0518,UPSC,Instagram,9.03,1,Metro,1,Moderate,Medium,1
+ENQ-0519,JEE,Website,6.81,2,Tier 3,1,Good,High,1
+ENQ-0520,UPSC,Instagram,4.43,1,Metro,0,Good,Medium,1
+ENQ-0521,Banking,Instagram,17.61,4,Metro,0,Moderate,Medium,1
+ENQ-0522,NEET,Website,3.51,2,Tier 2,1,Moderate,High,0
+ENQ-0523,JEE,Referral,14.66,3,Tier 3,1,Good,Medium,1
+ENQ-0524,Foundation,Website,55.33,2,Tier 3,0,Good,Medium,0
+ENQ-0525,JEE,Google Ads,33.54,1,Tier 3,0,Moderate,Medium,0
+ENQ-0526,NEET,Instagram,2.64,2,Tier 2,0,Moderate,Low,1
+ENQ-0527,Banking,Google Ads,6.01,3,Tier 3,1,Good,Medium,1
+ENQ-0528,Banking,Google Ads,13.58,5,Tier 3,1,Good,Low,0
+ENQ-0529,UPSC,Google Ads,8.94,3,Metro,0,Concern,Medium,1
+ENQ-0530,NEET,Website,2.89,3,Tier 2,0,Moderate,Medium,0
+ENQ-0531,Foundation,Website,13.16,0,Tier 3,0,Good,Medium,0
+ENQ-0532,Foundation,Website,9.41,2,Metro,1,Moderate,Medium,1
+ENQ-0533,NEET,Website,48.29,2,Tier 2,0,Moderate,High,0
+ENQ-0534,Foundation,Instagram,7.65,2,Tier 2,0,Good,Low,0
+ENQ-0535,JEE,Education Fair,25.61,1,Tier 2,0,Good,Low,1
+ENQ-0536,JEE,Website,3.23,3,Metro,1,Concern,High,1
+ENQ-0537,NEET,Google Ads,3.96,1,Tier 3,0,Moderate,Medium,0
+ENQ-0538,JEE,Referral,17.52,1,Tier 3,0,Good,Low,0
+ENQ-0539,JEE,Instagram,23.84,2,Metro,0,Moderate,Low,0
+ENQ-0540,UPSC,Referral,4.2,2,Tier 2,1,Good,Medium,1
+ENQ-0541,Banking,Referral,9.68,2,Metro,0,Moderate,High,1
+ENQ-0542,Foundation,Referral,2.93,1,Metro,0,Good,Medium,1
+ENQ-0543,UPSC,Walk-in,8.13,2,Rural,0,Good,High,0
+ENQ-0544,Banking,Walk-in,19.32,0,Tier 2,0,Good,Medium,0
+ENQ-0545,JEE,Referral,6.56,0,Tier 2,1,Concern,Medium,0
+ENQ-0546,NEET,Referral,7.68,2,Metro,1,Moderate,Medium,1
+ENQ-0547,NEET,Education Fair,3.63,1,Rural,0,Concern,High,0
+ENQ-0548,JEE,Instagram,5.47,1,Metro,1,Good,Medium,1
+ENQ-0549,UPSC,Walk-in,42.28,3,Tier 3,0,Moderate,Medium,0
+ENQ-0550,NEET,Walk-in,10.09,2,Metro,1,Moderate,Medium,1
+ENQ-0551,NEET,Website,4.05,2,Metro,0,Moderate,High,0
+ENQ-0552,JEE,Referral,7.26,2,Tier 3,0,Good,High,1
+ENQ-0553,JEE,Website,2.44,2,Metro,1,Moderate,Low,1
+ENQ-0554,Banking,Education Fair,4.01,0,Tier 3,1,Good,Medium,0
+ENQ-0555,JEE,Walk-in,30.15,5,Metro,1,Good,Medium,1
+ENQ-0556,JEE,Website,8.41,1,Tier 3,1,Moderate,Medium,1
+ENQ-0557,NEET,Instagram,47.33,3,Tier 3,1,Good,Low,0
+ENQ-0558,NEET,Walk-in,8.75,3,Tier 3,1,Good,Medium,1
+ENQ-0559,Foundation,Referral,9.2,1,Metro,0,Concern,High,0
+ENQ-0560,NEET,Instagram,16.36,1,Tier 3,0,Good,High,1
+ENQ-0561,JEE,Website,0.98,3,Rural,1,Moderate,High,1
+ENQ-0562,JEE,Website,11.29,2,Metro,0,Concern,Low,1
+ENQ-0563,UPSC,Google Ads,9.1,3,Metro,1,Moderate,Medium,0
+ENQ-0564,Foundation,Referral,33.55,0,Tier 3,0,Good,Low,0
+ENQ-0565,Foundation,Website,21.54,2,Metro,0,Moderate,Medium,0
+ENQ-0566,Foundation,Referral,3.62,1,Tier 3,0,Moderate,Low,0
+ENQ-0567,UPSC,Instagram,27.27,0,Tier 3,1,Good,Low,1
+ENQ-0568,JEE,Instagram,7.59,3,Metro,0,Moderate,Medium,1
+ENQ-0569,NEET,Website,4.4,1,Tier 2,1,Concern,High,0
+ENQ-0570,Foundation,Education Fair,11.22,0,Tier 2,0,Good,High,1
+ENQ-0571,NEET,Instagram,7.99,1,Metro,0,Good,Medium,1
+ENQ-0572,UPSC,Website,35.08,1,Tier 3,1,Moderate,Low,0
+ENQ-0573,NEET,Google Ads,12.67,3,Metro,0,Good,Medium,1
+ENQ-0574,UPSC,Google Ads,11.3,3,Tier 2,1,Moderate,Medium,1
+ENQ-0575,Banking,Website,20.4,3,Tier 3,0,Good,Medium,1
+ENQ-0576,NEET,Website,24.02,1,Metro,0,Good,Medium,0
+ENQ-0577,Banking,Website,18.47,1,Tier 3,0,Moderate,High,0
+ENQ-0578,Foundation,Google Ads,31.71,1,Metro,1,Concern,Low,1
+ENQ-0579,Banking,Instagram,15.92,3,Tier 2,0,Good,Medium,0
+ENQ-0580,NEET,Education Fair,10.94,3,Metro,0,Concern,High,1
+ENQ-0581,NEET,Instagram,27.2,7,Tier 3,1,Good,Medium,1
+ENQ-0582,Foundation,Google Ads,8.78,2,Tier 3,1,Good,Medium,0
+ENQ-0583,JEE,Instagram,9.76,4,Tier 3,1,Moderate,Medium,1
+ENQ-0584,NEET,Instagram,40.99,1,Rural,1,Good,High,1
+ENQ-0585,Banking,Instagram,37.66,3,Tier 3,0,Moderate,Medium,0
+ENQ-0586,Foundation,Referral,9.42,2,Tier 3,0,Good,Medium,1
+ENQ-0587,JEE,Walk-in,6.45,0,Tier 2,1,Moderate,High,1
+ENQ-0588,NEET,Instagram,32.91,2,Rural,1,Good,Medium,0
+ENQ-0589,JEE,Referral,18.73,1,Tier 2,1,Moderate,Medium,1
+ENQ-0590,JEE,Referral,12.41,0,Tier 3,1,Concern,Medium,0
+ENQ-0591,Banking,Google Ads,7.22,2,Metro,1,Good,Medium,1
+ENQ-0592,NEET,Google Ads,12.58,2,Tier 2,0,Good,Medium,1
+ENQ-0593,NEET,Website,9.31,2,Tier 3,0,Concern,Medium,0
+ENQ-0594,Foundation,Instagram,5.39,2,Metro,1,Good,Low,1
+ENQ-0595,JEE,Walk-in,10.59,4,Metro,0,Moderate,Medium,1
+ENQ-0596,JEE,Google Ads,11.89,3,Rural,0,Moderate,Low,0
+ENQ-0597,Foundation,Instagram,6.9,3,Tier 2,0,Concern,Medium,0
+ENQ-0598,Foundation,Referral,20.46,0,Metro,1,Good,Medium,1
+ENQ-0599,Banking,Education Fair,28.37,5,Tier 2,1,Good,Medium,1
+ENQ-0600,Foundation,Education Fair,21.64,1,Tier 2,1,Good,Low,1
+ENQ-0601,NEET,Referral,7.5,2,Tier 2,0,Good,Low,1
+ENQ-0602,UPSC,Website,18.04,2,Rural,0,Good,Medium,1
+ENQ-0603,Banking,Referral,10.14,0,Rural,0,Concern,Medium,0
+ENQ-0604,UPSC,Google Ads,3.32,2,Tier 2,1,Good,Low,1
+ENQ-0605,Banking,Instagram,16.81,2,Tier 3,0,Good,Low,0
+ENQ-0606,UPSC,Instagram,10.74,3,Tier 2,1,Good,Low,1
+ENQ-0607,Banking,Website,86.01,2,Tier 3,0,Good,High,1
+ENQ-0608,JEE,Instagram,32.74,1,Metro,1,Moderate,High,0
+ENQ-0609,UPSC,Website,17.37,0,Metro,0,Good,Medium,0
+ENQ-0610,NEET,Walk-in,11.73,6,Rural,1,Moderate,Medium,1
+ENQ-0611,Foundation,Google Ads,10.9,1,Tier 3,1,Moderate,High,1
+ENQ-0612,Foundation,Google Ads,4.04,2,Metro,0,Good,Medium,0
+ENQ-0613,Banking,Referral,2.16,2,Tier 3,0,Moderate,Medium,1
+ENQ-0614,Banking,Google Ads,4.52,1,Tier 2,0,Good,High,1
+ENQ-0615,NEET,Walk-in,9.11,3,Tier 2,0,Good,Medium,0
+ENQ-0616,UPSC,Referral,1.58,0,Metro,1,Concern,High,1
+ENQ-0617,UPSC,Instagram,5.97,1,Metro,0,Concern,Low,0
+ENQ-0618,NEET,Google Ads,7.69,2,Tier 2,1,Good,Medium,1
+ENQ-0619,JEE,Google Ads,7.9,3,Tier 2,0,Moderate,Medium,0
+ENQ-0620,JEE,Google Ads,5.41,2,Tier 2,1,Good,Medium,1
+ENQ-0621,UPSC,Google Ads,7.1,3,Metro,0,Moderate,High,1
+ENQ-0622,NEET,Education Fair,41.07,1,Rural,0,Moderate,Medium,1
+ENQ-0623,Banking,Instagram,16.66,2,Tier 2,0,Good,Low,1
+ENQ-0624,NEET,Education Fair,5.89,2,Tier 3,1,Concern,Medium,1
+ENQ-0625,Banking,Website,8.95,5,Metro,0,Moderate,High,1
+ENQ-0626,NEET,Referral,9.26,6,Tier 2,1,Good,Medium,1
+ENQ-0627,UPSC,Website,4.94,3,Tier 3,0,Concern,High,0
+ENQ-0628,JEE,Walk-in,4.93,4,Tier 2,1,Moderate,Medium,1
+ENQ-0629,Foundation,Walk-in,22.4,0,Metro,1,Good,Medium,1
+ENQ-0630,UPSC,Walk-in,6.64,0,Metro,0,Moderate,Medium,1
+ENQ-0631,Banking,Instagram,3.74,3,Metro,1,Concern,High,1
+ENQ-0632,UPSC,Referral,9.15,0,Tier 2,0,Concern,High,1
+ENQ-0633,JEE,Google Ads,10.49,5,Tier 2,1,Good,High,1
+ENQ-0634,NEET,Website,1.77,0,Metro,0,Moderate,Medium,0
+ENQ-0635,JEE,Referral,9.16,4,Tier 2,1,Concern,Medium,1
+ENQ-0636,JEE,Referral,19.84,0,Metro,0,Concern,Medium,1
+ENQ-0637,Foundation,Referral,13.92,4,Tier 2,0,Good,High,1
+ENQ-0638,UPSC,Instagram,63.14,2,Tier 3,1,Moderate,High,0
+ENQ-0639,UPSC,Google Ads,27.48,3,Metro,0,Concern,Medium,0
+ENQ-0640,Banking,Instagram,32.51,2,Metro,0,Good,Medium,0
+ENQ-0641,UPSC,Website,96.0,3,Metro,0,Good,Low,0
+ENQ-0642,UPSC,Google Ads,18.07,2,Metro,1,Moderate,High,1
+ENQ-0643,JEE,Website,10.9,1,Tier 2,0,Moderate,High,1
+ENQ-0644,JEE,Google Ads,21.71,2,Metro,0,Moderate,Medium,0
+ENQ-0645,Foundation,Walk-in,5.9,2,Metro,1,Good,Medium,0
+ENQ-0646,Banking,Google Ads,10.4,5,Rural,1,Moderate,Medium,1
+ENQ-0647,JEE,Google Ads,5.47,3,Rural,0,Good,High,0
+ENQ-0648,NEET,Google Ads,13.31,2,Metro,0,Moderate,High,0
+ENQ-0649,Foundation,Website,5.45,1,Metro,0,Good,Medium,1
+ENQ-0650,JEE,Google Ads,5.29,3,Tier 2,1,Good,High,1
+ENQ-0651,NEET,Education Fair,13.48,1,Tier 3,0,Concern,Medium,0
+ENQ-0652,Banking,Referral,8.44,1,Tier 3,0,Moderate,High,1
+ENQ-0653,Foundation,Google Ads,1.84,1,Metro,0,Good,Medium,0
+ENQ-0654,JEE,Google Ads,2.75,1,Metro,0,Good,High,1
+ENQ-0655,Banking,Referral,3.58,2,Tier 2,0,Moderate,Low,1
+ENQ-0656,NEET,Education Fair,4.48,1,Tier 3,1,Concern,High,1
+ENQ-0657,Banking,Referral,13.49,3,Tier 3,0,Good,High,1
+ENQ-0658,NEET,Website,11.43,3,Metro,0,Concern,Low,0
+ENQ-0659,Foundation,Instagram,23.46,0,Tier 2,1,Good,High,1
+ENQ-0660,NEET,Instagram,17.99,2,Metro,0,Moderate,High,0
+ENQ-0661,JEE,Google Ads,23.6,2,Tier 3,0,Good,High,1
+ENQ-0662,Banking,Referral,15.91,0,Rural,0,Good,Medium,1
+ENQ-0663,JEE,Referral,11.34,4,Tier 2,1,Concern,Medium,1
+ENQ-0664,JEE,Walk-in,24.15,2,Metro,0,Good,Low,0
+ENQ-0665,NEET,Referral,20.73,3,Tier 2,1,Concern,Medium,1
+ENQ-0666,UPSC,Google Ads,13.06,1,Tier 2,0,Good,Medium,0
+ENQ-0667,UPSC,Google Ads,27.95,2,Tier 3,0,Good,High,0
+ENQ-0668,Banking,Instagram,1.29,4,Tier 2,0,Concern,Low,0
+ENQ-0669,NEET,Website,7.41,3,Tier 3,0,Moderate,Low,0
+ENQ-0670,NEET,Referral,7.32,2,Metro,0,Good,Low,0
+ENQ-0671,JEE,Website,25.27,4,Metro,1,Moderate,High,0
+ENQ-0672,Foundation,Referral,36.08,1,Metro,0,Good,Medium,1
+ENQ-0673,Banking,Referral,2.77,0,Metro,0,Concern,Medium,0
+ENQ-0674,Foundation,Referral,31.48,0,Metro,1,Good,Low,0
+ENQ-0675,Foundation,Website,3.51,2,Tier 3,0,Moderate,High,0
+ENQ-0676,NEET,Referral,3.6,2,Metro,0,Good,Low,1
+ENQ-0677,Banking,Referral,7.77,2,Metro,0,Moderate,Medium,1
+ENQ-0678,NEET,Google Ads,7.24,1,Metro,0,Concern,Low,0
+ENQ-0679,JEE,Google Ads,2.52,5,Metro,1,Concern,Medium,0
+ENQ-0680,NEET,Walk-in,16.48,3,Tier 3,1,Good,Low,1
+ENQ-0681,JEE,Google Ads,16.9,1,Rural,0,Good,Medium,0
+ENQ-0682,JEE,Google Ads,23.24,1,Metro,1,Good,High,1
+ENQ-0683,JEE,Instagram,6.56,1,Tier 3,0,Concern,Medium,0
+ENQ-0684,NEET,Website,9.17,4,Tier 3,1,Good,Low,1
+ENQ-0685,Foundation,Walk-in,9.25,0,Rural,1,Moderate,High,1
+ENQ-0686,NEET,Google Ads,39.84,6,Tier 2,0,Good,Medium,1
+ENQ-0687,NEET,Instagram,0.85,1,Metro,0,Concern,Low,0
+ENQ-0688,Banking,Website,4.21,0,Tier 2,1,Moderate,Low,1
+ENQ-0689,UPSC,Walk-in,9.53,3,Tier 3,0,Moderate,Medium,1
+ENQ-0690,Foundation,Referral,3.77,2,Tier 3,0,Concern,Low,1
+ENQ-0691,NEET,Education Fair,7.62,2,Tier 2,1,Concern,High,1
+ENQ-0692,Banking,Referral,8.52,2,Metro,0,Moderate,Medium,1
+ENQ-0693,JEE,Google Ads,5.42,1,Tier 3,0,Moderate,Medium,1
+ENQ-0694,NEET,Education Fair,10.02,2,Tier 3,0,Moderate,Low,0
+ENQ-0695,Banking,Google Ads,16.18,1,Tier 2,1,Good,High,1
+ENQ-0696,NEET,Instagram,7.76,6,Tier 3,0,Good,High,1
+ENQ-0697,UPSC,Google Ads,6.45,4,Tier 2,0,Moderate,Medium,0
+ENQ-0698,Foundation,Instagram,8.24,1,Tier 2,0,Moderate,Medium,0
+ENQ-0699,Foundation,Referral,9.43,1,Tier 2,0,Good,Low,0
+ENQ-0700,NEET,Google Ads,2.16,2,Tier 3,1,Good,Medium,0
+ENQ-0701,JEE,Website,14.05,3,Rural,0,Moderate,Low,1
+ENQ-0702,NEET,Referral,6.47,2,Tier 2,1,Good,Medium,1
+ENQ-0703,JEE,Referral,27.72,1,Tier 2,0,Moderate,Low,1
+ENQ-0704,Banking,Google Ads,15.68,1,Tier 2,1,Moderate,Medium,1
+ENQ-0705,NEET,Website,25.65,5,Metro,0,Good,High,1
+ENQ-0706,Foundation,Referral,4.02,3,Metro,1,Good,Medium,1
+ENQ-0707,UPSC,Google Ads,6.92,1,Metro,0,Good,Low,1
+ENQ-0708,UPSC,Instagram,3.3,3,Tier 2,1,Good,High,1
+ENQ-0709,NEET,Instagram,5.21,5,Metro,0,Moderate,Medium,1
+ENQ-0710,NEET,Website,27.5,4,Tier 2,0,Moderate,High,0
+ENQ-0711,Banking,Education Fair,33.59,1,Tier 3,0,Concern,Low,0
+ENQ-0712,Foundation,Walk-in,3.58,1,Metro,0,Good,High,1
+ENQ-0713,UPSC,Walk-in,6.43,0,Tier 2,0,Moderate,Medium,1
+ENQ-0714,Banking,Instagram,8.89,5,Rural,1,Good,Medium,1
+ENQ-0715,UPSC,Google Ads,15.61,4,Tier 2,1,Concern,High,0
+ENQ-0716,JEE,Instagram,2.13,2,Metro,0,Good,Medium,1
+ENQ-0717,Foundation,Referral,2.43,0,Tier 2,1,Moderate,Low,1
+ENQ-0718,JEE,Education Fair,14.38,1,Tier 2,0,Moderate,Medium,0
+ENQ-0719,Foundation,Instagram,1.81,3,Tier 2,0,Good,Low,0
+ENQ-0720,Banking,Website,6.49,1,Metro,1,Concern,Low,1
+ENQ-0721,NEET,Referral,10.89,2,Tier 2,0,Good,Medium,1
+ENQ-0722,NEET,Google Ads,13.51,5,Tier 2,0,Good,Medium,1
+ENQ-0723,JEE,Walk-in,8.41,4,Metro,0,Moderate,Low,1
+ENQ-0724,Banking,Referral,6.95,2,Tier 2,0,Moderate,Medium,0
+ENQ-0725,JEE,Instagram,19.45,3,Metro,0,Good,Medium,1
+ENQ-0726,JEE,Google Ads,12.09,4,Tier 2,0,Good,Low,0
+ENQ-0727,JEE,Google Ads,5.47,2,Tier 3,0,Good,Low,1
+ENQ-0728,JEE,Instagram,9.8,1,Metro,1,Concern,Medium,1
+ENQ-0729,NEET,Referral,13.14,2,Tier 2,1,Moderate,High,1
+ENQ-0730,NEET,Google Ads,40.87,3,Tier 2,0,Good,Medium,1
+ENQ-0731,NEET,Instagram,18.51,1,Metro,0,Good,Medium,0
+ENQ-0732,JEE,Walk-in,26.64,3,Rural,0,Concern,Medium,1
+ENQ-0733,JEE,Website,5.65,1,Tier 2,0,Concern,Medium,0
+ENQ-0734,NEET,Walk-in,6.08,2,Metro,0,Good,Medium,1
+ENQ-0735,JEE,Walk-in,7.77,4,Rural,1,Moderate,Medium,1
+ENQ-0736,Foundation,Referral,8.4,1,Tier 3,1,Good,Medium,1
+ENQ-0737,JEE,Instagram,4.03,5,Tier 3,0,Good,Medium,0
+ENQ-0738,NEET,Referral,27.83,0,Metro,1,Concern,Low,1
+ENQ-0739,NEET,Website,20.1,4,Metro,1,Concern,High,0
+ENQ-0740,NEET,Website,7.32,2,Tier 2,1,Good,Low,1
+ENQ-0741,JEE,Instagram,16.37,2,Metro,0,Concern,Medium,1
+ENQ-0742,JEE,Google Ads,11.47,2,Metro,1,Moderate,Low,1
+ENQ-0743,Banking,Instagram,17.49,0,Tier 3,1,Moderate,Low,1
+ENQ-0744,JEE,Google Ads,3.03,1,Metro,0,Moderate,High,1
+ENQ-0745,NEET,Referral,8.38,3,Metro,1,Moderate,Low,1
+ENQ-0746,NEET,Google Ads,9.03,0,Metro,1,Concern,Medium,1
+ENQ-0747,NEET,Instagram,16.12,2,Tier 2,0,Good,Medium,1
+ENQ-0748,NEET,Instagram,5.56,2,Tier 2,0,Moderate,Low,0
+ENQ-0749,UPSC,Referral,1.13,1,Tier 3,0,Good,Low,1
+ENQ-0750,UPSC,Instagram,3.78,3,Metro,1,Moderate,Medium,0
+ENQ-0751,JEE,Instagram,9.01,2,Metro,0,Good,Low,1
+ENQ-0752,NEET,Google Ads,10.02,2,Tier 2,0,Good,Medium,1
+ENQ-0753,JEE,Google Ads,39.69,3,Tier 2,0,Moderate,High,1
+ENQ-0754,NEET,Instagram,15.57,4,Tier 2,1,Good,High,1
+ENQ-0755,Foundation,Google Ads,10.17,1,Rural,1,Good,Medium,1
+ENQ-0756,JEE,Google Ads,9.23,0,Tier 2,0,Good,Medium,0
+ENQ-0757,NEET,Google Ads,24.25,3,Tier 2,0,Moderate,Medium,1
+ENQ-0758,Banking,Website,5.75,1,Rural,0,Good,Medium,1
+ENQ-0759,JEE,Website,8.42,2,Metro,0,Good,High,1
+ENQ-0760,NEET,Referral,3.76,4,Rural,1,Moderate,Medium,1
+ENQ-0761,UPSC,Website,31.69,3,Tier 2,0,Concern,Medium,1
+ENQ-0762,JEE,Google Ads,13.25,1,Tier 2,1,Moderate,High,1
+ENQ-0763,JEE,Instagram,5.2,1,Rural,1,Good,Medium,0
+ENQ-0764,JEE,Walk-in,8.61,4,Tier 2,1,Concern,Low,0
+ENQ-0765,Banking,Instagram,14.63,2,Tier 2,0,Concern,Medium,1
+ENQ-0766,JEE,Education Fair,7.67,2,Metro,0,Moderate,Low,0
+ENQ-0767,JEE,Referral,6.02,3,Tier 2,0,Moderate,Low,0
+ENQ-0768,JEE,Website,5.44,1,Tier 2,1,Good,High,1
+ENQ-0769,JEE,Google Ads,12.66,3,Metro,1,Moderate,Medium,1
+ENQ-0770,Foundation,Education Fair,7.0,5,Tier 3,1,Moderate,High,1
+ENQ-0771,JEE,Instagram,6.45,3,Tier 2,1,Good,Medium,1
+ENQ-0772,Foundation,Google Ads,3.05,1,Tier 2,0,Good,Medium,0
+ENQ-0773,Foundation,Google Ads,10.13,3,Metro,0,Good,Medium,1
+ENQ-0774,UPSC,Instagram,8.13,0,Tier 2,1,Moderate,Low,1
+ENQ-0775,JEE,Google Ads,7.22,3,Metro,0,Good,Medium,0
+ENQ-0776,Banking,Walk-in,11.23,2,Metro,1,Moderate,Low,1
+ENQ-0777,Foundation,Website,17.92,0,Tier 2,1,Moderate,Medium,0
+ENQ-0778,JEE,Referral,17.22,5,Metro,1,Good,High,1
+ENQ-0779,UPSC,Walk-in,15.18,5,Metro,1,Good,High,1
+ENQ-0780,Banking,Instagram,7.73,2,Tier 2,0,Good,Medium,1
+ENQ-0781,JEE,Instagram,5.86,2,Metro,0,Good,Medium,1
+ENQ-0782,Banking,Instagram,3.91,3,Rural,0,Moderate,High,1
+ENQ-0783,NEET,Website,5.73,3,Rural,1,Moderate,Medium,1
+ENQ-0784,Foundation,Walk-in,9.65,3,Tier 2,0,Concern,High,1
+ENQ-0785,Banking,Instagram,4.86,3,Rural,1,Concern,Medium,1
+ENQ-0786,NEET,Website,10.29,2,Tier 3,0,Good,Medium,0
+ENQ-0787,UPSC,Website,4.18,3,Metro,0,Moderate,High,0
+ENQ-0788,NEET,Referral,2.31,4,Tier 3,0,Good,High,1
+ENQ-0789,UPSC,Education Fair,19.04,2,Metro,1,Moderate,Medium,1
+ENQ-0790,Foundation,Referral,6.34,2,Tier 3,0,Good,Medium,1
+ENQ-0791,JEE,Google Ads,4.66,4,Tier 2,0,Good,Low,0
+ENQ-0792,NEET,Instagram,3.74,4,Metro,0,Moderate,High,1
+ENQ-0793,NEET,Google Ads,13.59,0,Metro,0,Moderate,Medium,1
+ENQ-0794,JEE,Education Fair,30.53,3,Rural,1,Good,Medium,1
+ENQ-0795,JEE,Google Ads,6.74,4,Metro,0,Good,Medium,1
+ENQ-0796,NEET,Website,7.9,1,Metro,0,Moderate,Medium,1
+ENQ-0797,JEE,Website,23.59,4,Metro,0,Moderate,High,1
+ENQ-0798,JEE,Walk-in,2.04,1,Tier 2,0,Moderate,Low,0
+ENQ-0799,UPSC,Website,50.49,0,Tier 3,0,Good,Low,0
+ENQ-0800,Foundation,Google Ads,75.75,6,Tier 3,0,Good,Medium,1
+ENQ-0801,UPSC,Education Fair,0.95,4,Tier 2,0,Moderate,Medium,1
+ENQ-0802,NEET,Referral,8.73,2,Metro,0,Moderate,High,1
+ENQ-0803,Banking,Instagram,5.15,2,Metro,0,Good,High,1
+ENQ-0804,Foundation,Website,7.58,4,Tier 2,1,Good,High,1
+ENQ-0805,JEE,Instagram,6.65,4,Tier 3,0,Good,Medium,0
+ENQ-0806,JEE,Walk-in,18.92,0,Tier 3,1,Moderate,High,0
+ENQ-0807,Foundation,Walk-in,8.62,2,Tier 2,1,Good,High,1
+ENQ-0808,JEE,Google Ads,4.37,4,Tier 2,1,Moderate,High,1
+ENQ-0809,NEET,Instagram,8.2,4,Tier 2,0,Concern,High,1
+ENQ-0810,Banking,Instagram,14.7,5,Tier 2,1,Good,Medium,1
+ENQ-0811,JEE,Instagram,3.47,2,Tier 2,1,Good,Medium,1
+ENQ-0812,JEE,Google Ads,2.34,3,Tier 3,1,Good,Medium,1
+ENQ-0813,Banking,Website,51.62,1,Tier 2,1,Good,Medium,0
+ENQ-0814,Foundation,Instagram,5.5,4,Rural,0,Concern,Medium,1
+ENQ-0815,JEE,Instagram,8.44,4,Tier 2,1,Concern,Low,0
+ENQ-0816,Banking,Website,6.77,1,Metro,1,Good,High,1
+ENQ-0817,Banking,Walk-in,15.12,1,Metro,0,Concern,High,0
+ENQ-0818,Foundation,Website,42.81,2,Tier 2,0,Good,Low,1
+ENQ-0819,Foundation,Referral,15.53,5,Tier 2,1,Moderate,Medium,1
+ENQ-0820,JEE,Education Fair,2.61,5,Tier 2,0,Moderate,Medium,1
+ENQ-0821,JEE,Walk-in,2.93,6,Tier 3,1,Good,High,1
+ENQ-0822,Foundation,Website,6.76,0,Metro,0,Moderate,High,0
+ENQ-0823,NEET,Instagram,7.55,2,Tier 3,1,Moderate,High,0
+ENQ-0824,Foundation,Education Fair,2.2,5,Tier 3,0,Good,Low,1
+ENQ-0825,UPSC,Education Fair,19.04,1,Tier 2,1,Concern,Medium,0
+ENQ-0826,JEE,Google Ads,3.77,1,Tier 2,0,Good,High,1
+ENQ-0827,Foundation,Referral,33.76,5,Metro,1,Good,High,1
+ENQ-0828,JEE,Instagram,44.59,1,Tier 2,0,Concern,High,1
+ENQ-0829,Banking,Google Ads,7.68,2,Tier 3,0,Good,High,1
+ENQ-0830,JEE,Google Ads,13.78,1,Rural,0,Good,Medium,0
+ENQ-0831,Foundation,Instagram,3.33,1,Tier 2,0,Good,Medium,1
+ENQ-0832,Foundation,Referral,16.12,1,Metro,1,Good,Low,1
+ENQ-0833,NEET,Referral,6.21,4,Tier 3,0,Good,Medium,1
+ENQ-0834,Foundation,Google Ads,3.77,3,Tier 3,0,Good,Low,0
+ENQ-0835,UPSC,Website,7.42,3,Tier 2,1,Moderate,Low,1
+ENQ-0836,Foundation,Website,6.39,2,Tier 3,0,Good,Low,1
+ENQ-0837,UPSC,Website,7.2,3,Metro,0,Concern,Low,1
+ENQ-0838,Banking,Walk-in,21.27,5,Metro,1,Concern,Medium,1
+ENQ-0839,NEET,Referral,4.87,1,Metro,0,Good,High,0
+ENQ-0840,NEET,Instagram,41.46,2,Metro,1,Concern,High,1
+ENQ-0841,JEE,Google Ads,3.08,5,Tier 3,1,Concern,Medium,1
+ENQ-0842,UPSC,Referral,37.45,2,Tier 2,0,Concern,Medium,0
+ENQ-0843,NEET,Referral,4.0,3,Metro,0,Moderate,High,1
+ENQ-0844,NEET,Walk-in,9.48,3,Tier 2,1,Good,Low,1
+ENQ-0845,JEE,Instagram,6.25,2,Tier 2,0,Good,Low,1
+ENQ-0846,Banking,Website,7.08,1,Metro,1,Concern,Medium,0
+ENQ-0847,NEET,Instagram,18.75,4,Metro,0,Moderate,Medium,1
+ENQ-0848,Foundation,Instagram,33.95,2,Tier 2,0,Concern,High,0
+ENQ-0849,JEE,Google Ads,26.1,3,Metro,1,Moderate,Medium,1
+ENQ-0850,Banking,Referral,6.73,0,Tier 3,0,Good,High,1
+ENQ-0851,JEE,Referral,11.1,3,Metro,0,Good,Medium,1
+ENQ-0852,JEE,Referral,4.88,2,Tier 3,0,Concern,Medium,1
+ENQ-0853,Banking,Google Ads,4.08,1,Tier 3,1,Good,High,0
+ENQ-0854,Banking,Walk-in,3.58,2,Metro,0,Moderate,Medium,0
+ENQ-0855,JEE,Google Ads,6.54,2,Metro,0,Concern,Medium,1
+ENQ-0856,NEET,Education Fair,11.73,2,Rural,0,Good,Medium,0
+ENQ-0857,UPSC,Website,1.87,1,Tier 2,1,Good,Low,0
+ENQ-0858,Banking,Referral,9.12,3,Tier 2,0,Moderate,High,0
+ENQ-0859,NEET,Google Ads,34.42,1,Metro,0,Concern,Low,0
+ENQ-0860,NEET,Referral,24.62,0,Metro,0,Moderate,High,0
+ENQ-0861,UPSC,Referral,5.77,3,Tier 2,0,Good,High,1
+ENQ-0862,UPSC,Referral,2.89,1,Tier 3,0,Good,Low,0
+ENQ-0863,UPSC,Walk-in,14.03,1,Metro,1,Good,Medium,1
+ENQ-0864,Foundation,Instagram,1.32,3,Tier 3,1,Good,Medium,1
+ENQ-0865,JEE,Referral,24.38,3,Tier 3,0,Good,Medium,1
+ENQ-0866,Banking,Instagram,7.91,2,Metro,0,Concern,Medium,0
+ENQ-0867,Banking,Referral,45.0,0,Metro,0,Good,Low,0
+ENQ-0868,UPSC,Website,2.19,2,Metro,0,Moderate,High,0
+ENQ-0869,JEE,Education Fair,20.71,3,Tier 2,0,Concern,Low,0
+ENQ-0870,JEE,Instagram,8.71,3,Tier 2,0,Moderate,Low,1
+ENQ-0871,UPSC,Website,7.16,0,Tier 2,1,Moderate,Low,1
+ENQ-0872,JEE,Referral,2.96,3,Metro,0,Good,Medium,1
+ENQ-0873,Banking,Instagram,15.74,3,Tier 3,0,Moderate,Medium,1
+ENQ-0874,NEET,Walk-in,16.86,4,Tier 2,1,Good,Medium,1
+ENQ-0875,UPSC,Instagram,43.27,2,Tier 2,0,Good,Medium,0
+ENQ-0876,Banking,Instagram,22.35,2,Tier 2,0,Moderate,Low,1
+ENQ-0877,NEET,Walk-in,5.73,0,Metro,0,Good,Medium,1
+ENQ-0878,NEET,Referral,4.04,3,Tier 3,1,Good,Medium,1
+ENQ-0879,Foundation,Referral,2.96,4,Tier 2,0,Moderate,Low,0
+ENQ-0880,Foundation,Instagram,33.19,3,Tier 2,0,Good,High,0
+ENQ-0881,NEET,Instagram,4.9,5,Metro,0,Good,Low,0
+ENQ-0882,Foundation,Instagram,33.39,2,Tier 2,0,Good,Low,0
+ENQ-0883,Banking,Website,14.82,1,Tier 2,0,Good,High,1
+ENQ-0884,NEET,Walk-in,12.56,4,Tier 2,0,Moderate,High,1
+ENQ-0885,JEE,Website,7.31,1,Tier 3,1,Moderate,Medium,1
+ENQ-0886,NEET,Instagram,16.64,0,Tier 3,1,Good,High,1
+ENQ-0887,NEET,Instagram,9.36,1,Metro,0,Moderate,Low,0
+ENQ-0888,JEE,Education Fair,6.93,2,Tier 3,0,Concern,High,0
+ENQ-0889,JEE,Instagram,17.14,0,Tier 2,0,Moderate,High,0
+ENQ-0890,Foundation,Instagram,8.39,1,Rural,0,Moderate,High,1
+ENQ-0891,NEET,Instagram,4.81,8,Metro,1,Moderate,Low,1
+ENQ-0892,Banking,Education Fair,15.8,2,Metro,0,Concern,Medium,0
+ENQ-0893,JEE,Website,8.99,3,Tier 2,1,Concern,Low,0
+ENQ-0894,JEE,Website,14.38,1,Metro,0,Good,Low,1
+ENQ-0895,UPSC,Education Fair,6.45,4,Tier 3,1,Good,Medium,0
+ENQ-0896,Banking,Instagram,3.39,4,Tier 2,1,Good,High,1
+ENQ-0897,JEE,Education Fair,41.46,4,Metro,1,Moderate,High,1
+ENQ-0898,JEE,Instagram,35.33,7,Tier 2,1,Good,Low,1
+ENQ-0899,JEE,Website,20.11,1,Tier 3,1,Concern,High,1
+ENQ-0900,NEET,Referral,6.82,7,Tier 3,0,Good,Low,1
+ENQ-0901,NEET,Referral,7.35,2,Tier 2,0,Moderate,Low,0
+ENQ-0902,JEE,Education Fair,30.72,3,Metro,0,Good,Medium,0
+ENQ-0903,JEE,Instagram,7.02,4,Metro,1,Good,Medium,1
+ENQ-0904,NEET,Education Fair,5.54,4,Tier 3,0,Good,Low,1
+ENQ-0905,Banking,Referral,46.59,1,Tier 3,1,Moderate,Low,0
+ENQ-0906,Foundation,Website,9.11,2,Tier 2,0,Moderate,Medium,1
+ENQ-0907,NEET,Education Fair,42.66,1,Tier 3,1,Good,Medium,1
+ENQ-0908,JEE,Instagram,2.89,1,Metro,0,Moderate,Medium,1
+ENQ-0909,JEE,Education Fair,14.74,1,Tier 3,1,Concern,Medium,0
+ENQ-0910,NEET,Website,55.17,4,Metro,0,Moderate,Low,0
+ENQ-0911,UPSC,Website,9.73,1,Metro,0,Moderate,Medium,0
+ENQ-0912,Banking,Instagram,7.58,4,Tier 2,1,Moderate,Low,1
+ENQ-0913,Banking,Referral,3.52,2,Tier 2,0,Concern,High,1
+ENQ-0914,Banking,Website,23.81,3,Rural,0,Moderate,Low,0
+ENQ-0915,Banking,Referral,4.93,4,Tier 2,1,Concern,Medium,1
+ENQ-0916,Banking,Instagram,8.75,4,Tier 3,1,Moderate,Medium,0
+ENQ-0917,JEE,Walk-in,3.32,2,Tier 3,0,Good,High,1
+ENQ-0918,JEE,Google Ads,35.64,5,Tier 3,0,Good,Low,0
+ENQ-0919,NEET,Instagram,25.32,1,Rural,0,Moderate,Medium,0
+ENQ-0920,Foundation,Website,9.24,4,Tier 2,0,Moderate,Medium,1
+ENQ-0921,JEE,Education Fair,3.56,5,Tier 2,0,Moderate,Medium,1
+ENQ-0922,UPSC,Instagram,35.01,4,Metro,0,Concern,Medium,1
+ENQ-0923,Foundation,Instagram,6.95,4,Metro,0,Moderate,Medium,1
+ENQ-0924,Foundation,Website,3.71,1,Tier 3,0,Good,High,0
+ENQ-0925,JEE,Instagram,2.12,1,Tier 2,1,Moderate,Medium,1
+ENQ-0926,JEE,Website,5.48,3,Tier 2,0,Good,Medium,1
+ENQ-0927,JEE,Website,2.76,1,Metro,0,Moderate,Medium,1
+ENQ-0928,Banking,Website,5.59,1,Tier 2,1,Concern,Medium,0
+ENQ-0929,Foundation,Referral,17.86,2,Tier 3,1,Good,Medium,1
+ENQ-0930,UPSC,Website,6.9,1,Metro,0,Concern,High,0
+ENQ-0931,NEET,Website,12.84,3,Tier 3,1,Moderate,Low,1
+ENQ-0932,NEET,Instagram,5.13,2,Tier 2,0,Good,Medium,1
+ENQ-0933,NEET,Website,10.03,3,Tier 3,0,Concern,Medium,0
+ENQ-0934,UPSC,Google Ads,48.56,0,Metro,0,Moderate,Low,1
+ENQ-0935,UPSC,Website,7.06,2,Tier 2,0,Moderate,Low,0
+ENQ-0936,JEE,Referral,13.15,2,Metro,1,Good,Medium,1
+ENQ-0937,Banking,Walk-in,2.51,4,Tier 2,0,Good,Medium,1
+ENQ-0938,JEE,Instagram,34.54,3,Tier 3,1,Moderate,Low,0
+ENQ-0939,Banking,Walk-in,6.32,2,Tier 2,0,Good,Low,1
+ENQ-0940,JEE,Instagram,23.17,1,Metro,0,Good,High,1
+ENQ-0941,JEE,Education Fair,8.54,1,Tier 3,0,Concern,Medium,0
+ENQ-0942,UPSC,Instagram,15.96,2,Metro,0,Moderate,Low,0
+ENQ-0943,JEE,Google Ads,16.78,3,Tier 2,1,Moderate,Low,0
+ENQ-0944,NEET,Instagram,6.46,3,Rural,1,Concern,High,1
+ENQ-0945,NEET,Walk-in,24.0,2,Tier 2,1,Good,Medium,0
+ENQ-0946,JEE,Referral,4.98,3,Tier 3,1,Good,Medium,1
+ENQ-0947,UPSC,Walk-in,18.38,2,Tier 2,0,Moderate,High,0
+ENQ-0948,Banking,Google Ads,6.81,3,Tier 3,0,Good,Medium,0
+ENQ-0949,Banking,Education Fair,12.77,2,Tier 2,0,Good,Medium,0
+ENQ-0950,NEET,Google Ads,6.41,1,Tier 3,1,Moderate,High,1
+ENQ-0951,Foundation,Instagram,9.9,2,Metro,0,Good,Medium,1
+ENQ-0952,JEE,Google Ads,3.81,5,Tier 3,0,Moderate,Low,0
+ENQ-0953,JEE,Instagram,11.71,1,Metro,1,Moderate,Low,0
+ENQ-0954,JEE,Google Ads,9.85,1,Rural,0,Moderate,Low,0
+ENQ-0955,Banking,Referral,5.99,1,Metro,0,Good,Low,0
+ENQ-0956,Banking,Walk-in,9.05,1,Metro,0,Good,Low,1
+ENQ-0957,UPSC,Instagram,10.63,1,Tier 3,0,Concern,Medium,1
+ENQ-0958,NEET,Instagram,5.62,0,Metro,0,Concern,High,0
+ENQ-0959,NEET,Walk-in,8.5,1,Tier 2,1,Moderate,Low,1
+ENQ-0960,NEET,Google Ads,4.04,1,Tier 3,1,Good,Medium,1
+ENQ-0961,Foundation,Google Ads,69.68,2,Metro,0,Moderate,Medium,0
+ENQ-0962,NEET,Education Fair,23.34,3,Metro,1,Good,Low,1
+ENQ-0963,JEE,Instagram,11.97,2,Tier 2,1,Good,Medium,1
+ENQ-0964,JEE,Website,25.69,3,Metro,1,Good,Low,0
+ENQ-0965,Banking,Walk-in,1.76,3,Metro,1,Good,Medium,0
+ENQ-0966,NEET,Website,1.08,5,Metro,1,Good,High,1
+ENQ-0967,Banking,Walk-in,6.76,3,Tier 2,0,Good,Low,1
+ENQ-0968,JEE,Walk-in,2.94,0,Metro,0,Concern,Low,0
+ENQ-0969,Foundation,Website,7.76,2,Metro,0,Moderate,Medium,1
+ENQ-0970,JEE,Instagram,11.3,3,Tier 2,0,Good,Medium,1
+ENQ-0971,JEE,Referral,20.75,2,Tier 2,1,Good,High,1
+ENQ-0972,JEE,Website,3.61,4,Metro,0,Concern,High,1
+ENQ-0973,JEE,Instagram,13.33,1,Metro,0,Good,High,0
+ENQ-0974,Banking,Education Fair,9.6,0,Tier 3,1,Good,High,0
+ENQ-0975,NEET,Referral,12.75,1,Tier 2,1,Moderate,Medium,1
+ENQ-0976,Foundation,Google Ads,6.1,2,Tier 2,0,Moderate,Medium,1
+ENQ-0977,NEET,Website,30.74,1,Tier 2,1,Moderate,High,1
+ENQ-0978,NEET,Website,8.69,2,Metro,0,Good,Medium,1
+ENQ-0979,Foundation,Website,42.86,3,Tier 3,0,Good,High,0
+ENQ-0980,JEE,Google Ads,4.85,1,Rural,0,Good,High,0
+ENQ-0981,Banking,Website,17.84,4,Rural,1,Moderate,Low,1
+ENQ-0982,UPSC,Walk-in,9.02,1,Metro,0,Good,Low,0
+ENQ-0983,UPSC,Instagram,7.18,1,Metro,0,Good,Low,0
+ENQ-0984,NEET,Website,16.24,1,Metro,1,Good,High,1
+ENQ-0985,JEE,Instagram,7.36,3,Metro,1,Concern,Medium,1
+ENQ-0986,Banking,Walk-in,0.99,1,Tier 2,0,Good,High,1
+ENQ-0987,NEET,Instagram,0.7,5,Tier 2,0,Good,Medium,1
+ENQ-0988,JEE,Website,27.98,1,Metro,1,Concern,Low,0
+ENQ-0989,NEET,Instagram,27.0,0,Rural,1,Moderate,Medium,0
+ENQ-0990,UPSC,Website,47.19,4,Metro,0,Moderate,Low,0
+ENQ-0991,Foundation,Google Ads,9.35,2,Metro,0,Moderate,Medium,1
+ENQ-0992,UPSC,Google Ads,3.16,2,Tier 3,0,Good,Medium,1
+ENQ-0993,UPSC,Walk-in,6.64,1,Tier 3,1,Moderate,High,1
+ENQ-0994,JEE,Website,9.58,0,Tier 2,0,Good,Low,0
+ENQ-0995,Banking,Website,4.03,1,Tier 2,1,Concern,Medium,0
+ENQ-0996,NEET,Referral,38.52,2,Metro,0,Good,High,0
+ENQ-0997,Foundation,Website,63.66,3,Metro,1,Moderate,High,0
+ENQ-0998,JEE,Instagram,14.25,1,Tier 2,0,Moderate,Low,1
+ENQ-0999,Banking,Education Fair,9.4,1,Tier 2,1,Good,High,1
+ENQ-1000,NEET,Instagram,3.16,1,Tier 2,0,Good,Low,1
+ENQ-1001,JEE,Google Ads,35.32,2,Metro,0,Moderate,Medium,1
+ENQ-1002,NEET,Website,10.12,0,Tier 3,0,Good,Medium,1
+ENQ-1003,JEE,Walk-in,7.42,1,Tier 3,0,Concern,Medium,0
+ENQ-1004,JEE,Google Ads,14.28,1,Metro,0,Good,Low,1
+ENQ-1005,Foundation,Instagram,5.77,1,Metro,1,Moderate,Medium,1
+ENQ-1006,NEET,Google Ads,10.75,2,Tier 2,1,Moderate,High,1
+ENQ-1007,Banking,Website,2.78,4,Tier 3,0,Good,High,1
+ENQ-1008,NEET,Instagram,23.9,2,Tier 2,0,Moderate,Low,0
+ENQ-1009,UPSC,Instagram,8.68,1,Tier 3,0,Moderate,Medium,0
+ENQ-1010,NEET,Google Ads,25.41,6,Tier 2,1,Moderate,Medium,1
+ENQ-1011,Foundation,Walk-in,8.0,5,Metro,0,Moderate,High,1
+ENQ-1012,Foundation,Google Ads,8.45,1,Tier 2,0,Moderate,Medium,0
+ENQ-1013,NEET,Google Ads,3.39,1,Metro,0,Good,Low,0
+ENQ-1014,Banking,Website,18.1,2,Tier 3,0,Good,High,0
+ENQ-1015,NEET,Walk-in,4.51,0,Metro,0,Good,Low,0
+ENQ-1016,JEE,Website,6.27,1,Metro,0,Moderate,Low,0
+ENQ-1017,Foundation,Education Fair,9.5,0,Tier 2,0,Concern,Medium,0
+ENQ-1018,UPSC,Instagram,10.52,2,Tier 2,1,Good,Low,0
+ENQ-1019,JEE,Walk-in,2.23,3,Tier 2,0,Moderate,Medium,1
+ENQ-1020,NEET,Instagram,7.8,2,Tier 2,0,Good,Medium,0
+ENQ-1021,Banking,Referral,18.65,5,Rural,0,Moderate,High,1
+ENQ-1022,UPSC,Google Ads,6.88,0,Tier 3,1,Moderate,Low,1
+ENQ-1023,Banking,Referral,7.84,0,Tier 3,1,Moderate,Medium,0
+ENQ-1024,Foundation,Website,10.89,2,Tier 2,0,Moderate,Low,0
+ENQ-1025,Foundation,Walk-in,8.52,2,Tier 2,1,Moderate,High,1
+ENQ-1026,NEET,Instagram,3.95,1,Tier 2,0,Good,Medium,0
+ENQ-1027,Banking,Walk-in,9.2,3,Tier 2,0,Moderate,Low,0
+ENQ-1028,NEET,Google Ads,22.09,2,Tier 2,1,Good,Medium,1
+ENQ-1029,UPSC,Website,3.88,1,Tier 2,1,Concern,High,1
+ENQ-1030,NEET,Referral,6.9,1,Metro,0,Moderate,Low,1
+ENQ-1031,Foundation,Google Ads,2.93,1,Metro,0,Good,High,1
+ENQ-1032,UPSC,Instagram,21.12,2,Tier 3,0,Good,Low,1
+ENQ-1033,NEET,Walk-in,8.77,3,Metro,0,Good,Low,0
+ENQ-1034,Banking,Instagram,4.61,2,Tier 2,1,Concern,High,0
+ENQ-1035,NEET,Education Fair,10.26,3,Tier 2,0,Good,Medium,0
+ENQ-1036,Foundation,Website,3.41,1,Metro,1,Moderate,Low,1
+ENQ-1037,NEET,Website,3.94,1,Tier 3,0,Good,Low,0
+ENQ-1038,NEET,Instagram,2.74,0,Metro,1,Moderate,Medium,1
+ENQ-1039,NEET,Instagram,3.83,3,Tier 3,1,Moderate,Medium,0
+ENQ-1040,JEE,Website,30.08,2,Tier 3,1,Good,Medium,1
+ENQ-1041,JEE,Referral,5.09,2,Metro,0,Moderate,High,1
+ENQ-1042,Foundation,Education Fair,14.1,1,Metro,0,Good,Medium,1
+ENQ-1043,Foundation,Google Ads,4.66,1,Metro,0,Moderate,Medium,1
+ENQ-1044,Foundation,Referral,18.09,2,Tier 2,0,Good,Medium,1
+ENQ-1045,JEE,Google Ads,3.97,5,Metro,1,Moderate,Medium,1
+ENQ-1046,NEET,Education Fair,9.81,3,Rural,0,Good,Low,1
+ENQ-1047,JEE,Referral,9.92,1,Metro,0,Moderate,High,0
+ENQ-1048,UPSC,Website,68.62,2,Tier 3,0,Good,High,1
+ENQ-1049,Banking,Google Ads,16.21,1,Metro,0,Moderate,High,0
+ENQ-1050,JEE,Walk-in,5.73,1,Rural,0,Good,High,1
+ENQ-1051,Foundation,Google Ads,16.98,6,Metro,0,Good,Low,1
+ENQ-1052,JEE,Instagram,58.41,2,Tier 2,1,Moderate,Medium,0
+ENQ-1053,JEE,Website,2.37,1,Tier 2,0,Good,High,0
+ENQ-1054,JEE,Google Ads,4.64,0,Metro,1,Moderate,Low,0
+ENQ-1055,NEET,Website,7.76,2,Tier 3,0,Moderate,High,1
+ENQ-1056,Foundation,Referral,6.66,0,Metro,0,Good,Medium,0
+ENQ-1057,Banking,Website,7.15,2,Tier 2,1,Concern,Low,0
+ENQ-1058,JEE,Instagram,3.13,4,Tier 2,1,Good,Low,1
+ENQ-1059,Foundation,Instagram,31.29,3,Tier 2,0,Concern,High,0
+ENQ-1060,Foundation,Walk-in,2.83,1,Metro,1,Concern,Medium,0
+ENQ-1061,Banking,Website,8.0,0,Metro,0,Good,Medium,0
+ENQ-1062,Foundation,Referral,23.08,1,Metro,0,Good,Medium,0
+ENQ-1063,JEE,Walk-in,9.25,3,Metro,1,Moderate,High,1
+ENQ-1064,Foundation,Google Ads,4.13,3,Metro,1,Moderate,Low,0
+ENQ-1065,NEET,Referral,3.02,1,Rural,0,Good,Medium,1
+ENQ-1066,Banking,Referral,7.8,1,Tier 2,1,Good,Medium,1
+ENQ-1067,NEET,Referral,4.99,1,Tier 2,1,Good,Low,1
+ENQ-1068,Foundation,Instagram,11.3,3,Tier 2,0,Moderate,Low,0
+ENQ-1069,JEE,Google Ads,2.88,3,Metro,0,Moderate,Low,1
+ENQ-1070,NEET,Referral,18.94,3,Tier 2,0,Good,High,1
+ENQ-1071,Banking,Instagram,10.47,0,Metro,0,Moderate,High,1
+ENQ-1072,Foundation,Education Fair,11.15,0,Tier 2,1,Moderate,Medium,1
+ENQ-1073,NEET,Google Ads,32.3,0,Tier 2,0,Concern,High,0
+ENQ-1074,Banking,Google Ads,6.54,0,Tier 2,0,Good,Medium,0
+ENQ-1075,Banking,Google Ads,5.12,2,Rural,0,Good,Medium,0
+ENQ-1076,NEET,Google Ads,5.96,3,Metro,0,Good,Medium,1
+ENQ-1077,Foundation,Walk-in,8.06,2,Tier 2,1,Moderate,High,1
+ENQ-1078,NEET,Website,8.78,4,Metro,0,Good,Low,1
+ENQ-1079,Foundation,Website,4.68,0,Tier 2,0,Good,Medium,1
+ENQ-1080,NEET,Walk-in,1.7,0,Tier 3,0,Moderate,Medium,0
+ENQ-1081,JEE,Instagram,5.89,2,Metro,1,Moderate,Medium,1
+ENQ-1082,Banking,Instagram,12.88,0,Tier 2,1,Good,High,1
+ENQ-1083,Banking,Website,10.65,3,Tier 2,1,Good,Medium,1
+ENQ-1084,UPSC,Google Ads,26.3,4,Metro,0,Good,High,1
+ENQ-1085,Banking,Google Ads,50.01,1,Rural,0,Good,Medium,0
+ENQ-1086,UPSC,Walk-in,18.09,2,Tier 2,1,Good,High,1
+ENQ-1087,UPSC,Instagram,30.73,2,Tier 3,1,Good,High,1
+ENQ-1088,UPSC,Referral,18.21,1,Tier 2,0,Good,High,1
+ENQ-1089,NEET,Website,40.59,2,Rural,1,Concern,High,1
+ENQ-1090,NEET,Google Ads,45.75,2,Metro,0,Concern,Low,0
+ENQ-1091,JEE,Google Ads,21.3,1,Tier 2,0,Good,Low,1
+ENQ-1092,Foundation,Google Ads,17.3,2,Tier 3,1,Moderate,High,0
+ENQ-1093,NEET,Google Ads,7.97,4,Tier 2,0,Good,High,1
+ENQ-1094,JEE,Education Fair,9.16,0,Tier 2,1,Moderate,Low,1
+ENQ-1095,Foundation,Referral,7.12,1,Rural,0,Concern,High,0
+ENQ-1096,NEET,Instagram,16.09,2,Tier 2,1,Moderate,Medium,0
+ENQ-1097,JEE,Instagram,5.14,3,Tier 3,0,Moderate,High,1
+ENQ-1098,UPSC,Referral,8.07,3,Tier 2,1,Good,Medium,1
+ENQ-1099,Banking,Walk-in,1.28,2,Tier 3,1,Good,Low,1
+ENQ-1100,JEE,Instagram,41.04,1,Tier 3,0,Moderate,High,1
+ENQ-1101,JEE,Education Fair,7.87,2,Tier 2,0,Good,Low,0
+ENQ-1102,NEET,Instagram,13.97,2,Metro,0,Moderate,Low,1
+ENQ-1103,UPSC,Education Fair,32.76,5,Metro,0,Good,Low,1
+ENQ-1104,UPSC,Google Ads,12.25,1,Tier 2,1,Good,Low,0
+ENQ-1105,JEE,Website,32.38,3,Tier 3,0,Moderate,Low,1
+ENQ-1106,UPSC,Website,3.3,6,Tier 2,1,Moderate,Medium,1
+ENQ-1107,JEE,Walk-in,72.8,1,Metro,0,Moderate,Low,0
+ENQ-1108,NEET,Website,23.9,4,Metro,0,Moderate,High,1
+ENQ-1109,Banking,Instagram,11.33,4,Tier 2,1,Concern,Medium,0
+ENQ-1110,JEE,Education Fair,31.86,1,Tier 3,0,Good,Medium,0
+ENQ-1111,JEE,Walk-in,3.51,1,Metro,0,Moderate,High,1
+ENQ-1112,NEET,Walk-in,7.42,3,Tier 2,0,Good,High,1
+ENQ-1113,Foundation,Website,32.38,3,Tier 3,0,Good,High,1
+ENQ-1114,Banking,Website,1.94,1,Rural,0,Concern,Medium,0
+ENQ-1115,Banking,Referral,15.28,2,Metro,1,Good,High,1
+ENQ-1116,JEE,Website,14.91,0,Rural,0,Good,High,1
+ENQ-1117,JEE,Instagram,50.59,2,Tier 2,1,Good,High,1
+ENQ-1118,UPSC,Website,2.47,0,Tier 3,1,Concern,Medium,0
+ENQ-1119,JEE,Walk-in,37.27,0,Metro,0,Concern,High,0
+ENQ-1120,Banking,Walk-in,5.9,2,Tier 2,0,Good,High,1
+ENQ-1121,Foundation,Instagram,6.49,2,Tier 2,0,Moderate,Medium,0
+ENQ-1122,JEE,Walk-in,3.36,1,Metro,1,Good,Medium,1
+ENQ-1123,UPSC,Walk-in,3.76,2,Tier 2,0,Moderate,High,0
+ENQ-1124,JEE,Referral,13.37,3,Tier 2,0,Moderate,Low,0
+ENQ-1125,NEET,Instagram,3.69,2,Tier 2,0,Good,Medium,1
+ENQ-1126,Foundation,Instagram,17.8,3,Metro,0,Moderate,High,1
+ENQ-1127,NEET,Website,5.4,1,Tier 2,1,Concern,Medium,1
+ENQ-1128,Foundation,Instagram,3.38,6,Metro,0,Good,Low,1
+ENQ-1129,Foundation,Website,6.06,3,Rural,0,Good,Medium,0
+ENQ-1130,Banking,Education Fair,12.63,2,Rural,0,Concern,High,0
+ENQ-1131,Banking,Referral,7.5,3,Metro,1,Good,Medium,1
+ENQ-1132,NEET,Google Ads,9.77,2,Metro,1,Good,Medium,1
+ENQ-1133,JEE,Instagram,17.15,2,Metro,0,Moderate,Medium,0
+ENQ-1134,UPSC,Instagram,23.81,3,Tier 2,0,Good,Low,1
+ENQ-1135,Banking,Google Ads,7.29,5,Tier 3,1,Good,Low,1
+ENQ-1136,NEET,Google Ads,3.91,3,Tier 2,0,Good,Medium,1
+ENQ-1137,NEET,Google Ads,10.12,1,Metro,0,Good,High,1
+ENQ-1138,NEET,Instagram,14.15,1,Metro,0,Moderate,Medium,0
+ENQ-1139,JEE,Google Ads,2.74,3,Metro,0,Concern,Low,1
+ENQ-1140,Foundation,Referral,4.45,5,Tier 3,0,Good,Low,1
+ENQ-1141,NEET,Walk-in,5.15,2,Tier 2,0,Moderate,High,1
+ENQ-1142,UPSC,Instagram,7.95,2,Tier 2,0,Good,High,1
+ENQ-1143,UPSC,Education Fair,4.97,1,Metro,0,Good,High,1
+ENQ-1144,UPSC,Instagram,17.3,5,Rural,0,Moderate,Low,1
+ENQ-1145,NEET,Google Ads,2.42,2,Tier 2,0,Good,Medium,0
+ENQ-1146,NEET,Website,2.48,1,Tier 3,0,Moderate,Medium,1
+ENQ-1147,UPSC,Google Ads,7.14,1,Tier 3,0,Good,Medium,1
+ENQ-1148,UPSC,Website,8.17,3,Tier 2,1,Moderate,High,1
+ENQ-1149,NEET,Google Ads,2.76,0,Tier 3,1,Concern,Low,0
+ENQ-1150,Banking,Instagram,5.66,3,Metro,0,Good,Medium,1
+ENQ-1151,JEE,Instagram,6.75,3,Tier 2,0,Concern,High,0
+ENQ-1152,Banking,Website,6.79,2,Metro,0,Good,Medium,0
+ENQ-1153,JEE,Walk-in,10.8,0,Tier 2,1,Good,Medium,1
+ENQ-1154,JEE,Instagram,5.41,0,Metro,0,Good,Medium,1
+ENQ-1155,Foundation,Instagram,33.32,3,Metro,0,Moderate,Low,0
+ENQ-1156,JEE,Walk-in,14.37,3,Metro,1,Moderate,High,1
+ENQ-1157,JEE,Instagram,4.78,6,Tier 2,0,Concern,High,0
+ENQ-1158,JEE,Instagram,10.28,3,Tier 2,0,Moderate,High,0
+ENQ-1159,NEET,Google Ads,10.54,2,Tier 2,0,Good,Medium,1
+ENQ-1160,UPSC,Walk-in,26.64,3,Metro,1,Concern,Low,0
+ENQ-1161,JEE,Education Fair,5.7,5,Rural,1,Concern,Medium,1
+ENQ-1162,Foundation,Education Fair,18.21,2,Rural,0,Moderate,Low,0
+ENQ-1163,UPSC,Instagram,9.83,1,Metro,1,Moderate,Medium,1
+ENQ-1164,JEE,Website,33.71,2,Tier 2,0,Moderate,Low,0
+ENQ-1165,JEE,Website,28.42,2,Tier 2,0,Good,Medium,1
+ENQ-1166,Banking,Website,11.22,1,Tier 3,1,Concern,High,0
+ENQ-1167,UPSC,Instagram,7.59,3,Tier 2,1,Concern,Low,0
+ENQ-1168,Foundation,Instagram,14.59,0,Tier 3,1,Moderate,Low,1
+ENQ-1169,UPSC,Instagram,8.14,0,Metro,1,Good,Medium,1
+ENQ-1170,JEE,Website,39.58,3,Tier 2,0,Good,Low,0
+ENQ-1171,NEET,Education Fair,10.14,4,Tier 3,0,Concern,Medium,0
+ENQ-1172,UPSC,Website,6.72,3,Tier 2,0,Concern,Medium,1
+ENQ-1173,JEE,Website,6.42,3,Tier 3,0,Moderate,High,1
+ENQ-1174,UPSC,Education Fair,3.38,3,Metro,0,Concern,Medium,0
+ENQ-1175,NEET,Website,15.23,1,Metro,0,Moderate,High,0
+ENQ-1176,UPSC,Instagram,4.73,4,Metro,0,Concern,High,1
+ENQ-1177,NEET,Google Ads,24.13,3,Metro,1,Good,High,1
+ENQ-1178,NEET,Referral,3.16,7,Metro,0,Good,Medium,0
+ENQ-1179,JEE,Instagram,10.57,1,Tier 2,0,Moderate,Low,0
+ENQ-1180,JEE,Referral,25.22,3,Tier 2,1,Good,Medium,1
+ENQ-1181,UPSC,Education Fair,1.52,3,Tier 2,0,Good,Medium,1
+ENQ-1182,JEE,Walk-in,52.75,1,Tier 2,0,Moderate,High,0
+ENQ-1183,JEE,Referral,6.61,0,Metro,0,Good,Medium,1
+ENQ-1184,JEE,Instagram,10.7,1,Tier 3,1,Moderate,High,0
+ENQ-1185,JEE,Instagram,15.42,2,Metro,1,Good,Medium,1
+ENQ-1186,UPSC,Instagram,17.59,4,Tier 3,0,Concern,Low,0
+ENQ-1187,NEET,Google Ads,11.97,5,Metro,0,Good,Medium,1
+ENQ-1188,Banking,Google Ads,22.15,2,Tier 2,0,Moderate,Medium,0
+ENQ-1189,JEE,Instagram,14.75,0,Tier 3,0,Moderate,Medium,0
+ENQ-1190,Foundation,Walk-in,42.38,1,Tier 2,1,Good,High,1
+ENQ-1191,NEET,Instagram,14.79,2,Tier 2,1,Good,Medium,1
+ENQ-1192,NEET,Instagram,50.4,1,Tier 3,1,Good,High,1
+ENQ-1193,Banking,Website,20.41,7,Metro,1,Good,Medium,1
+ENQ-1194,Banking,Website,2.04,3,Tier 3,0,Good,Low,1
+ENQ-1195,Banking,Website,87.31,1,Tier 3,1,Good,Medium,0
+ENQ-1196,JEE,Referral,5.82,2,Rural,1,Moderate,Medium,1
+ENQ-1197,JEE,Website,33.83,3,Tier 2,0,Good,High,0
+ENQ-1198,Foundation,Instagram,9.71,0,Tier 2,1,Good,Medium,1
+ENQ-1199,NEET,Instagram,23.38,5,Tier 3,1,Good,Low,1
+ENQ-1200,UPSC,Education Fair,5.28,2,Tier 2,1,Good,Medium,0
+ENQ-1201,Foundation,Google Ads,16.15,1,Metro,0,Moderate,Medium,0
+ENQ-1202,Foundation,Education Fair,7.65,1,Metro,0,Moderate,High,1
+ENQ-1203,UPSC,Google Ads,36.31,2,Metro,1,Moderate,High,1
+ENQ-1204,UPSC,Website,13.78,1,Tier 2,0,Moderate,Medium,0
+ENQ-1205,JEE,Education Fair,21.02,1,Metro,1,Good,Low,0
+ENQ-1206,JEE,Referral,1.51,1,Metro,0,Good,High,1
+ENQ-1207,Foundation,Instagram,8.82,2,Metro,0,Moderate,Medium,0
+ENQ-1208,NEET,Instagram,13.45,3,Rural,0,Good,High,1
+ENQ-1209,JEE,Instagram,11.47,5,Metro,1,Concern,Medium,0
+ENQ-1210,NEET,Instagram,21.48,7,Metro,0,Moderate,Medium,1
+ENQ-1211,UPSC,Walk-in,6.95,2,Tier 2,1,Moderate,Medium,1
+ENQ-1212,UPSC,Website,9.89,2,Metro,1,Moderate,High,1
+ENQ-1213,Foundation,Google Ads,25.89,4,Rural,1,Concern,High,1
+ENQ-1214,NEET,Website,1.37,6,Rural,0,Good,Low,1
+ENQ-1215,JEE,Instagram,15.66,2,Tier 2,0,Good,Medium,1
+ENQ-1216,NEET,Google Ads,7.14,1,Tier 2,1,Concern,High,0
+ENQ-1217,NEET,Walk-in,4.37,1,Tier 2,0,Moderate,Medium,0
+ENQ-1218,Foundation,Instagram,12.63,2,Metro,0,Good,High,1
+ENQ-1219,Foundation,Walk-in,26.93,2,Metro,1,Good,Medium,1
+ENQ-1220,JEE,Walk-in,22.95,4,Metro,0,Good,Medium,1
+ENQ-1221,JEE,Walk-in,8.46,2,Metro,0,Moderate,High,1
+ENQ-1222,JEE,Google Ads,19.97,2,Tier 2,1,Good,Medium,1
+ENQ-1223,Banking,Google Ads,19.84,1,Metro,0,Good,Medium,1
+ENQ-1224,Foundation,Website,8.81,2,Metro,0,Good,Low,0
+ENQ-1225,JEE,Instagram,5.26,2,Tier 2,0,Concern,Medium,0
+ENQ-1226,Banking,Google Ads,5.53,2,Tier 2,1,Moderate,Medium,1
+ENQ-1227,NEET,Website,19.34,1,Metro,1,Moderate,Low,0
+ENQ-1228,NEET,Instagram,9.15,2,Metro,1,Concern,High,0
+ENQ-1229,Banking,Website,3.9,2,Metro,1,Good,Medium,1
+ENQ-1230,JEE,Referral,2.27,1,Metro,0,Moderate,High,1
+ENQ-1231,JEE,Referral,19.24,1,Tier 3,0,Moderate,High,1
+ENQ-1232,Foundation,Instagram,5.96,3,Rural,0,Good,Medium,0
+ENQ-1233,JEE,Referral,12.56,2,Tier 2,1,Moderate,High,1
+ENQ-1234,Foundation,Instagram,27.21,2,Tier 2,1,Concern,Medium,0
+ENQ-1235,JEE,Instagram,3.12,3,Tier 3,0,Good,Medium,1
+ENQ-1236,JEE,Instagram,9.13,1,Tier 2,1,Good,High,1
+ENQ-1237,JEE,Education Fair,8.21,2,Metro,1,Moderate,Medium,1
+ENQ-1238,NEET,Walk-in,13.1,3,Metro,0,Good,Medium,1
+ENQ-1239,JEE,Walk-in,27.2,1,Tier 2,0,Moderate,Medium,1
+ENQ-1240,JEE,Walk-in,3.06,1,Tier 2,1,Good,Low,1
+ENQ-1241,Banking,Google Ads,15.4,1,Metro,0,Concern,Medium,1
+ENQ-1242,NEET,Website,22.8,4,Metro,0,Moderate,Low,1
+ENQ-1243,NEET,Google Ads,8.1,2,Metro,1,Concern,Medium,1
+ENQ-1244,JEE,Walk-in,8.44,4,Metro,0,Good,High,0
+ENQ-1245,NEET,Instagram,13.54,1,Tier 2,0,Concern,Medium,0
+ENQ-1246,JEE,Website,12.72,2,Tier 2,1,Moderate,High,1
+ENQ-1247,Foundation,Walk-in,15.56,3,Tier 2,0,Moderate,High,0
+ENQ-1248,JEE,Google Ads,15.29,2,Metro,0,Moderate,High,1
+ENQ-1249,Banking,Google Ads,4.12,2,Metro,0,Moderate,Low,0
+ENQ-1250,Banking,Referral,22.02,1,Tier 3,1,Moderate,Low,0
+ENQ-1251,JEE,Education Fair,25.58,3,Tier 2,0,Good,Low,1
+ENQ-1252,JEE,Website,11.11,1,Metro,1,Good,Medium,1
+ENQ-1253,JEE,Walk-in,2.66,0,Metro,1,Moderate,Medium,1
+ENQ-1254,Foundation,Referral,8.61,3,Tier 3,0,Good,Low,1
+ENQ-1255,JEE,Instagram,11.19,3,Tier 3,1,Moderate,Medium,1
+ENQ-1256,Banking,Google Ads,3.59,4,Tier 3,1,Good,Medium,1
+ENQ-1257,UPSC,Instagram,6.99,2,Tier 2,1,Good,High,0
+ENQ-1258,UPSC,Walk-in,2.86,2,Tier 2,0,Moderate,Medium,1
+ENQ-1259,NEET,Website,15.9,1,Tier 2,0,Good,Medium,1
+ENQ-1260,Banking,Instagram,10.93,4,Metro,1,Concern,Medium,1
+ENQ-1261,JEE,Instagram,2.34,3,Tier 2,1,Concern,High,0
+ENQ-1262,NEET,Website,12.79,4,Tier 2,1,Good,Medium,1
+ENQ-1263,NEET,Instagram,9.04,0,Metro,0,Good,Medium,1
+ENQ-1264,Banking,Referral,14.72,2,Tier 3,0,Good,High,1
+ENQ-1265,Foundation,Walk-in,6.8,2,Tier 2,0,Moderate,Medium,1
+ENQ-1266,UPSC,Instagram,4.8,2,Metro,1,Good,Low,1
+ENQ-1267,JEE,Instagram,4.93,2,Tier 2,1,Concern,Medium,0
+ENQ-1268,Banking,Google Ads,6.0,2,Tier 3,1,Concern,Medium,1
+ENQ-1269,NEET,Education Fair,9.64,3,Rural,0,Good,Medium,1
+ENQ-1270,NEET,Instagram,10.76,1,Tier 2,1,Moderate,Low,1
+ENQ-1271,Banking,Education Fair,8.07,3,Rural,0,Good,Medium,1
+ENQ-1272,NEET,Website,6.62,2,Tier 3,0,Moderate,High,0
+ENQ-1273,NEET,Website,7.04,1,Tier 3,0,Good,Medium,1
+ENQ-1274,Foundation,Website,79.96,2,Tier 3,0,Moderate,Low,0
+ENQ-1275,JEE,Website,4.93,4,Tier 2,1,Good,High,0
+ENQ-1276,NEET,Google Ads,5.9,1,Tier 3,0,Concern,High,0
+ENQ-1277,JEE,Referral,96.0,2,Tier 2,0,Good,High,0
+ENQ-1278,JEE,Referral,13.57,4,Tier 3,0,Moderate,Medium,1
+ENQ-1279,Banking,Walk-in,2.94,5,Metro,0,Concern,Medium,0
+ENQ-1280,Foundation,Instagram,19.42,1,Tier 3,1,Moderate,Medium,0
+ENQ-1281,NEET,Website,4.38,0,Rural,0,Moderate,High,1
+ENQ-1282,NEET,Instagram,20.55,2,Metro,0,Good,Low,1
+ENQ-1283,NEET,Walk-in,7.93,1,Rural,0,Good,High,1
+ENQ-1284,Foundation,Instagram,6.53,4,Tier 2,1,Good,Medium,1
+ENQ-1285,Banking,Instagram,37.26,2,Metro,0,Concern,High,0
+ENQ-1286,Banking,Website,15.35,1,Metro,0,Good,Low,0
+ENQ-1287,NEET,Website,21.69,1,Tier 3,0,Good,Medium,0
+ENQ-1288,NEET,Referral,13.73,1,Tier 2,0,Moderate,Medium,0
+ENQ-1289,NEET,Instagram,6.5,0,Metro,0,Good,High,1
+ENQ-1290,Foundation,Referral,15.95,3,Tier 2,0,Concern,High,1
+ENQ-1291,NEET,Walk-in,26.52,3,Tier 2,1,Good,Medium,1
+ENQ-1292,Foundation,Google Ads,10.64,4,Tier 2,0,Good,Medium,0
+ENQ-1293,Foundation,Website,43.88,2,Tier 3,0,Moderate,Low,0
+ENQ-1294,NEET,Referral,19.55,4,Tier 3,1,Moderate,Medium,1
+ENQ-1295,NEET,Referral,11.36,1,Tier 3,0,Concern,Medium,0
+ENQ-1296,NEET,Education Fair,11.75,1,Tier 2,0,Good,Low,0
+ENQ-1297,JEE,Google Ads,10.66,1,Rural,0,Good,Medium,0
+ENQ-1298,JEE,Referral,3.28,1,Metro,0,Good,Low,0
+ENQ-1299,UPSC,Referral,8.79,1,Metro,0,Good,Medium,1
+ENQ-1300,NEET,Instagram,11.45,2,Metro,1,Moderate,Medium,1
+ENQ-1301,JEE,Education Fair,6.66,6,Tier 2,0,Good,Low,0
+ENQ-1302,Foundation,Walk-in,12.64,1,Tier 2,1,Moderate,High,1
+ENQ-1303,UPSC,Walk-in,9.66,2,Tier 3,1,Concern,High,0
+ENQ-1304,JEE,Education Fair,18.31,3,Tier 2,0,Good,High,1
+ENQ-1305,UPSC,Website,16.67,3,Metro,1,Moderate,Medium,1
+ENQ-1306,Banking,Instagram,10.94,4,Tier 2,0,Good,Medium,1
+ENQ-1307,Foundation,Instagram,2.97,1,Rural,0,Moderate,High,1
+ENQ-1308,Foundation,Instagram,43.47,5,Metro,1,Good,High,1
+ENQ-1309,JEE,Website,8.41,0,Metro,0,Moderate,Medium,0
+ENQ-1310,Banking,Instagram,8.86,5,Metro,1,Good,High,1
+ENQ-1311,NEET,Education Fair,7.09,2,Tier 2,0,Good,High,1
+ENQ-1312,Banking,Education Fair,6.26,5,Metro,0,Good,High,1
+ENQ-1313,Foundation,Website,35.25,1,Tier 2,0,Good,Low,1
+ENQ-1314,JEE,Website,30.82,1,Tier 2,0,Concern,Medium,0
+ENQ-1315,JEE,Walk-in,13.84,0,Tier 2,0,Good,High,1
+ENQ-1316,Foundation,Instagram,8.66,0,Tier 2,0,Concern,High,1
+ENQ-1317,Foundation,Google Ads,16.06,2,Metro,0,Moderate,High,0
+ENQ-1318,JEE,Instagram,10.1,2,Rural,0,Good,Medium,1
+ENQ-1319,UPSC,Instagram,8.07,2,Tier 2,1,Good,Medium,1
+ENQ-1320,Banking,Walk-in,12.65,1,Tier 2,0,Good,Low,1
+ENQ-1321,NEET,Instagram,6.52,1,Metro,0,Concern,Medium,0
+ENQ-1322,NEET,Referral,11.76,0,Tier 2,1,Good,Medium,1
+ENQ-1323,JEE,Website,11.29,2,Tier 3,1,Concern,High,1
+ENQ-1324,UPSC,Google Ads,15.84,1,Metro,1,Good,Medium,1
+ENQ-1325,NEET,Website,5.61,4,Metro,1,Good,Low,1
+ENQ-1326,Banking,Google Ads,17.35,1,Metro,0,Good,High,1
+ENQ-1327,NEET,Referral,4.39,4,Tier 2,0,Moderate,Low,1
+ENQ-1328,Foundation,Google Ads,5.83,4,Rural,1,Moderate,High,1
+ENQ-1329,JEE,Referral,6.05,2,Tier 2,0,Concern,Medium,1
+ENQ-1330,JEE,Instagram,3.81,3,Tier 2,1,Good,High,1
+ENQ-1331,UPSC,Education Fair,22.5,1,Tier 3,0,Good,Medium,1
+ENQ-1332,NEET,Walk-in,4.16,1,Tier 3,1,Moderate,High,1
+ENQ-1333,Foundation,Instagram,5.24,3,Metro,1,Moderate,Medium,1
+ENQ-1334,Banking,Walk-in,27.58,3,Metro,0,Moderate,Medium,1
+ENQ-1335,Banking,Referral,5.84,2,Tier 2,0,Good,Medium,0
+ENQ-1336,Banking,Walk-in,8.09,3,Tier 3,1,Moderate,Medium,1
+ENQ-1337,JEE,Referral,4.01,3,Tier 3,1,Good,High,1
+ENQ-1338,Foundation,Google Ads,19.26,1,Tier 3,1,Concern,Medium,0
+ENQ-1339,Banking,Walk-in,19.49,2,Tier 3,1,Good,High,1
+ENQ-1340,NEET,Referral,17.78,1,Metro,0,Moderate,Medium,0
+ENQ-1341,JEE,Walk-in,14.98,2,Tier 2,0,Good,High,1
+ENQ-1342,UPSC,Google Ads,10.1,3,Metro,0,Moderate,Medium,1
+ENQ-1343,NEET,Instagram,6.08,1,Tier 3,1,Concern,Medium,1
+ENQ-1344,Foundation,Instagram,4.75,3,Tier 2,1,Concern,Low,1
+ENQ-1345,Banking,Referral,28.4,1,Metro,0,Good,Medium,1
+ENQ-1346,Foundation,Website,18.18,3,Metro,1,Good,High,1
+ENQ-1347,NEET,Google Ads,5.26,2,Tier 3,0,Concern,Medium,0
+ENQ-1348,NEET,Website,9.81,4,Tier 3,1,Moderate,High,1
+ENQ-1349,NEET,Google Ads,7.35,2,Tier 3,0,Moderate,High,0
+ENQ-1350,JEE,Referral,3.64,2,Metro,0,Good,Medium,1
+ENQ-1351,UPSC,Instagram,11.03,1,Rural,0,Good,Low,1
+ENQ-1352,UPSC,Instagram,6.66,4,Tier 3,1,Good,Low,1
+ENQ-1353,NEET,Instagram,4.22,3,Tier 2,1,Moderate,Low,0
+ENQ-1354,NEET,Walk-in,2.7,1,Tier 2,0,Good,High,0
+ENQ-1355,Banking,Referral,2.51,1,Rural,0,Good,High,1
+ENQ-1356,JEE,Walk-in,6.92,0,Rural,0,Concern,Low,1
+ENQ-1357,NEET,Website,8.83,4,Tier 2,0,Moderate,High,1
+ENQ-1358,NEET,Referral,4.51,3,Tier 2,0,Concern,Medium,0
+ENQ-1359,Foundation,Website,16.5,1,Tier 2,0,Good,Low,1
+ENQ-1360,JEE,Website,8.97,3,Tier 3,1,Good,High,1
+ENQ-1361,Foundation,Walk-in,15.49,1,Tier 2,1,Moderate,Medium,1
+ENQ-1362,NEET,Walk-in,8.12,0,Metro,0,Good,Low,1
+ENQ-1363,Foundation,Website,4.86,1,Metro,1,Moderate,Medium,0
+ENQ-1364,JEE,Website,10.45,1,Rural,0,Good,Low,0
+ENQ-1365,NEET,Walk-in,3.24,4,Tier 3,1,Moderate,Medium,1
+ENQ-1366,NEET,Walk-in,15.01,3,Rural,0,Good,Medium,1
+ENQ-1367,JEE,Website,4.28,7,Tier 2,0,Moderate,Low,1
+ENQ-1368,JEE,Website,20.71,1,Tier 3,1,Concern,Low,1
+ENQ-1369,JEE,Instagram,7.12,2,Tier 3,0,Good,Low,0
+ENQ-1370,NEET,Referral,23.41,2,Metro,1,Good,Medium,1
+ENQ-1371,JEE,Google Ads,3.65,1,Metro,1,Moderate,Medium,1
+ENQ-1372,Banking,Instagram,5.33,4,Rural,1,Moderate,Medium,1
+ENQ-1373,NEET,Google Ads,13.12,1,Metro,0,Good,High,1
+ENQ-1374,UPSC,Instagram,25.66,3,Tier 2,0,Good,Low,1
+ENQ-1375,Banking,Referral,39.12,0,Tier 2,0,Moderate,Low,0
+ENQ-1376,JEE,Referral,9.83,4,Tier 3,0,Moderate,Medium,0
+ENQ-1377,Foundation,Instagram,45.24,1,Metro,1,Moderate,Low,0
+ENQ-1378,Banking,Google Ads,7.42,1,Tier 3,0,Good,Medium,1
+ENQ-1379,Foundation,Referral,24.14,3,Metro,0,Concern,Low,0
+ENQ-1380,NEET,Education Fair,4.26,5,Tier 3,0,Good,Medium,1
+ENQ-1381,NEET,Walk-in,13.56,2,Metro,1,Good,Medium,1
+ENQ-1382,JEE,Google Ads,1.3,2,Tier 3,1,Moderate,Medium,1
+ENQ-1383,Foundation,Education Fair,3.66,0,Tier 3,0,Good,Medium,1
+ENQ-1384,Banking,Website,14.11,3,Metro,0,Moderate,Low,1
+ENQ-1385,Banking,Instagram,3.11,1,Metro,1,Good,Medium,1
+ENQ-1386,JEE,Website,13.64,2,Tier 3,0,Good,Low,0
+ENQ-1387,Foundation,Website,20.5,0,Metro,1,Moderate,High,1
+ENQ-1388,NEET,Education Fair,6.2,5,Metro,1,Good,High,0
+ENQ-1389,Banking,Referral,4.16,2,Tier 2,1,Moderate,Medium,0
+ENQ-1390,JEE,Walk-in,6.34,3,Rural,0,Moderate,Low,0
+ENQ-1391,Banking,Instagram,4.17,2,Tier 2,1,Good,Low,1
+ENQ-1392,UPSC,Website,8.71,0,Tier 2,1,Moderate,High,1
+ENQ-1393,JEE,Education Fair,10.35,2,Rural,0,Concern,High,0
+ENQ-1394,JEE,Instagram,7.31,3,Tier 2,1,Moderate,Medium,1
+ENQ-1395,UPSC,Google Ads,39.38,1,Tier 2,0,Good,Low,1
+ENQ-1396,JEE,Education Fair,5.15,1,Tier 2,1,Moderate,Low,0
+ENQ-1397,Foundation,Instagram,30.96,3,Metro,1,Concern,Low,1
+ENQ-1398,Banking,Instagram,3.92,4,Tier 2,0,Moderate,Medium,0
+ENQ-1399,Foundation,Website,10.09,1,Tier 3,0,Good,Low,1
+ENQ-1400,NEET,Website,25.94,4,Metro,0,Good,High,1
+ENQ-1401,NEET,Instagram,24.82,0,Tier 3,0,Moderate,Low,1
+ENQ-1402,JEE,Google Ads,6.64,1,Metro,1,Moderate,Medium,0
+ENQ-1403,Banking,Referral,15.21,3,Tier 2,0,Concern,Medium,0
+ENQ-1404,NEET,Google Ads,13.57,1,Metro,1,Concern,Medium,1
+ENQ-1405,JEE,Google Ads,6.0,0,Tier 2,0,Good,Low,0
+ENQ-1406,NEET,Google Ads,16.02,1,Tier 3,1,Moderate,High,1
+ENQ-1407,Banking,Referral,46.21,1,Tier 2,1,Good,High,0
+ENQ-1408,JEE,Walk-in,14.17,2,Metro,1,Good,Medium,1
+ENQ-1409,Banking,Referral,15.35,4,Metro,1,Good,Low,1
+ENQ-1410,Foundation,Instagram,16.8,2,Tier 3,1,Concern,Medium,1
+ENQ-1411,UPSC,Website,2.74,4,Metro,1,Good,High,1
+ENQ-1412,Banking,Instagram,14.03,0,Tier 3,1,Moderate,Medium,0
+ENQ-1413,UPSC,Referral,4.0,2,Tier 2,0,Good,High,1
+ENQ-1414,Banking,Instagram,5.75,4,Metro,0,Good,Medium,1
+ENQ-1415,JEE,Walk-in,59.6,2,Tier 3,0,Moderate,High,0
+ENQ-1416,UPSC,Instagram,7.65,1,Tier 2,1,Good,Medium,1
+ENQ-1417,Foundation,Website,5.06,3,Metro,1,Good,Medium,1
+ENQ-1418,Foundation,Google Ads,25.27,3,Rural,0,Good,High,0
+ENQ-1419,Banking,Instagram,4.24,3,Metro,1,Moderate,Medium,0
+ENQ-1420,Banking,Google Ads,6.49,2,Tier 2,0,Moderate,Medium,1
+ENQ-1421,Foundation,Google Ads,27.43,3,Tier 2,1,Concern,High,0
+ENQ-1422,NEET,Walk-in,9.84,1,Tier 2,0,Good,High,0
+ENQ-1423,NEET,Website,2.52,3,Tier 3,0,Good,Medium,1
+ENQ-1424,NEET,Referral,15.07,4,Metro,1,Good,Low,1
+ENQ-1425,NEET,Instagram,6.77,5,Rural,0,Concern,Low,0
+ENQ-1426,NEET,Referral,35.12,5,Tier 2,1,Good,Medium,1
+ENQ-1427,JEE,Instagram,5.67,2,Rural,1,Good,Medium,1
+ENQ-1428,JEE,Google Ads,23.19,4,Tier 3,1,Concern,Low,0
+ENQ-1429,UPSC,Education Fair,42.92,1,Rural,0,Concern,Medium,0
+ENQ-1430,NEET,Google Ads,4.6,2,Tier 2,0,Good,Medium,0
+ENQ-1431,Banking,Website,8.05,3,Tier 2,0,Moderate,High,1
+ENQ-1432,Foundation,Website,13.2,5,Tier 2,0,Good,High,1
+ENQ-1433,JEE,Education Fair,4.58,1,Tier 2,0,Moderate,Medium,1
+ENQ-1434,JEE,Walk-in,11.94,4,Tier 2,0,Moderate,Medium,1
+ENQ-1435,JEE,Instagram,7.84,0,Tier 3,1,Concern,Low,0
+ENQ-1436,Banking,Website,7.7,1,Metro,1,Good,High,1
+ENQ-1437,JEE,Walk-in,9.89,4,Tier 3,1,Moderate,Medium,1
+ENQ-1438,NEET,Walk-in,10.08,1,Metro,0,Good,Low,1
+ENQ-1439,Banking,Instagram,10.91,2,Rural,0,Moderate,Medium,1
+ENQ-1440,Banking,Website,5.7,1,Metro,0,Moderate,High,1
+ENQ-1441,JEE,Walk-in,5.92,1,Metro,0,Moderate,Low,0
+ENQ-1442,JEE,Instagram,8.58,1,Tier 3,0,Concern,Medium,0
+ENQ-1443,JEE,Instagram,9.13,2,Tier 3,1,Moderate,High,1
+ENQ-1444,JEE,Referral,6.53,3,Tier 3,1,Moderate,Medium,1
+ENQ-1445,JEE,Google Ads,12.5,4,Rural,0,Good,High,0
+ENQ-1446,Foundation,Walk-in,2.03,1,Metro,1,Concern,Low,0
+ENQ-1447,Banking,Website,5.1,3,Tier 3,1,Good,High,1
+ENQ-1448,Foundation,Google Ads,7.48,2,Tier 2,0,Good,Low,0
+ENQ-1449,Foundation,Walk-in,4.58,1,Tier 2,1,Moderate,High,1
+ENQ-1450,JEE,Google Ads,37.89,0,Tier 2,0,Good,Low,0
+ENQ-1451,UPSC,Website,9.64,2,Metro,0,Moderate,High,0
+ENQ-1452,Foundation,Website,11.03,2,Tier 2,1,Good,Low,1
+ENQ-1453,Banking,Instagram,6.29,1,Tier 3,0,Good,High,0
+ENQ-1454,Banking,Instagram,9.36,2,Metro,1,Concern,Low,1
+ENQ-1455,NEET,Education Fair,3.38,1,Rural,0,Concern,Low,0
+ENQ-1456,JEE,Google Ads,8.21,3,Tier 2,0,Moderate,Medium,1
+ENQ-1457,JEE,Education Fair,4.28,5,Metro,1,Concern,High,1
+ENQ-1458,NEET,Google Ads,7.49,4,Tier 2,1,Good,Medium,1
+ENQ-1459,Banking,Instagram,1.08,2,Metro,1,Good,Medium,1
+ENQ-1460,NEET,Google Ads,3.64,1,Metro,1,Concern,Medium,0
+ENQ-1461,UPSC,Referral,32.93,2,Tier 3,0,Moderate,Medium,1
+ENQ-1462,Foundation,Google Ads,19.22,1,Metro,0,Moderate,Low,1
+ENQ-1463,JEE,Instagram,29.11,2,Metro,1,Good,Low,1
+ENQ-1464,NEET,Walk-in,30.86,1,Tier 3,0,Good,Medium,0
+ENQ-1465,Foundation,Google Ads,16.81,1,Metro,0,Good,High,1
+ENQ-1466,Foundation,Google Ads,6.46,0,Tier 3,1,Concern,High,0
+ENQ-1467,NEET,Website,3.93,1,Tier 3,0,Good,Medium,1
+ENQ-1468,JEE,Walk-in,25.15,1,Metro,0,Moderate,Low,1
+ENQ-1469,UPSC,Walk-in,10.02,4,Tier 2,1,Good,Medium,1
+ENQ-1470,JEE,Education Fair,79.04,4,Metro,0,Moderate,High,0
+ENQ-1471,Banking,Referral,6.96,4,Tier 2,1,Good,Medium,1
+ENQ-1472,JEE,Referral,50.75,2,Metro,0,Moderate,Medium,0
+ENQ-1473,JEE,Website,8.3,0,Rural,0,Moderate,Low,0
+ENQ-1474,NEET,Referral,29.54,3,Metro,1,Good,Medium,1
+ENQ-1475,NEET,Website,40.13,2,Tier 3,0,Good,High,0
+ENQ-1476,NEET,Referral,3.98,2,Metro,1,Good,Medium,1
+ENQ-1477,NEET,Google Ads,6.28,1,Metro,0,Moderate,High,0
+ENQ-1478,Banking,Google Ads,3.94,3,Tier 2,0,Moderate,Medium,1
+ENQ-1479,NEET,Education Fair,3.34,3,Tier 2,0,Good,Medium,1
+ENQ-1480,NEET,Website,16.73,0,Rural,0,Moderate,High,0
+ENQ-1481,NEET,Referral,8.03,2,Metro,0,Good,Medium,0
+ENQ-1482,JEE,Website,9.92,2,Metro,1,Concern,Low,0
+ENQ-1483,Foundation,Google Ads,15.22,0,Tier 2,0,Concern,Low,0
+ENQ-1484,JEE,Website,1.96,1,Tier 2,0,Moderate,Medium,1
+ENQ-1485,Foundation,Website,28.33,1,Tier 3,0,Good,Medium,0
+ENQ-1486,JEE,Google Ads,7.05,2,Rural,0,Good,Low,0
+ENQ-1487,Banking,Website,14.92,4,Tier 3,0,Concern,Medium,0
+ENQ-1488,NEET,Google Ads,16.08,4,Metro,1,Good,Low,1
+ENQ-1489,Banking,Instagram,30.42,1,Tier 2,1,Moderate,High,0
+ENQ-1490,NEET,Referral,8.68,0,Tier 3,1,Concern,High,1
+ENQ-1491,JEE,Website,1.56,2,Metro,0,Moderate,High,1
+ENQ-1492,UPSC,Instagram,9.96,0,Tier 3,0,Moderate,Low,0
+ENQ-1493,Foundation,Google Ads,11.25,4,Metro,1,Moderate,Medium,1
+ENQ-1494,UPSC,Website,3.94,1,Tier 2,0,Concern,High,0
+ENQ-1495,NEET,Instagram,10.75,4,Tier 3,1,Good,Low,1
+ENQ-1496,Foundation,Google Ads,6.98,2,Metro,1,Concern,Low,0
+ENQ-1497,Banking,Website,3.03,1,Rural,0,Good,High,1
+ENQ-1498,Foundation,Google Ads,16.79,3,Metro,1,Moderate,Medium,1
+ENQ-1499,NEET,Referral,5.88,1,Metro,0,Concern,Medium,0
+ENQ-1500,Foundation,Google Ads,6.72,1,Metro,0,Moderate,High,1
+ENQ-1501,Foundation,Referral,6.4,4,Metro,0,Good,Medium,1
+ENQ-1502,Banking,Website,27.12,1,Tier 2,0,Good,High,0
+ENQ-1503,NEET,Instagram,9.16,2,Metro,0,Moderate,Low,0
+ENQ-1504,NEET,Website,10.15,1,Tier 2,1,Moderate,Low,1
+ENQ-1505,UPSC,Website,6.52,2,Tier 3,1,Good,Low,1
+ENQ-1506,NEET,Website,14.06,4,Tier 2,0,Concern,Low,0
+ENQ-1507,UPSC,Referral,29.87,1,Metro,0,Concern,High,0
+ENQ-1508,NEET,Google Ads,16.46,3,Tier 2,1,Concern,Medium,1
+ENQ-1509,JEE,Website,17.01,3,Tier 3,0,Moderate,Medium,1
+ENQ-1510,UPSC,Walk-in,15.88,3,Tier 2,1,Concern,Medium,1
+ENQ-1511,JEE,Education Fair,2.94,0,Metro,0,Concern,Medium,0
+ENQ-1512,JEE,Website,4.51,4,Tier 2,1,Good,Medium,0
+ENQ-1513,Foundation,Education Fair,7.97,1,Tier 2,0,Concern,High,1
+ENQ-1514,UPSC,Education Fair,5.12,3,Tier 2,0,Moderate,Medium,1
+ENQ-1515,Banking,Google Ads,3.84,2,Metro,1,Concern,Medium,0
+ENQ-1516,JEE,Google Ads,1.93,0,Rural,0,Moderate,Medium,0
+ENQ-1517,JEE,Website,3.02,3,Metro,0,Moderate,Medium,1
+ENQ-1518,Banking,Instagram,7.63,2,Metro,0,Good,Medium,1
+ENQ-1519,JEE,Website,8.94,0,Metro,1,Good,Low,1
+ENQ-1520,JEE,Google Ads,4.84,5,Tier 2,0,Good,Medium,1
+ENQ-1521,NEET,Referral,10.15,2,Tier 2,0,Moderate,Medium,1
+ENQ-1522,NEET,Google Ads,6.56,3,Metro,0,Concern,Medium,1
+ENQ-1523,Banking,Instagram,23.97,2,Tier 2,0,Good,Medium,1
+ENQ-1524,UPSC,Referral,8.27,3,Tier 3,1,Good,High,1
+ENQ-1525,Foundation,Referral,17.15,3,Metro,0,Moderate,Medium,1
+ENQ-1526,JEE,Referral,11.28,4,Rural,0,Good,High,1
+ENQ-1527,NEET,Instagram,2.88,2,Metro,0,Good,Low,1
+ENQ-1528,NEET,Instagram,8.78,3,Metro,0,Good,Low,1
+ENQ-1529,JEE,Google Ads,3.32,3,Rural,1,Moderate,Medium,0
+ENQ-1530,JEE,Referral,8.65,2,Tier 3,0,Moderate,Low,0
+ENQ-1531,NEET,Instagram,5.04,1,Tier 2,1,Concern,Medium,1
+ENQ-1532,JEE,Instagram,13.13,1,Tier 3,0,Good,High,1
+ENQ-1533,Foundation,Referral,3.03,0,Tier 2,1,Good,Medium,1
+ENQ-1534,Foundation,Instagram,9.61,3,Tier 2,0,Moderate,Low,0
+ENQ-1535,JEE,Website,15.43,3,Tier 3,0,Concern,High,0
+ENQ-1536,NEET,Google Ads,20.52,2,Tier 3,0,Good,High,0
+ENQ-1537,UPSC,Instagram,4.96,4,Metro,0,Concern,Medium,0
+ENQ-1538,UPSC,Website,9.63,2,Tier 2,1,Moderate,Medium,0
+ENQ-1539,UPSC,Instagram,11.1,2,Tier 2,1,Concern,Medium,0
+ENQ-1540,NEET,Walk-in,35.34,1,Metro,0,Good,Medium,1
+ENQ-1541,UPSC,Google Ads,2.69,3,Rural,0,Good,Low,1
+ENQ-1542,JEE,Website,4.37,3,Tier 2,1,Good,High,1
+ENQ-1543,NEET,Google Ads,96.0,5,Tier 2,0,Moderate,Medium,1
+ENQ-1544,JEE,Instagram,7.52,1,Tier 2,0,Concern,Low,0
+ENQ-1545,NEET,Walk-in,1.9,1,Tier 2,1,Good,Medium,1
+ENQ-1546,NEET,Referral,5.78,3,Metro,0,Good,Medium,0
+ENQ-1547,JEE,Referral,0.9,0,Rural,0,Good,High,1
+ENQ-1548,UPSC,Education Fair,11.64,2,Tier 2,0,Moderate,High,1
+ENQ-1549,NEET,Instagram,18.88,2,Tier 3,0,Concern,Medium,0
+ENQ-1550,JEE,Google Ads,4.37,5,Tier 2,1,Good,Medium,1
+ENQ-1551,JEE,Google Ads,6.36,2,Metro,1,Moderate,Medium,0
+ENQ-1552,NEET,Website,20.8,2,Metro,1,Moderate,Medium,1
+ENQ-1553,NEET,Walk-in,2.14,3,Tier 2,0,Concern,Low,0
+ENQ-1554,NEET,Referral,3.09,4,Metro,1,Concern,Low,1
+ENQ-1555,JEE,Walk-in,7.82,3,Tier 3,1,Good,High,1
+ENQ-1556,UPSC,Google Ads,5.01,3,Tier 3,1,Moderate,High,1
+ENQ-1557,Banking,Referral,7.39,3,Metro,1,Concern,Low,1
+ENQ-1558,NEET,Education Fair,3.24,2,Tier 2,1,Concern,Medium,0
+ENQ-1559,Foundation,Website,11.38,1,Tier 3,1,Moderate,Medium,1
+ENQ-1560,Banking,Referral,8.36,3,Metro,1,Good,High,1
+ENQ-1561,Banking,Website,15.13,0,Rural,1,Moderate,Medium,1
+ENQ-1562,Foundation,Referral,11.25,0,Tier 2,0,Moderate,High,0
+ENQ-1563,Banking,Google Ads,11.31,2,Metro,1,Good,High,1
+ENQ-1564,Banking,Instagram,2.77,1,Metro,1,Concern,Medium,1
+ENQ-1565,UPSC,Education Fair,14.42,1,Rural,0,Good,Low,1
+ENQ-1566,NEET,Google Ads,7.16,1,Metro,0,Concern,High,0
+ENQ-1567,JEE,Google Ads,8.23,3,Tier 3,0,Good,Medium,1
+ENQ-1568,JEE,Referral,23.13,3,Metro,1,Good,Medium,1
+ENQ-1569,NEET,Google Ads,5.15,6,Metro,0,Moderate,Medium,1
+ENQ-1570,NEET,Walk-in,29.92,2,Tier 3,0,Moderate,Medium,0
+ENQ-1571,NEET,Google Ads,32.39,1,Metro,0,Concern,High,0
+ENQ-1572,Foundation,Instagram,17.99,1,Metro,0,Moderate,Medium,0
+ENQ-1573,Foundation,Walk-in,4.12,3,Tier 2,1,Good,Low,0
+ENQ-1574,UPSC,Referral,1.48,4,Tier 3,0,Concern,High,1
+ENQ-1575,JEE,Walk-in,23.74,2,Tier 2,0,Moderate,Low,0
+ENQ-1576,JEE,Referral,10.43,2,Metro,0,Good,High,1
+ENQ-1577,UPSC,Google Ads,5.04,2,Rural,1,Concern,Medium,1
+ENQ-1578,UPSC,Walk-in,25.73,5,Tier 3,1,Good,Medium,1
+ENQ-1579,Banking,Google Ads,4.56,2,Tier 3,0,Good,Low,1
+ENQ-1580,Banking,Instagram,6.62,3,Tier 3,0,Moderate,High,1
+ENQ-1581,Banking,Google Ads,14.82,4,Tier 3,1,Moderate,High,1
+ENQ-1582,NEET,Google Ads,3.68,3,Tier 2,1,Moderate,Medium,1
+ENQ-1583,NEET,Referral,8.64,2,Tier 2,1,Concern,High,0
+ENQ-1584,JEE,Google Ads,23.95,0,Tier 3,0,Good,Medium,0
+ENQ-1585,Foundation,Google Ads,11.35,1,Tier 3,1,Concern,Low,0
+ENQ-1586,Banking,Google Ads,27.39,4,Rural,1,Good,High,1
+ENQ-1587,NEET,Referral,24.87,1,Tier 2,0,Good,Low,1
+ENQ-1588,Foundation,Referral,9.55,1,Metro,1,Good,High,1
+ENQ-1589,NEET,Google Ads,1.3,0,Tier 2,1,Good,Low,1
+ENQ-1590,JEE,Walk-in,3.71,0,Tier 2,1,Good,Low,1
+ENQ-1591,JEE,Google Ads,18.15,0,Tier 2,1,Concern,Medium,1
+ENQ-1592,JEE,Walk-in,2.54,5,Tier 3,0,Moderate,Low,0
+ENQ-1593,Banking,Google Ads,7.19,4,Tier 2,0,Moderate,Low,0
+ENQ-1594,NEET,Instagram,12.65,3,Metro,0,Good,High,1
+ENQ-1595,UPSC,Instagram,33.09,3,Tier 2,0,Concern,High,0
+ENQ-1596,Foundation,Education Fair,5.82,1,Tier 2,0,Good,High,1
+ENQ-1597,JEE,Google Ads,5.49,0,Rural,0,Moderate,Medium,0
+ENQ-1598,JEE,Google Ads,9.07,1,Tier 2,1,Moderate,Medium,1
+ENQ-1599,UPSC,Education Fair,12.79,2,Tier 2,0,Good,Medium,1
+ENQ-1600,JEE,Referral,8.32,2,Tier 2,1,Moderate,Medium,1
+ENQ-1601,Banking,Walk-in,23.15,0,Tier 2,0,Concern,Medium,0
+ENQ-1602,JEE,Instagram,4.81,2,Metro,0,Good,High,1
+ENQ-1603,Foundation,Referral,10.51,3,Tier 3,0,Moderate,High,0
+ENQ-1604,UPSC,Instagram,13.85,4,Rural,0,Concern,Low,1
+ENQ-1605,JEE,Education Fair,6.75,1,Tier 2,0,Good,Medium,1
+ENQ-1606,JEE,Instagram,19.37,0,Tier 2,0,Good,Medium,0
+ENQ-1607,Banking,Instagram,10.77,2,Metro,1,Good,High,1
+ENQ-1608,JEE,Walk-in,18.55,2,Tier 2,0,Moderate,Low,0
+ENQ-1609,NEET,Instagram,11.19,2,Tier 2,0,Good,High,1
+ENQ-1610,NEET,Instagram,13.07,3,Tier 3,0,Moderate,Medium,1
+ENQ-1611,JEE,Website,5.54,1,Metro,0,Good,High,0
+ENQ-1612,UPSC,Walk-in,5.55,2,Tier 3,0,Concern,High,0
+ENQ-1613,UPSC,Website,26.86,3,Metro,0,Concern,Medium,0
+ENQ-1614,NEET,Google Ads,16.28,1,Tier 2,1,Moderate,Medium,1
+ENQ-1615,UPSC,Website,3.98,1,Tier 2,1,Concern,Medium,0
+ENQ-1616,JEE,Website,11.06,0,Metro,1,Moderate,High,0
+ENQ-1617,JEE,Referral,1.26,0,Tier 2,1,Concern,Low,0
+ENQ-1618,Foundation,Instagram,5.82,3,Tier 3,0,Good,Medium,1
+ENQ-1619,Banking,Walk-in,21.47,2,Tier 2,0,Good,Low,1
+ENQ-1620,JEE,Education Fair,8.53,2,Metro,0,Concern,High,1
+ENQ-1621,JEE,Website,10.49,2,Tier 2,1,Good,Medium,1
+ENQ-1622,NEET,Walk-in,0.73,2,Metro,0,Good,Medium,0
+ENQ-1623,UPSC,Referral,6.8,3,Tier 2,0,Moderate,Low,1
+ENQ-1624,JEE,Google Ads,12.65,4,Tier 2,1,Moderate,Medium,1
+ENQ-1625,NEET,Website,14.09,3,Metro,0,Good,Medium,1
+ENQ-1626,UPSC,Website,21.5,4,Tier 2,0,Good,High,1
+ENQ-1627,NEET,Google Ads,7.93,2,Tier 3,1,Good,High,1
+ENQ-1628,JEE,Website,8.24,2,Tier 3,0,Good,High,1
+ENQ-1629,JEE,Website,3.06,4,Metro,0,Good,Low,0
+ENQ-1630,NEET,Instagram,7.97,2,Metro,0,Moderate,High,1
+ENQ-1631,NEET,Instagram,3.25,2,Tier 2,0,Moderate,High,0
+ENQ-1632,Banking,Education Fair,1.97,1,Metro,1,Good,Medium,1
+ENQ-1633,Foundation,Website,3.77,2,Tier 2,1,Good,High,0
+ENQ-1634,Foundation,Referral,34.21,4,Metro,0,Moderate,Low,1
+ENQ-1635,Banking,Website,7.54,1,Metro,0,Good,Medium,1
+ENQ-1636,NEET,Instagram,11.44,1,Tier 3,0,Good,Low,0
+ENQ-1637,NEET,Google Ads,6.13,1,Metro,0,Good,Medium,0
+ENQ-1638,Banking,Instagram,2.07,2,Tier 3,0,Moderate,Medium,1
+ENQ-1639,JEE,Google Ads,21.02,2,Metro,0,Good,Medium,1
+ENQ-1640,UPSC,Referral,1.5,1,Tier 2,1,Good,Medium,1
+ENQ-1641,UPSC,Walk-in,5.92,1,Tier 2,1,Moderate,Medium,1
+ENQ-1642,JEE,Instagram,9.06,3,Tier 3,1,Concern,High,1
+ENQ-1643,NEET,Google Ads,11.54,3,Tier 3,1,Moderate,Low,1
+ENQ-1644,JEE,Instagram,5.12,4,Tier 2,0,Concern,Medium,1
+ENQ-1645,JEE,Instagram,1.99,2,Tier 2,1,Moderate,Medium,1
+ENQ-1646,NEET,Google Ads,4.8,6,Metro,1,Good,Medium,1
+ENQ-1647,NEET,Walk-in,5.02,4,Tier 2,0,Good,Medium,1
+ENQ-1648,UPSC,Referral,4.92,0,Metro,0,Good,Medium,0
+ENQ-1649,Banking,Walk-in,21.64,2,Tier 2,0,Good,Medium,1
+ENQ-1650,UPSC,Google Ads,3.38,6,Metro,1,Good,High,1
+ENQ-1651,JEE,Walk-in,12.25,2,Tier 3,1,Good,Medium,1
+ENQ-1652,JEE,Instagram,10.85,1,Tier 2,1,Moderate,High,1
+ENQ-1653,JEE,Walk-in,21.46,2,Tier 2,0,Moderate,Low,0
+ENQ-1654,JEE,Instagram,8.47,2,Tier 2,1,Good,Medium,1
+ENQ-1655,Banking,Walk-in,18.59,1,Metro,0,Moderate,Low,0
+ENQ-1656,NEET,Instagram,8.2,1,Metro,0,Good,Medium,0
+ENQ-1657,JEE,Instagram,13.73,1,Rural,0,Moderate,Low,0
+ENQ-1658,UPSC,Referral,2.64,5,Tier 3,1,Moderate,Low,0
+ENQ-1659,NEET,Google Ads,1.01,0,Metro,1,Good,High,1
+ENQ-1660,JEE,Instagram,13.08,2,Tier 3,0,Good,Medium,1
+ENQ-1661,JEE,Instagram,13.69,2,Tier 2,0,Concern,High,0
+ENQ-1662,Foundation,Google Ads,14.21,1,Metro,0,Moderate,High,1
+ENQ-1663,UPSC,Google Ads,6.07,2,Tier 2,0,Moderate,Medium,1
+ENQ-1664,JEE,Website,33.66,1,Metro,1,Good,Medium,1
+ENQ-1665,Banking,Walk-in,6.42,0,Metro,0,Good,Low,0
+ENQ-1666,Banking,Referral,13.57,0,Tier 3,0,Good,High,1
+ENQ-1667,UPSC,Instagram,15.73,2,Metro,0,Concern,Medium,0
+ENQ-1668,JEE,Instagram,40.89,7,Tier 3,1,Good,High,1
+ENQ-1669,JEE,Referral,7.25,2,Tier 2,1,Good,High,1
+ENQ-1670,Banking,Website,5.45,1,Tier 3,0,Concern,High,1
+ENQ-1671,NEET,Walk-in,2.66,1,Tier 2,0,Moderate,Medium,1
+ENQ-1672,Foundation,Website,35.5,2,Tier 3,1,Good,Medium,0
+ENQ-1673,UPSC,Walk-in,13.57,1,Tier 2,0,Moderate,High,1
+ENQ-1674,JEE,Walk-in,13.94,3,Tier 2,0,Moderate,High,1
+ENQ-1675,UPSC,Google Ads,96.0,1,Tier 2,0,Concern,Medium,0
+ENQ-1676,Banking,Google Ads,12.51,4,Rural,1,Good,Low,1
+ENQ-1677,UPSC,Walk-in,3.14,3,Metro,1,Moderate,High,1
+ENQ-1678,NEET,Website,8.03,1,Tier 2,0,Good,Medium,0
+ENQ-1679,Banking,Walk-in,4.14,2,Tier 3,0,Moderate,Medium,1
+ENQ-1680,NEET,Instagram,6.78,6,Tier 2,0,Concern,Medium,1
+ENQ-1681,UPSC,Google Ads,6.74,0,Tier 3,0,Concern,High,0
+ENQ-1682,UPSC,Instagram,5.76,2,Tier 2,0,Concern,Low,0
+ENQ-1683,UPSC,Referral,2.9,2,Metro,0,Moderate,Medium,1
+ENQ-1684,NEET,Referral,36.73,3,Tier 2,0,Good,Medium,1
+ENQ-1685,JEE,Instagram,12.23,1,Tier 2,0,Good,Low,1
+ENQ-1686,JEE,Instagram,7.83,1,Metro,0,Good,Low,0
+ENQ-1687,NEET,Walk-in,18.07,2,Metro,0,Moderate,Medium,0
+ENQ-1688,NEET,Education Fair,14.16,2,Metro,1,Good,Low,0
+ENQ-1689,Foundation,Website,11.99,2,Tier 3,0,Moderate,High,0
+ENQ-1690,NEET,Referral,16.98,2,Tier 3,1,Moderate,Low,1
+ENQ-1691,UPSC,Instagram,10.63,4,Tier 2,1,Concern,Medium,0
+ENQ-1692,Banking,Website,16.77,2,Metro,1,Good,Low,0
+ENQ-1693,JEE,Instagram,18.0,4,Tier 2,0,Moderate,Medium,0
+ENQ-1694,UPSC,Website,10.9,3,Tier 3,0,Moderate,High,1
+ENQ-1695,Foundation,Google Ads,7.87,1,Tier 3,1,Concern,Medium,0
+ENQ-1696,NEET,Referral,34.84,1,Metro,0,Moderate,Low,0
+ENQ-1697,JEE,Walk-in,6.32,3,Metro,0,Good,Medium,0
+ENQ-1698,UPSC,Instagram,13.23,2,Rural,0,Good,Low,0
+ENQ-1699,Banking,Instagram,13.49,0,Tier 3,0,Concern,High,1
+ENQ-1700,UPSC,Referral,5.65,2,Metro,1,Moderate,High,1
+ENQ-1701,Banking,Google Ads,4.77,1,Tier 3,0,Moderate,Medium,0
+ENQ-1702,Banking,Walk-in,7.02,1,Metro,1,Moderate,Medium,1
+ENQ-1703,NEET,Website,6.24,3,Metro,1,Moderate,Medium,1
+ENQ-1704,Foundation,Website,2.75,2,Tier 3,0,Moderate,Low,0
+ENQ-1705,NEET,Instagram,5.45,1,Tier 2,0,Concern,Medium,0
+ENQ-1706,Banking,Instagram,11.9,2,Tier 2,0,Concern,Medium,0
+ENQ-1707,JEE,Walk-in,27.83,3,Rural,1,Good,Medium,1
+ENQ-1708,NEET,Website,15.2,1,Tier 3,1,Good,Low,1
+ENQ-1709,Banking,Referral,1.04,5,Metro,1,Good,Medium,1
+ENQ-1710,NEET,Google Ads,16.36,1,Tier 2,1,Good,Low,1
+ENQ-1711,UPSC,Google Ads,5.9,1,Tier 3,0,Concern,Medium,0
+ENQ-1712,NEET,Google Ads,13.94,2,Tier 2,1,Concern,Medium,0
+ENQ-1713,Banking,Education Fair,9.37,2,Rural,1,Good,High,1
+ENQ-1714,Banking,Google Ads,8.05,4,Tier 3,1,Good,Medium,1
+ENQ-1715,NEET,Google Ads,8.7,2,Metro,0,Moderate,Low,1
+ENQ-1716,UPSC,Google Ads,9.31,3,Metro,0,Concern,Low,0
+ENQ-1717,NEET,Google Ads,29.75,1,Tier 3,0,Moderate,High,0
+ENQ-1718,Foundation,Google Ads,9.33,1,Rural,0,Good,Low,0
+ENQ-1719,Foundation,Education Fair,23.87,3,Metro,0,Good,High,1
+ENQ-1720,UPSC,Referral,21.09,3,Metro,1,Moderate,Medium,1
+ENQ-1721,JEE,Website,16.73,2,Tier 3,1,Moderate,Medium,0
+ENQ-1722,JEE,Referral,2.08,4,Metro,0,Concern,Medium,0
+ENQ-1723,UPSC,Google Ads,24.51,1,Metro,0,Concern,Medium,0
+ENQ-1724,Foundation,Referral,6.43,0,Tier 3,0,Good,Medium,1
+ENQ-1725,NEET,Google Ads,17.43,1,Tier 3,1,Good,Medium,1
+ENQ-1726,JEE,Google Ads,4.15,3,Tier 3,1,Good,Medium,1
+ENQ-1727,NEET,Education Fair,3.46,2,Tier 2,0,Good,Medium,1
+ENQ-1728,Banking,Walk-in,50.9,3,Tier 2,0,Good,Medium,0
+ENQ-1729,JEE,Website,4.21,1,Rural,0,Good,Medium,0
+ENQ-1730,NEET,Google Ads,25.13,2,Metro,0,Good,High,1
+ENQ-1731,Banking,Education Fair,10.49,0,Metro,0,Concern,Medium,0
+ENQ-1732,JEE,Google Ads,6.64,3,Tier 3,0,Good,Medium,0
+ENQ-1733,UPSC,Website,9.13,1,Tier 3,0,Moderate,High,1
+ENQ-1734,JEE,Website,3.14,1,Tier 3,0,Good,High,1
+ENQ-1735,Banking,Instagram,9.38,2,Metro,0,Good,Low,1
+ENQ-1736,UPSC,Education Fair,3.78,4,Rural,1,Good,Low,1
+ENQ-1737,Banking,Walk-in,6.78,0,Tier 2,0,Good,Medium,0
+ENQ-1738,JEE,Google Ads,20.83,4,Tier 3,0,Good,Low,0
+ENQ-1739,Foundation,Google Ads,11.78,1,Rural,1,Concern,Low,1
+ENQ-1740,UPSC,Referral,2.69,2,Tier 2,0,Concern,Medium,1
+ENQ-1741,JEE,Instagram,19.57,6,Tier 3,1,Good,High,1
+ENQ-1742,JEE,Instagram,9.43,1,Tier 2,0,Good,Medium,1
+ENQ-1743,JEE,Google Ads,5.98,3,Tier 3,1,Good,Low,0
+ENQ-1744,Banking,Referral,17.9,5,Tier 3,0,Moderate,Medium,1
+ENQ-1745,UPSC,Instagram,8.23,2,Tier 3,0,Good,High,1
+ENQ-1746,Foundation,Website,3.52,3,Metro,0,Good,Low,1
+ENQ-1747,UPSC,Walk-in,45.63,3,Metro,1,Concern,Low,0
+ENQ-1748,Foundation,Google Ads,9.35,1,Rural,1,Concern,Medium,0
+ENQ-1749,NEET,Walk-in,8.85,2,Rural,1,Moderate,Low,0
+ENQ-1750,NEET,Instagram,6.72,3,Rural,0,Good,Medium,1
+ENQ-1751,Foundation,Instagram,25.87,4,Metro,1,Good,Low,1
+ENQ-1752,JEE,Referral,6.07,0,Tier 2,0,Good,Low,1
+ENQ-1753,Banking,Referral,2.55,1,Tier 3,0,Moderate,High,0
+ENQ-1754,UPSC,Google Ads,5.33,5,Tier 3,0,Moderate,Low,0
+ENQ-1755,NEET,Referral,29.31,4,Metro,0,Good,Medium,1
+ENQ-1756,Foundation,Walk-in,19.25,3,Tier 2,1,Concern,Low,1
+ENQ-1757,JEE,Walk-in,7.64,2,Metro,0,Good,Low,1
+ENQ-1758,Banking,Walk-in,30.49,2,Tier 2,0,Moderate,Low,0
+ENQ-1759,Banking,Education Fair,17.92,1,Metro,1,Good,Low,1
+ENQ-1760,Banking,Instagram,7.56,1,Metro,1,Good,Low,1
+ENQ-1761,NEET,Education Fair,8.24,3,Metro,0,Good,High,1
+ENQ-1762,JEE,Walk-in,12.55,0,Rural,1,Moderate,Medium,0
+ENQ-1763,JEE,Instagram,4.68,2,Tier 3,0,Good,High,1
+ENQ-1764,JEE,Walk-in,9.52,1,Rural,1,Good,Low,1
+ENQ-1765,JEE,Instagram,12.33,1,Tier 2,0,Moderate,Medium,0
+ENQ-1766,JEE,Google Ads,2.26,3,Tier 2,0,Moderate,Medium,1
+ENQ-1767,Banking,Referral,8.08,4,Tier 2,1,Moderate,High,1
+ENQ-1768,JEE,Walk-in,7.33,3,Tier 2,0,Moderate,Medium,0
+ENQ-1769,JEE,Website,22.73,4,Tier 2,1,Moderate,Medium,1
+ENQ-1770,UPSC,Website,1.98,3,Tier 3,0,Moderate,Low,1
+ENQ-1771,Foundation,Education Fair,6.86,1,Tier 3,0,Good,Low,0
+ENQ-1772,UPSC,Education Fair,6.3,1,Tier 3,1,Good,Medium,1
+ENQ-1773,Foundation,Website,21.46,0,Metro,0,Good,Low,1
+ENQ-1774,Banking,Google Ads,9.14,2,Tier 2,1,Good,High,1
+ENQ-1775,Foundation,Google Ads,43.67,2,Metro,1,Good,High,1
+ENQ-1776,NEET,Referral,16.66,1,Metro,0,Good,Medium,1
+ENQ-1777,UPSC,Website,6.69,1,Tier 3,0,Good,Medium,1
+ENQ-1778,NEET,Instagram,11.63,1,Tier 2,0,Moderate,High,1
+ENQ-1779,NEET,Google Ads,7.02,1,Tier 3,0,Moderate,High,1
+ENQ-1780,NEET,Education Fair,19.7,1,Metro,0,Moderate,Medium,1
+ENQ-1781,JEE,Instagram,3.06,0,Rural,0,Concern,High,0
+ENQ-1782,UPSC,Google Ads,4.71,2,Rural,1,Good,Medium,1
+ENQ-1783,JEE,Education Fair,13.98,1,Tier 2,0,Good,Medium,1
+ENQ-1784,JEE,Instagram,26.89,1,Tier 3,1,Good,Low,1
+ENQ-1785,JEE,Referral,1.46,2,Metro,0,Moderate,Medium,1
+ENQ-1786,UPSC,Education Fair,30.52,3,Tier 3,0,Good,High,1
+ENQ-1787,NEET,Education Fair,8.42,1,Tier 3,0,Concern,High,1
+ENQ-1788,Foundation,Instagram,1.91,2,Tier 3,0,Good,High,1
+ENQ-1789,Banking,Walk-in,0.74,0,Tier 3,0,Moderate,Low,1
+ENQ-1790,JEE,Website,2.59,2,Tier 2,0,Moderate,Medium,1
+ENQ-1791,UPSC,Instagram,9.33,5,Tier 3,1,Good,High,1
+ENQ-1792,NEET,Walk-in,8.97,3,Tier 3,1,Moderate,Low,0
+ENQ-1793,JEE,Instagram,16.25,4,Metro,0,Moderate,Low,1
+ENQ-1794,Foundation,Instagram,5.95,5,Metro,1,Moderate,High,1
+ENQ-1795,Banking,Website,3.7,4,Tier 3,1,Moderate,High,1
+ENQ-1796,NEET,Website,6.68,4,Tier 2,0,Good,Low,1
+ENQ-1797,Foundation,Website,9.76,3,Tier 2,1,Good,Medium,1
+ENQ-1798,NEET,Google Ads,11.54,1,Rural,0,Moderate,Low,0
+ENQ-1799,Foundation,Referral,4.85,2,Tier 2,1,Good,High,1
+ENQ-1800,Foundation,Walk-in,20.41,3,Tier 2,0,Good,Low,0
+ENQ-1801,Foundation,Instagram,5.59,2,Tier 2,1,Good,High,1
+ENQ-1802,Foundation,Instagram,4.53,4,Tier 2,1,Moderate,Medium,1
+ENQ-1803,JEE,Walk-in,5.98,3,Tier 3,1,Good,Low,0
+ENQ-1804,Foundation,Instagram,23.66,4,Tier 2,1,Concern,Medium,0
+ENQ-1805,Foundation,Instagram,8.48,3,Tier 2,0,Good,High,1
+ENQ-1806,Foundation,Instagram,5.26,1,Tier 3,1,Good,High,1
+ENQ-1807,JEE,Website,20.85,2,Tier 3,0,Good,Low,1
+ENQ-1808,NEET,Website,58.64,2,Tier 3,0,Good,High,1
+ENQ-1809,NEET,Education Fair,11.34,0,Metro,0,Good,Medium,1
+ENQ-1810,JEE,Google Ads,27.08,1,Tier 3,1,Moderate,High,0
+ENQ-1811,JEE,Website,22.89,3,Tier 2,1,Good,High,1
+ENQ-1812,NEET,Instagram,5.67,2,Metro,0,Good,Low,1
+ENQ-1813,UPSC,Website,9.7,0,Tier 3,1,Good,High,1
+ENQ-1814,JEE,Instagram,3.19,3,Tier 3,1,Good,Medium,1
+ENQ-1815,UPSC,Referral,7.97,5,Tier 2,0,Concern,Medium,1
+ENQ-1816,Foundation,Referral,5.57,5,Tier 3,0,Good,High,1
+ENQ-1817,UPSC,Referral,6.74,1,Metro,1,Moderate,Medium,0
+ENQ-1818,NEET,Walk-in,5.02,3,Metro,1,Good,Medium,1
+ENQ-1819,NEET,Website,7.43,0,Tier 2,0,Good,Low,0
+ENQ-1820,Foundation,Google Ads,14.92,1,Tier 2,0,Moderate,Low,0
+ENQ-1821,Banking,Google Ads,8.57,5,Tier 3,0,Good,Low,0
+ENQ-1822,NEET,Website,1.95,2,Tier 3,0,Concern,Medium,0
+ENQ-1823,NEET,Referral,5.03,4,Tier 3,0,Moderate,Low,0
+ENQ-1824,Foundation,Instagram,2.61,3,Metro,0,Good,Medium,0
+ENQ-1825,UPSC,Google Ads,11.68,2,Tier 2,0,Concern,Medium,0
+ENQ-1826,JEE,Website,14.55,1,Metro,1,Good,High,1
+ENQ-1827,NEET,Walk-in,11.8,3,Tier 3,0,Concern,High,1
+ENQ-1828,NEET,Walk-in,4.86,4,Metro,0,Concern,High,1
+ENQ-1829,Banking,Education Fair,11.7,1,Tier 2,0,Good,High,1
+ENQ-1830,NEET,Website,6.36,2,Tier 3,1,Good,Low,0
+ENQ-1831,NEET,Referral,3.61,5,Tier 3,0,Moderate,Low,1
+ENQ-1832,Banking,Website,17.83,1,Metro,0,Good,High,0
+ENQ-1833,NEET,Referral,19.02,2,Tier 2,0,Moderate,Low,0
+ENQ-1834,JEE,Referral,21.25,2,Tier 2,1,Good,Medium,0
+ENQ-1835,JEE,Walk-in,5.66,2,Tier 2,0,Good,Medium,0
+ENQ-1836,JEE,Referral,25.85,3,Metro,0,Moderate,Low,0
+ENQ-1837,JEE,Website,6.24,4,Tier 3,1,Moderate,Medium,1
+ENQ-1838,NEET,Instagram,16.53,2,Tier 2,1,Moderate,Medium,0
+ENQ-1839,UPSC,Google Ads,6.15,2,Tier 2,0,Moderate,High,1
+ENQ-1840,UPSC,Walk-in,7.84,3,Metro,0,Good,High,1
+ENQ-1841,JEE,Website,1.21,3,Tier 2,1,Good,Low,1
+ENQ-1842,Foundation,Website,7.34,2,Tier 2,1,Good,High,1
+ENQ-1843,JEE,Website,10.25,1,Metro,1,Good,High,1
+ENQ-1844,Banking,Website,6.7,2,Tier 2,1,Good,High,1
+ENQ-1845,JEE,Education Fair,42.21,4,Tier 2,1,Moderate,Medium,1
+ENQ-1846,Foundation,Referral,3.53,4,Tier 3,1,Good,Medium,0
+ENQ-1847,NEET,Google Ads,5.88,4,Rural,0,Good,Low,1
+ENQ-1848,Foundation,Website,4.4,3,Metro,1,Moderate,Medium,0
+ENQ-1849,NEET,Instagram,5.88,5,Metro,1,Good,Low,1
+ENQ-1850,UPSC,Walk-in,22.8,2,Tier 3,0,Concern,Medium,1
+ENQ-1851,JEE,Referral,33.33,2,Rural,0,Good,Medium,1
+ENQ-1852,Banking,Walk-in,5.23,8,Tier 3,0,Good,High,1
+ENQ-1853,NEET,Referral,5.13,2,Metro,1,Concern,High,1
+ENQ-1854,UPSC,Referral,3.55,3,Metro,1,Moderate,Low,1
+ENQ-1855,UPSC,Website,28.8,4,Metro,0,Moderate,Low,0
+ENQ-1856,Banking,Instagram,24.6,3,Tier 3,0,Good,Medium,1
+ENQ-1857,JEE,Google Ads,8.67,1,Tier 2,0,Good,Low,0
+ENQ-1858,NEET,Referral,2.9,5,Tier 2,0,Moderate,Low,1
+ENQ-1859,JEE,Website,3.12,4,Tier 2,0,Good,High,1
+ENQ-1860,JEE,Instagram,10.97,0,Metro,1,Moderate,Medium,0
+ENQ-1861,Foundation,Referral,15.13,4,Tier 2,0,Good,Low,1
+ENQ-1862,Banking,Instagram,1.64,2,Metro,0,Good,Low,1
+ENQ-1863,Banking,Website,7.22,1,Tier 2,0,Good,High,1
+ENQ-1864,NEET,Walk-in,37.55,2,Tier 3,0,Moderate,High,0
+ENQ-1865,Foundation,Education Fair,7.89,3,Tier 3,1,Good,Medium,1
+ENQ-1866,Banking,Walk-in,33.66,0,Tier 2,1,Concern,High,1
+ENQ-1867,Banking,Website,16.47,9,Tier 3,1,Good,High,1
+ENQ-1868,JEE,Walk-in,3.77,2,Tier 3,0,Good,Medium,1
+ENQ-1869,NEET,Website,7.4,3,Metro,0,Good,Medium,0
+ENQ-1870,UPSC,Referral,8.5,3,Metro,1,Moderate,High,1
+ENQ-1871,NEET,Referral,4.22,4,Tier 2,0,Moderate,Medium,1
+ENQ-1872,NEET,Instagram,4.16,2,Metro,0,Moderate,High,1
+ENQ-1873,Banking,Instagram,34.15,4,Metro,0,Good,Medium,1
+ENQ-1874,Banking,Instagram,4.13,3,Metro,1,Moderate,Low,1
+ENQ-1875,Banking,Education Fair,23.73,5,Metro,0,Good,Low,1
+ENQ-1876,UPSC,Referral,6.55,0,Tier 2,0,Moderate,High,0
+ENQ-1877,JEE,Instagram,9.28,4,Tier 2,1,Moderate,Low,1
+ENQ-1878,NEET,Education Fair,15.3,0,Metro,0,Good,Low,0
+ENQ-1879,Foundation,Instagram,5.7,2,Tier 3,0,Moderate,Medium,0
+ENQ-1880,Foundation,Referral,15.37,0,Metro,1,Moderate,Low,1
+ENQ-1881,NEET,Website,1.67,1,Metro,1,Good,High,1
+ENQ-1882,Foundation,Google Ads,13.79,3,Metro,0,Good,High,1
+ENQ-1883,NEET,Website,1.16,6,Tier 3,0,Good,Low,1
+ENQ-1884,UPSC,Referral,7.82,2,Rural,0,Moderate,Medium,1
+ENQ-1885,NEET,Education Fair,19.61,1,Tier 2,0,Moderate,Medium,1
+ENQ-1886,NEET,Instagram,16.1,3,Metro,1,Good,High,1
+ENQ-1887,JEE,Education Fair,3.15,2,Metro,1,Good,High,1
+ENQ-1888,JEE,Google Ads,3.51,1,Metro,0,Good,High,1
+ENQ-1889,Banking,Education Fair,5.28,0,Tier 3,1,Good,High,1
+ENQ-1890,NEET,Walk-in,11.11,1,Metro,0,Good,Low,1
+ENQ-1891,JEE,Instagram,1.69,4,Rural,0,Good,High,0
+ENQ-1892,UPSC,Website,9.38,2,Tier 2,1,Good,Low,0
+ENQ-1893,Foundation,Referral,12.36,2,Tier 2,0,Moderate,High,1
+ENQ-1894,JEE,Referral,7.46,4,Tier 3,0,Moderate,Medium,1
+ENQ-1895,NEET,Education Fair,14.83,2,Metro,1,Good,Low,0
+ENQ-1896,JEE,Website,11.47,4,Tier 3,0,Moderate,High,1
+ENQ-1897,Foundation,Walk-in,5.99,1,Metro,0,Good,High,1
+ENQ-1898,JEE,Referral,1.83,1,Tier 3,0,Good,Low,1
+ENQ-1899,JEE,Instagram,10.63,2,Tier 2,0,Concern,High,0
+ENQ-1900,JEE,Instagram,4.22,2,Metro,0,Moderate,High,0
+ENQ-1901,Foundation,Instagram,5.8,4,Tier 3,0,Good,Low,0
+ENQ-1902,JEE,Google Ads,14.26,5,Metro,0,Good,Medium,0
+ENQ-1903,UPSC,Website,31.65,3,Metro,0,Moderate,Medium,0
+ENQ-1904,JEE,Referral,9.19,2,Tier 3,1,Good,High,1
+ENQ-1905,Foundation,Referral,15.19,4,Tier 2,1,Concern,High,1
+ENQ-1906,NEET,Website,2.78,4,Tier 3,1,Good,Medium,0
+ENQ-1907,NEET,Google Ads,11.69,1,Tier 2,1,Good,Medium,1
+ENQ-1908,JEE,Google Ads,9.02,6,Tier 2,1,Moderate,High,0
+ENQ-1909,UPSC,Website,26.97,3,Metro,0,Moderate,Low,0
+ENQ-1910,Banking,Google Ads,5.99,3,Metro,0,Good,Low,1
+ENQ-1911,JEE,Referral,7.73,3,Rural,0,Concern,Medium,0
+ENQ-1912,JEE,Referral,23.34,2,Metro,0,Concern,Medium,1
+ENQ-1913,Banking,Google Ads,8.77,3,Tier 2,1,Good,Medium,0
+ENQ-1914,Foundation,Referral,3.7,3,Metro,0,Good,Medium,1
+ENQ-1915,JEE,Referral,83.0,2,Metro,1,Good,High,0
+ENQ-1916,JEE,Walk-in,3.79,3,Tier 2,0,Moderate,Low,1
+ENQ-1917,Foundation,Referral,8.98,5,Tier 3,0,Moderate,Medium,1
+ENQ-1918,UPSC,Website,12.74,3,Tier 3,0,Good,Low,0
+ENQ-1919,Foundation,Website,11.91,4,Tier 3,0,Concern,Low,0
+ENQ-1920,Banking,Referral,8.07,2,Metro,0,Good,High,0
+ENQ-1921,NEET,Instagram,8.11,2,Tier 2,1,Moderate,Medium,1
+ENQ-1922,NEET,Google Ads,7.77,0,Metro,0,Concern,Medium,0
+ENQ-1923,NEET,Walk-in,3.67,1,Tier 3,1,Good,Medium,1
+ENQ-1924,NEET,Education Fair,59.01,4,Metro,1,Good,Low,1
+ENQ-1925,JEE,Instagram,7.87,3,Tier 2,0,Good,High,1
+ENQ-1926,JEE,Website,15.76,2,Metro,1,Concern,Medium,1
+ENQ-1927,NEET,Referral,7.14,2,Tier 3,0,Good,Low,0
+ENQ-1928,UPSC,Google Ads,7.02,3,Tier 3,0,Concern,Low,0
+ENQ-1929,JEE,Instagram,6.44,1,Tier 3,0,Good,High,1
+ENQ-1930,NEET,Google Ads,2.54,3,Metro,0,Good,Low,0
+ENQ-1931,Foundation,Referral,8.28,0,Rural,0,Concern,High,0
+ENQ-1932,Foundation,Website,6.71,0,Metro,0,Good,Medium,1
+ENQ-1933,UPSC,Referral,25.68,2,Metro,1,Moderate,High,1
+ENQ-1934,UPSC,Instagram,3.43,3,Metro,0,Good,Medium,1
+ENQ-1935,UPSC,Referral,5.81,2,Metro,1,Good,High,1
+ENQ-1936,JEE,Walk-in,4.42,1,Tier 2,0,Good,High,1
+ENQ-1937,NEET,Walk-in,32.34,2,Metro,0,Good,Medium,1
+ENQ-1938,Foundation,Website,4.53,3,Tier 2,0,Moderate,Low,1
+ENQ-1939,JEE,Referral,15.3,2,Tier 2,0,Good,Medium,0
+ENQ-1940,JEE,Instagram,21.64,5,Tier 3,0,Good,Medium,0
+ENQ-1941,JEE,Instagram,8.38,7,Tier 3,1,Good,Medium,0
+ENQ-1942,NEET,Instagram,2.94,3,Tier 2,0,Moderate,Medium,1
+ENQ-1943,NEET,Instagram,2.98,3,Metro,0,Moderate,High,1
+ENQ-1944,JEE,Website,19.7,1,Tier 3,1,Moderate,High,1
+ENQ-1945,UPSC,Instagram,3.25,3,Metro,1,Concern,Medium,1
+ENQ-1946,Banking,Google Ads,13.24,4,Metro,1,Good,Low,1
+ENQ-1947,JEE,Instagram,10.46,1,Metro,0,Good,High,0
+ENQ-1948,Banking,Instagram,13.07,4,Tier 3,1,Moderate,Medium,1
+ENQ-1949,JEE,Google Ads,14.17,4,Tier 2,0,Good,Low,1
+ENQ-1950,Banking,Walk-in,4.29,1,Tier 2,1,Moderate,Low,0
+ENQ-1951,Banking,Referral,4.14,2,Tier 2,0,Moderate,High,1
+ENQ-1952,JEE,Education Fair,17.42,1,Tier 2,0,Good,Low,0
+ENQ-1953,UPSC,Education Fair,5.56,4,Tier 2,1,Concern,Medium,1
+ENQ-1954,Banking,Website,0.92,3,Metro,1,Good,Medium,1
+ENQ-1955,Banking,Instagram,16.47,2,Tier 2,0,Moderate,Low,0
+ENQ-1956,Banking,Website,3.93,2,Tier 2,0,Good,High,1
+ENQ-1957,Foundation,Education Fair,14.11,1,Tier 2,1,Moderate,Low,0
+ENQ-1958,JEE,Education Fair,31.0,0,Metro,0,Good,Medium,1
+ENQ-1959,UPSC,Instagram,9.62,0,Tier 3,0,Concern,Low,1
+ENQ-1960,Foundation,Referral,22.12,1,Metro,0,Concern,Low,0
+ENQ-1961,Foundation,Walk-in,10.81,3,Metro,0,Moderate,Medium,0
+ENQ-1962,NEET,Instagram,36.57,2,Metro,0,Moderate,High,0
+ENQ-1963,Foundation,Website,3.85,2,Tier 2,1,Moderate,High,0
+ENQ-1964,JEE,Walk-in,9.42,3,Metro,0,Moderate,Low,1
+ENQ-1965,UPSC,Walk-in,16.81,2,Tier 3,1,Moderate,Medium,1
+ENQ-1966,JEE,Instagram,8.07,2,Metro,1,Moderate,Low,1
+ENQ-1967,UPSC,Referral,25.26,2,Tier 3,0,Concern,Medium,0
+ENQ-1968,UPSC,Instagram,6.57,1,Metro,1,Moderate,Medium,1
+ENQ-1969,NEET,Referral,55.09,4,Tier 2,0,Good,Low,0
+ENQ-1970,NEET,Instagram,57.62,6,Tier 3,1,Concern,Low,1
+ENQ-1971,NEET,Education Fair,12.06,1,Tier 2,0,Good,Medium,1
+ENQ-1972,Banking,Instagram,15.18,3,Metro,0,Good,High,0
+ENQ-1973,UPSC,Referral,26.13,3,Tier 2,0,Concern,Low,0
+ENQ-1974,NEET,Instagram,3.46,0,Rural,1,Good,Low,1
+ENQ-1975,JEE,Instagram,3.11,3,Rural,0,Good,Medium,1
+ENQ-1976,JEE,Instagram,27.6,0,Metro,1,Moderate,Medium,0
+ENQ-1977,NEET,Instagram,11.98,4,Tier 3,0,Moderate,High,1
+ENQ-1978,Banking,Instagram,7.83,2,Tier 2,1,Good,Medium,1
+ENQ-1979,UPSC,Referral,9.58,2,Metro,0,Moderate,High,1
+ENQ-1980,JEE,Website,1.25,5,Tier 3,0,Good,High,0
+ENQ-1981,Banking,Instagram,8.07,3,Tier 2,0,Good,Low,1
+ENQ-1982,NEET,Referral,5.0,0,Tier 2,0,Good,Medium,1
+ENQ-1983,Banking,Website,20.7,0,Tier 3,1,Good,Low,1
+ENQ-1984,JEE,Instagram,22.1,1,Tier 2,1,Concern,Medium,0
+ENQ-1985,Foundation,Referral,15.49,4,Tier 3,0,Moderate,High,1
+ENQ-1986,Banking,Instagram,13.28,4,Tier 2,0,Concern,Medium,0
+ENQ-1987,JEE,Instagram,2.66,1,Metro,0,Concern,High,1
+ENQ-1988,Foundation,Referral,15.67,1,Tier 2,1,Concern,Medium,1
+ENQ-1989,Banking,Education Fair,16.2,5,Rural,1,Moderate,Low,1
+ENQ-1990,JEE,Education Fair,27.34,2,Tier 2,1,Good,Low,0
+ENQ-1991,JEE,Education Fair,57.42,2,Metro,1,Moderate,Low,0
+ENQ-1992,Foundation,Referral,2.25,1,Tier 3,0,Moderate,Low,0
+ENQ-1993,NEET,Instagram,6.82,1,Rural,0,Good,Low,0
+ENQ-1994,JEE,Walk-in,5.05,3,Rural,1,Good,Medium,1
+ENQ-1995,NEET,Instagram,10.99,3,Tier 2,0,Good,Medium,1
+ENQ-1996,UPSC,Instagram,9.6,2,Tier 2,0,Good,Medium,1
+ENQ-1997,NEET,Instagram,7.78,1,Tier 2,0,Moderate,High,0
+ENQ-1998,NEET,Referral,22.72,3,Tier 3,1,Moderate,Medium,1
+ENQ-1999,UPSC,Walk-in,3.72,3,Tier 3,1,Good,Medium,1
+ENQ-2000,NEET,Instagram,3.92,1,Tier 3,1,Good,High,0
