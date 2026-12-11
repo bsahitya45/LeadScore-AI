@@ -97,3 +97,28 @@ If actual coaching institute enquiry data becomes available:
 LeadScore AI demonstrates an end-to-end lead scoring workflow using synthetic enquiry data, machine learning, FastAPI and Streamlit.
 
 The application generates lead scores, explains important contributing factors and recommends follow-up actions. Further validation with real historical enquiry data is necessary before using it for actual admissions decisions.
+
+## Additional Evaluation: 20 Test Cases
+
+A separate set of 20 enquiry examples was evaluated using the trained model.
+
+| Metric               | Result |
+| -------------------- | -----: |
+| Number of test cases |     20 |
+| Accuracy             | 70.00% |
+| Precision            | 75.00% |
+| Recall               | 85.71% |
+| F1 Score             | 80.00% |
+
+### Confusion Matrix
+
+|                   | Predicted Not Joined | Predicted Joined |
+| ----------------- | -------------------: | ---------------: |
+| Actual Not Joined |                    2 |                4 |
+| Actual Joined     |                    2 |               12 |
+
+### Interpretation
+
+The model correctly classified 14 out of 20 enquiries. It identified 12 of the 14 students who actually joined, giving a recall of 85.71%. Its precision was 75%, meaning three out of every four enquiries predicted as likely to join actually joined in this small test set.
+
+The sample contains only 20 cases, so these results should be interpreted cautiously. The main evaluation metrics reported above are based on the larger held-out test set of 400 enquiries.
