@@ -1,54 +1,104 @@
 # LeadScore AI — Coaching Institute Enquiry Scoring
 
-An end-to-end ML prototype that estimates the likelihood that a coaching-institute enquiry will join, assigns a 0–100 score, explains the strongest input signals, and recommends a next action.
+An end-to-end machine learning prototype that estimates the likelihood that a coaching-institute enquiry will join. It assigns a score from 0–100, explains the strongest contributing signals, and recommends a next action for the admissions team.
 
 ## Features
-- Reproducible synthetic dataset (2,000 enquiries).
+
+- Reproducible synthetic dataset containing 2,000 enquiries.
 - Logistic Regression pipeline with numeric scaling and categorical one-hot encoding.
-- Probability-based score from 0 to 100.
-- Three per-enquiry explanations based on grouped model coefficients.
-- FastAPI `/score` endpoint with input validation and Swagger docs.
-- Streamlit form-based demo.
-- Held-out evaluation metrics and 20 sample test cases.
-- Pytest API tests.
+- Probability-based lead score from 0 to 100.
+- Three model-based explanations for each enquiry.
+- FastAPI `/score` endpoint with input validation and Swagger documentation.
+- Streamlit dashboard for entering and scoring enquiries.
+- Evaluation metrics and 20 sample test cases.
+- Automated API tests using Pytest.
 
-## Quick start
+## Technologies Used
 
-Python 3.10+ is recommended.
+- Python
+- Pandas and NumPy
+- Scikit-learn
+- FastAPI
+- Streamlit
+- Pytest
+
+## Quick Start
+
+Python 3.10 or newer is recommended.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/bsahitya45/LeadScore-AI.git
+cd LeadScore-AI
+```
+
+### 2. Create and activate a virtual environment
+
+Windows PowerShell:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+macOS/Linux:
 
 ```bash
 python -m venv .venv
-# Windows: .venv\Scripts\activate
-# macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
+source .venv/bin/activate
+```
 
+### 3. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Generate data and train the model
+
+```bash
 python -m src.generate_data
 python -m src.train
 ```
 
-Run the API (terminal 1):
+### 5. Start the API
+
+Open a terminal:
 
 ```bash
 uvicorn api.main:app --reload
 ```
 
-Run the dashboard (terminal 2):
+API documentation:
+
+http://127.0.0.1:8000/docs
+
+### 6. Start the dashboard
+
+Open a second terminal, activate the virtual environment if necessary, and run:
 
 ```bash
 streamlit run dashboard/app.py
 ```
 
-Open `http://127.0.0.1:8501`. API documentation: `http://127.0.0.1:8000/docs`.
+Dashboard:
 
-Run tests:
+http://127.0.0.1:8501
+
+### 7. Run automated tests
 
 ```bash
-pytest -q
+python -m pytest -q
 ```
 
-## API example
+## API Example
+
+Endpoint:
 
 `POST http://127.0.0.1:8000/score`
+
+Example request:
 
 ```json
 {
@@ -57,58 +107,111 @@ pytest -q
   "response_time_hours": 1.5,
   "followups": 3,
   "location": "Metro",
-  "demo_attended": 1,
+  "demo_attended": true,
   "budget_fit": "Good",
   "urgency": "High"
 }
 ```
 
-The response includes `score`, `conversion_probability`, `reasons`, `suggested_action`, and `score_band`.
+The response includes:
 
-## Dataset generation and assumptions
+- `score`: lead score from 0 to 100.
+- `conversion_probability`: estimated probability of joining.
+- `reasons`: three strongest model-based signals.
+- `suggested_action`: recommended admissions follow-up.
+- `score_band`: High, Medium, or Low.
 
-The dataset is entirely synthetic and reproducible with random seed 42. The required fields are course, source, response time, follow-up count, location, and joined/not joined outcome. Additional assumed signals are demo attendance, budget fit, and admission urgency.
+## Dataset and Assumptions
 
-The target is sampled from a logistic probability function with assumed relationships: faster responses, engagement, demo attendance, good budget fit, higher urgency, and some enquiry sources increase the simulated conversion probability. Random noise prevents a perfectly deterministic label. These are design assumptions for a demonstration, not findings about real students or any institute.
+The dataset is entirely synthetic and reproducible using random seed 42.
 
-The model excludes the ID and target from features. A stratified 80/20 train/test split is used with a fixed random seed. The test set is not used to fit the model. The classification threshold is 0.50.
+It contains 2,000 enquiries with fields including course, source, response time, follow-up count, location, demo attendance, budget fit, urgency, and joining outcome.
 
-## Scoring and explanations
+The target is generated using a simulated probability function. Faster responses, engagement, demo attendance, budget fit, urgency, and enquiry source influence the simulated probability. Random noise prevents perfectly deterministic labels.
 
-`score = round(predicted_join_probability * 100)`. The suggested actions use simple operational bands: 70–100 call today, 40–69 send fee details, and 0–39 follow up in 3 days. These thresholds are prototype assumptions and should be tuned with the institute.
+These are demonstration assumptions, not findings about real students or any coaching institute.
 
-The three reasons aggregate each transformed feature's Logistic Regression coefficient contribution by original input field. They indicate model association relative to the model's reference point; they are not causal explanations.
+The model excludes the ID and target columns from its input features. A stratified 80/20 train/test split is used with a fixed random seed. The test set is not used to fit the model.
 
-## Evaluation
+## Scoring and Suggested Actions
 
-After running training, see `reports/metrics.json` for accuracy, precision, recall, F1, ROC-AUC, and confusion matrix. `data/test_cases.csv` contains 20 held-out examples. Report the actual generated values; do not claim a metric before running the pipeline.
+The lead score is calculated as:
 
-## Cost estimate
+`score = round(predicted_join_probability * 100)`
 
-The model runs locally and makes no paid LLM/API calls. Estimated variable inference API cost is **$0 per 100 requests** when run locally. This excludes the cost of a computer, electricity, hosting, bandwidth, and maintenance. A deployed host may have its own charges.
+Suggested actions:
 
-## What would change with real data
+| Score  | Priority | Suggested action    |
+| ------ | -------- | ------------------- |
+| 70–100 | High     | Call today          |
+| 40–69  | Medium   | Send fee details    |
+| 0–39   | Low      | Follow up in 3 days |
 
-- Obtain consent and define a clear, consistent meaning of “joined”.
+These thresholds are prototype assumptions and should be tuned with admissions staff.
+
+The three explanations aggregate transformed Logistic Regression coefficient contributions by original input field. They indicate model associations, not causal explanations.
+
+## Model Evaluation
+
+The model was evaluated on a held-out test set of 400 enquiries.
+
+| Metric    | Result |
+| --------- | -----: |
+| Accuracy  | 70.00% |
+| Precision | 72.16% |
+| Recall    | 84.34% |
+| F1 Score  | 77.78% |
+| ROC-AUC   | 74.33% |
+
+An additional set of 20 test cases is provided in `data/test_cases.csv`.
+
+| Metric    | 20-case result |
+| --------- | -------------: |
+| Accuracy  |         70.00% |
+| Precision |         75.00% |
+| Recall    |         85.71% |
+| F1 Score  |         80.00% |
+
+The 20-case evaluation is small and should be interpreted cautiously. The 400-case held-out evaluation is the main model evaluation.
+
+Detailed metrics and confusion matrix are available in `reports/metrics.json` and `reports/evaluation_report.md`.
+
+## Cost Estimate
+
+The model runs locally and makes no paid LLM or external inference API calls.
+
+Estimated variable inference API cost: **$0 per 100 local requests**.
+
+This excludes electricity, hardware, hosting, bandwidth, and maintenance. A deployed host may have its own charges.
+
+## What Would Change With Real Data?
+
+- Obtain appropriate consent and define a consistent meaning of "joined".
 - Use time-based validation to reflect future enquiries.
-- Check missingness, duplicates, class imbalance, and data quality.
-- Review precision/recall trade-offs with admissions staff; missing a likely joiner and over-prioritizing a weak lead have different costs.
-- Monitor calibration, drift, and performance across courses and locations.
-- Audit for unfair proxy effects and avoid using sensitive personal attributes.
-- Re-train only after enough new, representative outcomes are collected.
+- Check missing values, duplicates, class imbalance, and data quality.
+- Discuss precision and recall trade-offs with admissions staff.
+- Monitor calibration, data drift, and performance across courses and locations.
+- Audit for unfair proxy effects and avoid sensitive personal attributes.
+- Retrain only when enough representative new outcomes are collected.
 
 ## Limitations
 
-Synthetic labels encode assumptions chosen by the developer. Good test metrics on this dataset do not demonstrate real-world business performance. The dashboard is a prototype, not a production CRM. The explanations are coefficient-based associations, not causal claims.
+The labels are synthetic and encode assumptions chosen for this prototype. Good test metrics on synthetic data do not establish real-world business performance.
 
-## Project structure
+The dashboard is a prototype, not a production CRM. Model explanations are coefficient-based associations, not causal claims.
+
+## Project Structure
 
 ```text
-data/       generated CSV files
-models/     trained model artifact
-src/        data generation, training, prediction and explanation
+data/       Generated synthetic CSV files and test cases
+models/     Trained model artifact
+src/        Data generation, training, prediction and explanation
 api/        FastAPI service
-dashboard/  Streamlit UI
-reports/    evaluation metrics
+dashboard/  Streamlit user interface
+reports/    Evaluation metrics and report
 tests/      API tests
 ```
+
+## Author
+
+Developed as an individual AI/ML engineering internship take-home project for FourArks.
